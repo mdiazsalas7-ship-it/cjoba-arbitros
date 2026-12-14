@@ -32,12 +32,12 @@
  {
   "id": "C-0004",
   "regla_id": "R-37",
-  "titulo": "Contacto en transicion: antideportiva?",
-  "descripcion": "B1 frena a A1 por detras en un 1 contra 0 hacia canasta.",
+  "titulo": "Contacto en transición",
+  "descripcion": "B1 frena a A1 por detrás cuando avanza con el balón, sin otro defensor delante. ¿Qué debes observar para distinguir una falta disruptiva de una flagrante?",
   "enlace_video": "",
-  "estado": "Resuelto",
-  "respuesta_verificada": "Falta antideportiva por criterio de transicion.",
-  "verificado_por": "Instructor nacional"
+  "estado": "Abierto",
+  "respuesta_verificada": "",
+  "verificado_por": ""
  },
  {
   "id": "C-0005",
@@ -101,7 +101,7 @@
  },
  {
   "id": "C-0011",
-  "regla_id": "R-40",
+  "regla_id": "R-41",
   "titulo": "5.ª falta no advertida a tiempo",
   "descripcion": "La mesa no avisa la 5.ª falta y el jugador sigue jugando una posesion.",
   "enlace_video": "",

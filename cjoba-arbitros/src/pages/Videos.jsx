@@ -61,7 +61,7 @@ export default function Videos() {
       <div className="page-head">
         <p className="eyebrow">Videoteca</p>
         <h1>Videos</h1>
-        <p>Aprende viendo. Clips de señales, mecánica y jugadas para estudiar.</p>
+        <p>Algunos videos usan reglas anteriores. Confirma las decisiones y señales en la biblioteca de 2026.</p>
       </div>
 
       <a className="fiba-link" href={FIBA_LIB} target="_blank" rel="noopener noreferrer">

@@ -1,5 +1,36 @@
 {
   "rewrites": [
-    { "source": "/(.*)", "destination": "/" }
+    {
+      "source": "/fuentes/iot.pdf",
+      "destination": "https://library.fibairef.basketball/images/documents/224fd66bc61af7fa35c70a06a6c2940f/FIBA_Referee_Manual_IOT_v3_0a_Oct2026_en.pdf"
+    },
+    {
+      "source": "/fuentes/2po.pdf",
+      "destination": "https://library.fibairef.basketball/images/documents/846f47339b197f3869f51e8d23b08afa/2024_FIBA_2PO_Manual_v1_0a.pdf"
+    },
+    {
+      "source": "/fuentes/3po.pdf",
+      "destination": "https://library.fibairef.basketball/images/documents/4d74a028de82e7ae5cbb849f6cbd6186/FIBA_Referee_Manual_Basic_3PO_v3_0a_Oct2026_en.pdf"
+    },
+    {
+      "source": "/fuentes/avanzado.pdf",
+      "destination": "https://library.fibairef.basketball/images/documents/e0072fec69d381d1f2272eb35cc5e4c4/FIBA_Referee_Manual_Advanced_3PO_v3_0a_.pdf"
+    },
+    {
+      "source": "/fuentes/nacional.pdf",
+      "destination": "https://library.fibairef.basketball/images/documents/a5f1318a9da314d13f1c0004959b8677/2025_FIBA_NF_3PO_Manual_v1_0.pdf"
+    },
+    {
+      "source": "/fuentes/cuarto.pdf",
+      "destination": "https://library.fibairef.basketball/images/documents/ea7a19dbbf2921897ab684cf7fed2c44/FIBA_4th_Referee_Guide_JAN2024_v1.pdf"
+    },
+    {
+      "source": "/fuentes/glosario.pdf",
+      "destination": "https://library.fibairef.basketball/images/documents/e775a9cfc5a2a0179cd23a75f3471017/FIBA_Glossary_v3_0_Oct2026_en_.pdf"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/"
+    }
   ]
 }

@@ -1,76 +1,26 @@
-import { useMemo, useState } from 'react'
-import senales from '../data/senales.json'
+import { useState } from 'react'
+import { Link } from 'react-router-dom'
+import { norm } from './Estudios.jsx'
 
-const norm = (s) => (s || '').toString().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
-const CATS = [
-  { id: 'numeros', label: 'Números' },
-  { id: 'reloj', label: 'Reloj' },
-  { id: 'tanteo', label: 'Tanteo' },
-  { id: 'administrativa', label: 'Admin.' },
-  { id: 'violacion', label: 'Violaciones' },
-  { id: 'falta', label: 'Faltas' },
+const topics = [
+  ['Reloj y puntos','Inicio, parada, falta, tiros de uno, dos y tres puntos'],
+  ['Administración del partido','Sustitución, tiempo muerto, anular canasta, cuenta, dirección y salto'],
+  ['Violaciones','Pasos, dobles, acompañamiento, 3, 5, 8 y 24 segundos, campo atrás, pie e interferencia'],
+  ['Dorsales del 00 al 24','Cómo comunicar el número del jugador a la mesa'],
+  ['Dorsales y contactos','40, 62, 78, 99, agarrón, bloqueo, pantalla ilegal, empujón y uso de las manos'],
+  ['Faltas y acción de tiro','Carga, cilindro, codos, golpe en la cabeza, control de equipo, tiro y pase'],
+  ['Faltas especiales y revisión','Doble, técnica, disruptiva (54), flagrante (55), descalificante, simulación, retraso (58), saque, IRS y challenge'],
+  ['Penalizaciones y tiros libres','Comunicación con la mesa y administración dentro y fuera de la zona']
 ]
-
 export default function Senales() {
-  const [cat, setCat] = useState(null)
-  const [q, setQ] = useState('')
-  const [sel, setSel] = useState(null)
-  const query = norm(q)
-
-  const list = useMemo(() => senales.filter(s =>
-    (!cat || s.categoria === cat) &&
-    (!query || norm(s.nombre).includes(query) || norm(s.descripcion).includes(query))
-  ), [cat, query])
-
-  return (
-    <div className="wrap">
-      <div className="page-head">
-        <p className="eyebrow">Apéndice A</p>
-        <h1>Señales</h1>
-        <p>Las {senales.length} señales oficiales de los árbitros FIBA, con su gráfica y descripción.</p>
-      </div>
-
-      <div className="search">
-        <span className="mag" aria-hidden="true">🔎</span>
-        <input value={q} onChange={e => setQ(e.target.value)} placeholder="Buscar señal: tiempo muerto, 24 segundos…" aria-label="Buscar señal" />
-      </div>
-
-      <div className="chips">
-        <button className={'chip' + (cat === null ? ' on' : '')} onClick={() => setCat(null)}>Todas</button>
-        {CATS.map(c => (
-          <button key={c.id} className={'chip' + (cat === c.id ? ' on' : '')} onClick={() => setCat(c.id)}>{c.label}</button>
-        ))}
-      </div>
-
-      {list.length === 0
-        ? <div className="empty"><div className="big">✋</div>No hay señales que coincidan.</div>
-        : (
-          <div className="signal-grid">
-            {list.map(s => (
-              <button className="signal-card" key={s.id} onClick={() => setSel(s)}>
-                <div className="pic">
-                  <img src={s.imagen_url} alt={s.nombre} loading="lazy" />
-                  <span className="tag">{s.categoria.slice(0, 3)}</span>
-                </div>
-                <div className="cap"><h3>{s.nombre}</h3></div>
-              </button>
-            ))}
-          </div>
-        )}
-
-      {sel && (
-        <div className="modal-bg" onClick={() => setSel(null)} role="dialog" aria-modal="true">
-          <div className="modal" onClick={e => e.stopPropagation()}>
-            <p className="eyebrow">Apéndice A · {sel.categoria}</p>
-            <h3 style={{ marginTop: 0 }}>{sel.nombre}</h3>
-            <div className="signal-modal-img"><img src={sel.imagen_url} alt={sel.nombre} /></div>
-            <p style={{ color: 'var(--text)', fontSize: 15 }}>{sel.descripcion}</p>
-            <button className="btn ghost" onClick={() => setSel(null)} style={{ marginTop: 14 }}>Cerrar</button>
-          </div>
-        </div>
-      )}
-
-      <p className="disclaimer">{senales.length} señales del manual de árbitros FIBA.</p>
-    </div>
-  )
+  const [q,setQ]=useState('')
+  const rows=topics.map(([title,detail],i)=>({title,detail,page:63+i})).filter(row=>norm(row.title+' '+row.detail).includes(norm(q)))
+  return <div className="wrap library">
+    <div className="lib-head"><p className="eyebrow">Apéndice A · FIBA 2026</p><h1>Señales</h1>
+      <p>Selecciona un tema para ver los gestos ilustrados en el reglamento.</p></div>
+    <Link className="changes" to="/leer/cambios?p=17">Nuevas señales en español <b>ES ↗</b></Link>
+    <div className="search"><span className="mag">⌕</span><input type="search" aria-label="Buscar señal" placeholder="Buscar señal o falta…" value={q} onChange={e=>setQ(e.target.value)}/></div>
+    {rows.map(row=><Link className="book" key={row.page} to={'/leer/obr?p='+row.page}><span><b>{row.title}</b><small>{row.detail}</small></span><span className="open-doc">Pág. {row.page} ↗</span></Link>)}
+    {!rows.length && <p>Sin resultados. Prueba con «tiro» o «reloj».</p>}
+  </div>
 }

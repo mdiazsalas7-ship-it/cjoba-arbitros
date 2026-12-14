@@ -1,0 +1,97 @@
+{
+  "obr": {
+    "title": "Reglamento",
+    "version": "2026 · v1.1",
+    "pages": 108,
+    "url": "https://assets.fiba.basketball/image/upload/documents-corporate-fiba-official-rules-2026-v1-1.pdf",
+    "mb": 7.5,
+    "language": "EN"
+  },
+  "obri": {
+    "title": "Interpretaciones",
+    "version": "2026 · v1.0",
+    "pages": 161,
+    "url": "https://assets.fiba.basketball/image/upload/documents-corporate-fiba-official-rules-2026-interpretations-v1-0.pdf",
+    "mb": 2.3,
+    "language": "EN"
+  },
+  "cambios": {
+    "title": "Cambios en español",
+    "version": "2026 · v1.1",
+    "pages": 26,
+    "url": "https://assets.fiba.basketball/image/upload/documents-corporate-fiba-official-rules-2026-rule-changes-v1-1-es.pdf",
+    "mb": 0.8,
+    "language": "ES"
+  },
+  "equipo": {
+    "title": "Equipamiento",
+    "version": "2026 · v1.0",
+    "pages": 32,
+    "url": "https://assets.fiba.basketball/image/upload/documents-corporate-fiba-official-rules-2026-equipment-v1-0.pdf",
+    "mb": 3.0,
+    "language": "EN"
+  },
+  "iot": {
+    "title": "Técnicas individuales (IOT)",
+    "version": "2026 · v3.0a",
+    "pages": 40,
+    "url": "https://library.fibairef.basketball/images/documents/224fd66bc61af7fa35c70a06a6c2940f/FIBA_Referee_Manual_IOT_v3_0a_Oct2026_en.pdf",
+    "mb": 5.8,
+    "language": "EN",
+    "path": "/fuentes/iot.pdf"
+  },
+  "2po": {
+    "title": "Dos árbitros (2PO nacional)",
+    "version": "2024 · v1.0a",
+    "pages": 76,
+    "url": "https://library.fibairef.basketball/images/documents/846f47339b197f3869f51e8d23b08afa/2024_FIBA_2PO_Manual_v1_0a.pdf",
+    "mb": 20.6,
+    "language": "EN",
+    "path": "/fuentes/2po.pdf"
+  },
+  "3po": {
+    "title": "Tres árbitros (3PO básico)",
+    "version": "2026 · v3.0a",
+    "pages": 59,
+    "url": "https://library.fibairef.basketball/images/documents/4d74a028de82e7ae5cbb849f6cbd6186/FIBA_Referee_Manual_Basic_3PO_v3_0a_Oct2026_en.pdf",
+    "mb": 7.3,
+    "language": "EN",
+    "path": "/fuentes/3po.pdf"
+  },
+  "avanzado": {
+    "title": "Tres árbitros (3PO avanzado)",
+    "version": "2026 · v3.0a",
+    "pages": 63,
+    "url": "https://library.fibairef.basketball/images/documents/e0072fec69d381d1f2272eb35cc5e4c4/FIBA_Referee_Manual_Advanced_3PO_v3_0a_.pdf",
+    "mb": 6.5,
+    "language": "EN",
+    "path": "/fuentes/avanzado.pdf"
+  },
+  "nacional": {
+    "title": "Tres árbitros (3PO nacional)",
+    "version": "2025 · v1.0",
+    "pages": 88,
+    "url": "https://library.fibairef.basketball/images/documents/a5f1318a9da314d13f1c0004959b8677/2025_FIBA_NF_3PO_Manual_v1_0.pdf",
+    "mb": 21.8,
+    "language": "EN",
+    "path": "/fuentes/nacional.pdf"
+  },
+  "cuarto": {
+    "title": "Cuarto árbitro",
+    "version": "2024 · v1.0",
+    "pages": 5,
+    "url": "https://library.fibairef.basketball/images/documents/ea7a19dbbf2921897ab684cf7fed2c44/FIBA_4th_Referee_Guide_JAN2024_v1.pdf",
+    "mb": 1.0,
+    "language": "EN",
+    "path": "/fuentes/cuarto.pdf"
+  },
+  "glosario": {
+    "title": "Glosario de arbitraje",
+    "version": "2026 · v3.0",
+    "pages": 30,
+    "url": "https://library.fibairef.basketball/images/documents/e775a9cfc5a2a0179cd23a75f3471017/FIBA_Glossary_v3_0_Oct2026_en_.pdf",
+    "mb": 0.9,
+    "language": "EN",
+    "path": "/fuentes/glosario.pdf"
+  }
+}

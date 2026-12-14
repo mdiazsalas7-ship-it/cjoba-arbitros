@@ -1,402 +1,401 @@
 [
- {
-  "id": "R-1",
-  "articulo": "Art. 1",
-  "titulo": "El juego",
-  "categoria": "El juego",
-  "n_secciones": 4,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-2",
-  "articulo": "Art. 2",
-  "titulo": "La cancha",
-  "categoria": "Cancha y equipamiento",
-  "n_secciones": 6,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-3",
-  "articulo": "Art. 3",
-  "titulo": "Equipamiento",
-  "categoria": "Cancha y equipamiento",
-  "n_secciones": 0,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-4",
-  "articulo": "Art. 4",
-  "titulo": "Los equipos",
-  "categoria": "Equipos",
-  "n_secciones": 4,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-5",
-  "articulo": "Art. 5",
-  "titulo": "Jugadores: lesión y asistencia",
-  "categoria": "Equipos",
-  "n_secciones": 8,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-6",
-  "articulo": "Art. 6",
-  "titulo": "El capitán",
-  "categoria": "Equipos",
-  "n_secciones": 2,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-7",
-  "articulo": "Art. 7",
-  "titulo": "Entrenador y primer ayudante",
-  "categoria": "Equipos",
-  "n_secciones": 10,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-8",
-  "articulo": "Art. 8",
-  "titulo": "Tiempo de juego, empate y prórroga",
-  "categoria": "Reglas de juego",
-  "n_secciones": 9,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-9",
-  "articulo": "Art. 9",
-  "titulo": "Inicio y final de cuarto o partido",
-  "categoria": "Reglas de juego",
-  "n_secciones": 7,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-10",
-  "articulo": "Art. 10",
-  "titulo": "Estado del balón",
-  "categoria": "Reglas de juego",
-  "n_secciones": 4,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-11",
-  "articulo": "Art. 11",
-  "titulo": "Posición de jugador y árbitro",
-  "categoria": "Reglas de juego",
-  "n_secciones": 2,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-12",
-  "articulo": "Art. 12",
-  "titulo": "Salto entre dos y posesión alterna",
-  "categoria": "Reglas de juego",
-  "n_secciones": 6,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-13",
-  "articulo": "Art. 13",
-  "titulo": "Cómo se juega el balón",
-  "categoria": "Reglas de juego",
-  "n_secciones": 3,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-14",
-  "articulo": "Art. 14",
-  "titulo": "Control del balón",
-  "categoria": "Reglas de juego",
-  "n_secciones": 1,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-15",
-  "articulo": "Art. 15",
-  "titulo": "Jugador en acción de tiro",
-  "categoria": "Reglas de juego",
-  "n_secciones": 1,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-16",
-  "articulo": "Art. 16",
-  "titulo": "Canasta: cuándo y su valor",
-  "categoria": "Reglas de juego",
-  "n_secciones": 2,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-17",
-  "articulo": "Art. 17",
-  "titulo": "Saque",
-  "categoria": "Reglas de juego",
-  "n_secciones": 4,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-18",
-  "articulo": "Art. 18",
-  "titulo": "Tiempo muerto",
-  "categoria": "Reglas de juego",
-  "n_secciones": 3,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-19",
-  "articulo": "Art. 19",
-  "titulo": "Sustitución",
-  "categoria": "Reglas de juego",
-  "n_secciones": 3,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-20",
-  "articulo": "Art. 20",
-  "titulo": "Partido perdido por incomparecencia",
-  "categoria": "Reglas de juego",
-  "n_secciones": 2,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-21",
-  "articulo": "Art. 21",
-  "titulo": "Partido perdido por inferioridad",
-  "categoria": "Reglas de juego",
-  "n_secciones": 2,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-22",
-  "articulo": "Art. 22",
-  "titulo": "Violaciones",
-  "categoria": "Violaciones",
-  "n_secciones": 2,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-23",
-  "articulo": "Art. 23",
-  "titulo": "Jugador y balón fuera de banda",
-  "categoria": "Violaciones",
-  "n_secciones": 2,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-24",
-  "articulo": "Art. 24",
-  "titulo": "Regate",
-  "categoria": "Violaciones",
-  "n_secciones": 2,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-25",
-  "articulo": "Art. 25",
-  "titulo": "Pasos (travelling)",
-  "categoria": "Violaciones",
-  "n_secciones": 2,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-26",
-  "articulo": "Art. 26",
-  "titulo": "Tres segundos",
-  "categoria": "Violaciones",
-  "n_secciones": 1,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-27",
-  "articulo": "Art. 27",
-  "titulo": "Jugador estrechamente marcado",
-  "categoria": "Violaciones",
-  "n_secciones": 2,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-28",
-  "articulo": "Art. 28",
-  "titulo": "Ocho segundos",
-  "categoria": "Violaciones",
-  "n_secciones": 1,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-29",
-  "articulo": "Art. 29",
-  "titulo": "Reloj de lanzamiento (24 s)",
-  "categoria": "Violaciones",
-  "n_secciones": 2,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-30",
-  "articulo": "Art. 30",
-  "titulo": "Balón devuelto a pista de defensa",
-  "categoria": "Violaciones",
-  "n_secciones": 3,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-31",
-  "articulo": "Art. 31",
-  "titulo": "Interposición e interferencia",
-  "categoria": "Violaciones",
-  "n_secciones": 3,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-32",
-  "articulo": "Art. 32",
-  "titulo": "Faltas",
-  "categoria": "Faltas",
-  "n_secciones": 1,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-33",
-  "articulo": "Art. 33",
-  "titulo": "Contacto: principios generales",
-  "categoria": "Faltas",
-  "n_secciones": 16,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-34",
-  "articulo": "Art. 34",
-  "titulo": "Falta personal",
-  "categoria": "Faltas",
-  "n_secciones": 2,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-35",
-  "articulo": "Art. 35",
-  "titulo": "Falta doble",
-  "categoria": "Faltas",
-  "n_secciones": 2,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-36",
-  "articulo": "Art. 36",
-  "titulo": "Falta técnica",
-  "categoria": "Faltas",
-  "n_secciones": 3,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-37",
-  "articulo": "Art. 37",
-  "titulo": "Falta antideportiva",
-  "categoria": "Faltas",
-  "n_secciones": 2,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-38",
-  "articulo": "Art. 38",
-  "titulo": "Falta descalificante",
-  "categoria": "Faltas",
-  "n_secciones": 3,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-39",
-  "articulo": "Art. 39",
-  "titulo": "Pelea",
-  "categoria": "Faltas",
-  "n_secciones": 3,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-40",
-  "articulo": "Art. 40",
-  "titulo": "Límite de faltas y descalificaciones",
-  "categoria": "Provisiones generales",
-  "n_secciones": 6,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-41",
-  "articulo": "Art. 41",
-  "titulo": "Faltas de equipo: penalización",
-  "categoria": "Provisiones generales",
-  "n_secciones": 2,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-42",
-  "articulo": "Art. 42",
-  "titulo": "Situaciones especiales",
-  "categoria": "Provisiones generales",
-  "n_secciones": 2,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-43",
-  "articulo": "Art. 43",
-  "titulo": "Tiros libres",
-  "categoria": "Provisiones generales",
-  "n_secciones": 3,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-44",
-  "articulo": "Art. 44",
-  "titulo": "Errores rectificables",
-  "categoria": "Provisiones generales",
-  "n_secciones": 6,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-45",
-  "articulo": "Art. 45",
-  "titulo": "Oficiales, mesa y comisario",
-  "categoria": "Oficiales y mesa",
-  "n_secciones": 7,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-46",
-  "articulo": "Art. 46",
-  "titulo": "Árbitro principal: deberes",
-  "categoria": "Oficiales y mesa",
-  "n_secciones": 14,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-47",
-  "articulo": "Art. 47",
-  "titulo": "Árbitros: deberes y poderes",
-  "categoria": "Oficiales y mesa",
-  "n_secciones": 8,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-48",
-  "articulo": "Art. 48",
-  "titulo": "Anotador y ayudante: deberes",
-  "categoria": "Oficiales y mesa",
-  "n_secciones": 3,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-49",
-  "articulo": "Art. 49",
-  "titulo": "Cronometrador: deberes",
-  "categoria": "Oficiales y mesa",
-  "n_secciones": 4,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- },
- {
-  "id": "R-50",
-  "articulo": "Art. 50",
-  "titulo": "Operador del reloj de lanzamiento",
-  "categoria": "Oficiales y mesa",
-  "n_secciones": 5,
-  "enlace_oficial": "https://refereeing.fiba.basketball/en/rules"
- }
+  {
+    "id": "1",
+    "title": "Definiciones",
+    "category": "El juego",
+    "page": 5,
+    "guide": "Cada equipo juega con cinco en cancha. En esta edición, las referencias al comisario también incluyen al delegado técnico."
+  },
+  {
+    "id": "2",
+    "title": "La cancha",
+    "category": "Cancha y equipamiento",
+    "page": 6,
+    "guide": "La cancha mide 28 × 15 m por el interior de las líneas. La edición 2026 aclara cómo combinar los colores de las líneas sin perder contraste."
+  },
+  {
+    "id": "3",
+    "title": "Equipamiento",
+    "category": "Cancha y equipamiento",
+    "page": 11,
+    "guide": "Consulta los requisitos del tablero, el aro, el balón, el marcador y los relojes en el documento de equipamiento."
+  },
+  {
+    "id": "4",
+    "title": "Los equipos",
+    "category": "Equipos",
+    "page": 12,
+    "guide": "La lista admite hasta doce jugadores habilitados. Las medias deben compartir el color dominante del equipo, aunque queden ocultas."
+  },
+  {
+    "id": "5",
+    "title": "Jugadores · lesión y asistencia",
+    "category": "Equipos",
+    "page": 14,
+    "guide": "Si un jugador recibe asistencia, comprueba si debe salir y si hay una excepción por tiempo muerto o por falta de sustitutos."
+  },
+  {
+    "id": "6",
+    "title": "El capitán",
+    "category": "Equipos",
+    "page": 14,
+    "guide": "El capitán puede pedir una aclaración con respeto cuando el balón está muerto y el reloj detenido."
+  },
+  {
+    "id": "7",
+    "title": "Entrenador y primer ayudante",
+    "category": "Equipos",
+    "page": 15,
+    "guide": "El entrenador confirma la lista y señala los cinco titulares al menos diez minutos antes del inicio."
+  },
+  {
+    "id": "8",
+    "title": "Tiempo de juego, empate y prórroga",
+    "category": "Reglas de juego",
+    "page": 16,
+    "guide": "Se juegan cuatro cuartos de diez minutos. Si hay empate, se disputan prórrogas de cinco minutos hasta desempatar."
+  },
+  {
+    "id": "9",
+    "title": "Inicio y final de cuarto o partido",
+    "category": "Reglas de juego",
+    "page": 16,
+    "guide": "El primer cuarto comienza cuando el árbitro suelta el balón en el salto inicial. Los demás períodos empiezan con el balón a disposición de quien saca."
+  },
+  {
+    "id": "10",
+    "title": "Estado del balón",
+    "category": "Reglas de juego",
+    "page": 17,
+    "guide": "Una señal o un silbato puede producirse con el balón en el aire. El momento del lanzamiento ayuda a decidir si vale la canasta."
+  },
+  {
+    "id": "11",
+    "title": "Posición de jugador y árbitro",
+    "category": "Reglas de juego",
+    "page": 18,
+    "guide": "Un jugador en el aire conserva la ubicación del último punto del suelo que tocó. Esto importa en triples y jugadas cerca de la línea lateral."
+  },
+  {
+    "id": "12",
+    "title": "Salto entre dos y posesión alterna",
+    "category": "Reglas de juego",
+    "page": 18,
+    "guide": "Tras el salto inicial, la flecha indica quién tiene el siguiente saque por posesión alterna. Se invierte al terminar ese saque."
+  },
+  {
+    "id": "13",
+    "title": "Cómo se juega el balón",
+    "category": "Reglas de juego",
+    "page": 20,
+    "guide": "Jugar el balón deliberadamente con el pie o la pierna es violación. El contacto accidental con la pierna es legal."
+  },
+  {
+    "id": "14",
+    "title": "Control del balón",
+    "category": "Reglas de juego",
+    "page": 20,
+    "guide": "El control de equipo continúa durante los pases entre compañeros y termina cuando un rival controla el balón, queda muerto o sale de la mano en un tiro."
+  },
+  {
+    "id": "15",
+    "title": "Jugador en acción de tiro",
+    "category": "Reglas de juego",
+    "page": 20,
+    "guide": "En un tiro en suspensión observa cuándo suben los hombros y el balón hacia el aro. En una entrada, identifica el control y la continuidad del gesto. La acción de tiro exige pista delantera salvo la última acción antes de agotarse el reloj de partido o de lanzamiento."
+  },
+  {
+    "id": "16",
+    "title": "Canasta · cuándo y su valor",
+    "category": "Reglas de juego",
+    "page": 21,
+    "guide": "Un tiro libre vale un punto. Una canasta de campo vale dos o tres según la zona de lanzamiento."
+  },
+  {
+    "id": "17",
+    "title": "Saque",
+    "category": "Reglas de juego",
+    "page": 22,
+    "guide": "El jugador tiene cinco segundos para soltar el balón desde que lo tiene a su disposición. Distingue un saque desde un punto fijo del saque tras canasta."
+  },
+  {
+    "id": "18",
+    "title": "Tiempo muerto",
+    "category": "Reglas de juego",
+    "page": 24,
+    "guide": "Cada tiempo muerto dura un minuto. Hay dos por equipo en la primera mitad y tres en la segunda, con un máximo de dos en los últimos dos minutos del cuarto final. Hay uno por prórroga."
+  },
+  {
+    "id": "19",
+    "title": "Sustitución",
+    "category": "Reglas de juego",
+    "page": 26,
+    "guide": "El sustituto solicita el cambio en la mesa y espera la autorización del árbitro para entrar."
+  },
+  {
+    "id": "20",
+    "title": "Partido perdido por incomparecencia",
+    "category": "Reglas de juego",
+    "page": 27,
+    "guide": "Si a los quince minutos de la hora prevista un equipo no puede presentar cinco jugadores listos, puede perder por incomparecencia."
+  },
+  {
+    "id": "21",
+    "title": "Partido perdido por inferioridad",
+    "category": "Reglas de juego",
+    "page": 28,
+    "guide": "Si durante el partido quedan menos de dos jugadores de un equipo listos en cancha, ese equipo pierde por inferioridad."
+  },
+  {
+    "id": "22",
+    "title": "Violaciones",
+    "category": "Violaciones",
+    "page": 29,
+    "guide": "La sanción habitual por una violación es un saque del rival desde el punto más cercano permitido. Algunas reglas prevén otra reanudación."
+  },
+  {
+    "id": "23",
+    "title": "Jugador y balón fuera de banda",
+    "category": "Violaciones",
+    "page": 29,
+    "guide": "Si el balón sale, identifica al último jugador que lo tocó. Pisar una línea limítrofe con el balón controlado también es salir."
+  },
+  {
+    "id": "24",
+    "title": "Regate",
+    "category": "Violaciones",
+    "page": 29,
+    "guide": "Después de terminar el drible, para volver a botar debe haberse perdido el control por un tiro, un toque rival o un pase o pérdida accidental en que intervino otro jugador."
+  },
+  {
+    "id": "25",
+    "title": "Pasos (travelling)",
+    "category": "Violaciones",
+    "page": 30,
+    "guide": "Para decidir si hay pasos, identifica el control del balón, los apoyos y el pie de pivote. Al arrancar desde parado, suelta el balón antes de levantar el pie de pivote."
+  },
+  {
+    "id": "26",
+    "title": "Tres segundos",
+    "category": "Violaciones",
+    "page": 31,
+    "guide": "Los tres segundos en la zona rival se cuentan con control de equipo en pista delantera y el reloj en marcha. Hay excepciones para salir de la zona o finalizar una jugada."
+  },
+  {
+    "id": "27",
+    "title": "Jugador estrechamente marcado",
+    "category": "Violaciones",
+    "page": 32,
+    "guide": "Quien sostiene el balón con un defensor activo en posición legal a un metro o menos debe pasar, lanzar o iniciar el drible en cinco segundos."
+  },
+  {
+    "id": "28",
+    "title": "Ocho segundos",
+    "category": "Violaciones",
+    "page": 32,
+    "guide": "El equipo dispone de ocho segundos para pasar a pista delantera. Al cruzar en drible deben pasar ambos pies y el balón."
+  },
+  {
+    "id": "29",
+    "title": "Reloj de lanzamiento (24 s)",
+    "category": "Violaciones",
+    "page": 32,
+    "guide": "El lanzamiento debe salir antes de la señal de 24 segundos y luego tocar el aro o entrar. Si el mismo equipo recupera el balón tras tocar el aro rival, dispone de 14 segundos."
+  },
+  {
+    "id": "30",
+    "title": "Balón devuelto a pista de defensa",
+    "category": "Violaciones",
+    "page": 35,
+    "guide": "Para decidir un campo atrás, revisa el control en ataque, el último toque en pista delantera y quién toca primero el balón en defensa."
+  },
+  {
+    "id": "31",
+    "title": "Interposición e interferencia",
+    "category": "Violaciones",
+    "page": 35,
+    "guide": "En un tapón, fíjate en la altura del balón, su trayectoria y si tocó el tablero. El contacto con el aro o la red también puede afectar la decisión."
+  },
+  {
+    "id": "32",
+    "title": "Faltas",
+    "category": "Faltas",
+    "page": 37,
+    "guide": "Una falta puede deberse a contacto ilegal o a conducta antideportiva. La clase de falta determina la sanción."
+  },
+  {
+    "id": "33",
+    "title": "Contacto · principios generales",
+    "category": "Faltas",
+    "page": 37,
+    "guide": "Estudia el cilindro, la verticalidad, la posición legal de defensa, las pantallas y el semicírculo de no carga antes de decidir entre bloqueo y carga."
+  },
+  {
+    "id": "34",
+    "title": "Falta personal",
+    "category": "Faltas",
+    "page": 42,
+    "guide": "Para sancionar el contacto personal revisa si había acción de tiro, la cuenta de faltas de equipo y las condiciones especiales del saque."
+  },
+  {
+    "id": "35",
+    "title": "Falta doble",
+    "category": "Faltas",
+    "page": 43,
+    "guide": "Una doble falta exige contactos físicos entre los mismos dos rivales casi al mismo tiempo. Comprueba además la combinación admitida de tipos de falta."
+  },
+  {
+    "id": "36",
+    "title": "Falta técnica",
+    "category": "Faltas",
+    "page": 43,
+    "guide": "Las técnicas se dividen en dos categorías. Para un jugador, dos de categoría 1 o una de categoría 1 más una flagrante implican descalificación. La categoría 2 no entra en esa combinación."
+  },
+  {
+    "id": "37",
+    "title": "Falta disruptiva",
+    "category": "Faltas",
+    "page": 45,
+    "guide": "Un contacto innecesario sin intención legítima de jugar el balón para cortar una transición antes del tiro puede ser disruptivo. Se conceden tiros libres y saque en ataque. Suma falta de equipo y queda fuera de la combinación de descalificación."
+  },
+  {
+    "id": "38",
+    "title": "Falta flagrante",
+    "category": "Faltas",
+    "page": 46,
+    "guide": "Un contacto excesivo, peligroso o ajeno a una acción legítima de baloncesto puede ser flagrante. Dos flagrantes o una flagrante y una técnica de categoría 1 descalifican al jugador."
+  },
+  {
+    "id": "39",
+    "title": "Falta descalificante",
+    "category": "Faltas",
+    "page": 47,
+    "guide": "Una conducta gravemente antideportiva puede provocar la descalificación directa. La penalización depende de quién la cometió y de si hubo contacto."
+  },
+  {
+    "id": "40",
+    "title": "Pelea",
+    "category": "Faltas",
+    "page": 48,
+    "guide": "Durante una pelea o una situación que pueda provocarla, salir de la zona de banco puede suponer descalificación. Revisa las excepciones para ayudar a restablecer el orden."
+  },
+  {
+    "id": "41",
+    "title": "Límites de faltas y descalificación del partido",
+    "category": "Provisiones generales",
+    "page": 50,
+    "guide": "Al cometer la quinta falta el jugador debe salir. Distingue este límite de la descalificación por combinación de faltas y de las sanciones al entrenador."
+  },
+  {
+    "id": "42",
+    "title": "Faltas de equipo · penalización",
+    "category": "Provisiones generales",
+    "page": 50,
+    "guide": "Tras cuatro faltas de equipo en un cuarto, una nueva personal defensiva sobre un jugador que no lanza normalmente da dos tiros libres. Revisa las excepciones de control de equipo y saque."
+  },
+  {
+    "id": "43",
+    "title": "Situaciones especiales",
+    "category": "Provisiones generales",
+    "page": 51,
+    "guide": "Si se acumulan infracciones con el reloj parado, identifica cada sanción en orden y comprueba cuáles se compensan antes de reanudar."
+  },
+  {
+    "id": "44",
+    "title": "Tiros libres",
+    "category": "Provisiones generales",
+    "page": 51,
+    "guide": "El tirador dispone de cinco segundos desde que recibe el balón a su disposición. Las restricciones de entrada al rebote dependen de la posición de cada jugador."
+  },
+  {
+    "id": "45",
+    "title": "Errores rectificables",
+    "category": "Provisiones generales",
+    "page": 53,
+    "guide": "Identifica la categoría del error, el momento en que se detectó y el plazo de corrección. No todos los errores admiten el mismo procedimiento."
+  },
+  {
+    "id": "46",
+    "title": "Árbitros, oficiales de mesa y comisario",
+    "category": "Oficiales y mesa",
+    "page": 57,
+    "guide": "Distingue las funciones del equipo arbitral, la mesa y el comisario o delegado técnico."
+  },
+  {
+    "id": "47",
+    "title": "Árbitro principal · deberes",
+    "category": "Oficiales y mesa",
+    "page": 57,
+    "guide": "El árbitro principal revisa el material, dirige al equipo arbitral y resuelve los desacuerdos de criterio previstos por el reglamento."
+  },
+  {
+    "id": "48",
+    "title": "Árbitros · deberes y poderes",
+    "category": "Oficiales y mesa",
+    "page": 58,
+    "guide": "Consulta cuándo comienza y termina la autoridad de los árbitros y cómo comunicar las decisiones durante el partido."
+  },
+  {
+    "id": "49",
+    "title": "Anotador y ayudante · deberes",
+    "category": "Oficiales y mesa",
+    "page": 59,
+    "guide": "El anotador registra puntos, faltas, tiempos muertos y posesión alterna. El ayudante coordina el marcador con el acta."
+  },
+  {
+    "id": "50",
+    "title": "Cronometrador",
+    "category": "Oficiales y mesa",
+    "page": 60,
+    "guide": "El cronometrador controla el tiempo de juego, las pausas y los intervalos. También comunica las faltas y descalificaciones previstas."
+  },
+  {
+    "id": "51",
+    "title": "Operador del reloj de lanzamiento",
+    "category": "Oficiales y mesa",
+    "page": 61,
+    "guide": "El operador decide cuándo iniciar, detener, mantener o reiniciar la cuenta de lanzamiento a 14 o 24 segundos según la situación."
+  },
+  {
+    "id": "A",
+    "title": "Señales de los árbitros",
+    "category": "Apéndices",
+    "page": 63,
+    "guide": "Consulta los gestos de reloj, tanteo, sustitución, violaciones y faltas. Las señales 54, 55 y 58 corresponden a disruptiva, flagrante y retraso del juego."
+  },
+  {
+    "id": "B",
+    "title": "Acta del partido",
+    "category": "Apéndices",
+    "page": 71,
+    "guide": "El acta distingue DI para la disruptiva y FL para la flagrante. Revisa qué anotaciones se rodean con un círculo para controlar la descalificación."
+  },
+  {
+    "id": "C",
+    "title": "Procedimiento de protesta",
+    "category": "Apéndices",
+    "page": 81,
+    "guide": "Identifica los motivos admitidos, quién comunica la protesta al equipo arbitral y los plazos para presentarla."
+  },
+  {
+    "id": "D",
+    "title": "Clasificación de equipos",
+    "category": "Apéndices",
+    "page": 82,
+    "guide": "Incluye los criterios de desempate y el orden de clasificación de equipos eliminados en fases del torneo."
+  },
+  {
+    "id": "E",
+    "title": "Tiempos muertos para medios",
+    "category": "Apéndices",
+    "page": 96,
+    "guide": "Revisa cómo se aplican las pausas para medios cuando la competición las utiliza."
+  },
+  {
+    "id": "F",
+    "title": "Revisión instantánea (IRS)",
+    "category": "Apéndices",
+    "page": 97,
+    "guide": "Consulta qué puede revisarse en video, en qué momento y cómo solicita el entrenador una revisión de jugada (challenge)."
+  }
 ]

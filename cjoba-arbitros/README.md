@@ -1,23 +1,20 @@
-# Árbitro Virtual · App de árbitros de baloncesto
+# Árbitro Virtual · Baloncesto 5×5
 
-App web para formar y apoyar a árbitros de baloncesto, basada en el reglamento FIBA 2024 (OBR).
-Tres áreas:
+Esta carpeta es la aplicación de Vercel. Usa Node 22 o 24 y ejecuta aquí los comandos de npm.
 
-- **Estudios** — el reglamento completo (50 artículos, 195 sub-artículos) con buscador.
-- **Juegos** — trivia con marcador, 49 preguntas basadas en el reglamento.
-- **Interactiva** — jugadas dudosas de la comunidad, conectadas a Firestore.
+- Biblioteca con guías propias en español, índice de los 51 artículos y 6 apéndices y acceso por referencia OBRI.
+- Lector de los PDF originales de FIBA con zoom, selección de página y guardado local opcional.
+- Señales ilustradas del apéndice A, videos y comunidad.
 
-Stack: **Vite + React + React Router + Firebase**. Pensada para móvil. Despliegue en **Vercel**.
+El reglamento v1.1 y las interpretaciones v1.0 corresponden al 1 de octubre de 2026. Los originales están en inglés, salvo el documento de cambios en español. Las versiones de los manuales se indican por separado. Verifica las ediciones en [FIBA](https://about.fiba.basketball/en/services/resource-hub/downloads).
 
-> Aviso: los textos del reglamento son resúmenes redactados con palabras propias, **no** el
-> texto literal de FIBA. Verifica cada dato contra el OBR 2024 oficial antes de usar la app
-> para formar o certificar.
+Al cambiar de edición, revisa los números y las páginas en reglas.json y obri.json. Actualiza las URL, versiones, tamaño y número de páginas en documentos.json y las rutas de los manuales en vercel.json. El lector usa la URL original como clave para la copia local. Cada usuario guarda los PDF de su elección desde el lector. El dispositivo puede borrar los datos si falta espacio.
 
----
+Para probar el cambio usa npm ci, npm run build y npm run preview. Verifica las pestañas, las referencias 37-2 y 29/51-57, una señal, el acceso a los manuales y la recarga sin conexión tras guardar un PDF.
 
 ## 1. Probar en tu computadora (opcional)
 
-Necesitas tener instalado [Node.js](https://nodejs.org) (versión 18 o superior).
+Necesitas tener instalado [Node.js](https://nodejs.org) (versión 22 o 24).
 
 ```bash
 npm install
@@ -52,7 +49,7 @@ Cada vez que hagas `git push`, Vercel vuelve a desplegar solo.
 
 ## 4. Activar la comunidad (Firestore)
 
-Las áreas de Estudios y Juegos funcionan sin configurar nada: los datos van dentro de la app.
+La biblioteca funciona sin iniciar sesión. Para abrir un documento por primera vez se necesita conexión.
 El área Interactiva intenta usar **Firestore**; si no está activo, las jugadas se muestran solo
 en la sesión actual. Para guardarlas de verdad:
 
@@ -107,10 +104,10 @@ en la sesión actual. Para guardarlas de verdad:
 
 ```
 src/
-  data/          contenido del reglamento (reglas, subarticulos, trivia, casos)
-  pages/         Estudios, Juegos, Interactiva
+  data/          índices, guías, documentos, casos y videos
+  pages/         Estudios, Lector, Senales, Videos, Interactiva
   firebase.js    conexión con Firebase
-  App.jsx        navegación entre las tres áreas
+  App.jsx        navegación entre las cuatro áreas
   index.css      diseño
 ```
 

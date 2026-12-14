@@ -67,9 +67,9 @@ export default function Interactiva() {
   return (
     <div className="wrap">
       <div className="page-head">
-        <p className="eyebrow">Comunidad arbitral</p>
+        <p className="eyebrow">Comunidad de baloncesto</p>
         <h1>Jugadas dudosas</h1>
-        <p>¿Una jugada que te dejó dudando? Súbela con foto y deja que otros árbitros la analicen.</p>
+        <p>¿Una jugada que te dejó dudando? Súbela con foto y analízala con jugadores, entrenadores y árbitros.</p>
       </div>
 
       {user ? (
@@ -88,7 +88,7 @@ export default function Interactiva() {
         </div>
       ) : (
         <div className="case" style={{ marginBottom: 18, textAlign: 'center' }}>
-          <p style={{ color: 'var(--muted)', margin: '4px 0 12px' }}>Inicia sesión para publicar tu jugada y opinar sobre las de otros árbitros.</p>
+          <p style={{ color: 'var(--muted)', margin: '4px 0 12px' }}>Inicia sesión para publicar tu jugada y opinar sobre las de la comunidad.</p>
           <button className="btn" onClick={login}>Entrar con Google</button>
         </div>
       )}

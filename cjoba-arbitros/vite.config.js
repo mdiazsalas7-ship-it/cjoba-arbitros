@@ -2,7 +2,17 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 
+import documents from './src/data/documentos.json'
+
+// Los manuales no permiten lectura directa desde otro origen. En producción se usa vercel.json.
+const proxy = Object.fromEntries(Object.values(documents).filter(doc=>doc.path).map(doc=>{
+  const url = new URL(doc.url)
+  return [doc.path, { target:url.origin, changeOrigin:true, rewrite:()=>url.pathname }]
+}))
+
 export default defineConfig({
+  server: { proxy },
+  preview: { proxy },
   plugins: [
     react(),
     VitePWA({
@@ -11,7 +21,7 @@ export default defineConfig({
       manifest: {
         name: 'Árbitro Virtual',
         short_name: 'Árbitro V.',
-        description: 'Reglamento, señales, trivia y comunidad para árbitros de baloncesto.',
+        description: 'Reglas FIBA 5×5, interpretaciones y manuales para jugadores, entrenadores y árbitros.',
         lang: 'es',
         dir: 'ltr',
         theme_color: '#0C0D11',
@@ -27,8 +37,9 @@ export default defineConfig({
         ]
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,png,svg,woff2}'],
+        globPatterns: ['**/*.{js,mjs,css,html,png,svg,woff2}'],
         navigateFallback: '/index.html',
+        navigateFallbackDenylist: [/^\/fuentes\//],
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024
       }
     })
