@@ -1,26 +1,16 @@
-import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { norm } from './Estudios.jsx'
+import gestures from '../data/senales.json'
 
-const topics = [
-  ['Reloj y puntos','Inicio, parada, falta, tiros de uno, dos y tres puntos'],
-  ['Administración del partido','Sustitución, tiempo muerto, anular canasta, cuenta, dirección y salto'],
-  ['Violaciones','Pasos, dobles, acompañamiento, 3, 5, 8 y 24 segundos, campo atrás, pie e interferencia'],
-  ['Dorsales del 00 al 24','Cómo comunicar el número del jugador a la mesa'],
-  ['Dorsales y contactos','40, 62, 78, 99, agarrón, bloqueo, pantalla ilegal, empujón y uso de las manos'],
-  ['Faltas y acción de tiro','Carga, cilindro, codos, golpe en la cabeza, control de equipo, tiro y pase'],
-  ['Faltas especiales y revisión','Doble, técnica, disruptiva (54), flagrante (55), descalificante, simulación, retraso (58), saque, IRS y challenge'],
-  ['Penalizaciones y tiros libres','Comunicación con la mesa y administración dentro y fuera de la zona']
-]
-export default function Senales() {
-  const [q,setQ]=useState('')
-  const rows=topics.map(([title,detail],i)=>({title,detail,page:63+i})).filter(row=>norm(row.title+' '+row.detail).includes(norm(q)))
-  return <div className="wrap library">
-    <div className="lib-head"><p className="eyebrow">Apéndice A · FIBA 2026</p><h1>Señales</h1>
-      <p>Selecciona un tema para ver los gestos ilustrados en el reglamento.</p></div>
-    <Link className="changes" to="/leer/cambios?p=17">Nuevas señales en español <b>ES ↗</b></Link>
-    <div className="search"><span className="mag">⌕</span><input type="search" aria-label="Buscar señal" placeholder="Buscar señal o falta…" value={q} onChange={e=>setQ(e.target.value)}/></div>
-    {rows.map(row=><Link className="book" key={row.page} to={'/leer/obr?p='+row.page}><span><b>{row.title}</b><small>{row.detail}</small></span><span className="open-doc">Pág. {row.page} ↗</span></Link>)}
-    {!rows.length && <p>Sin resultados. Prueba con «tiro» o «reloj».</p>}
-  </div>
+export const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim()
+
+export function Signals({query}) {
+  const results = gestures.filter(g=>/^\d+$/.test(query) ? String(g.num)===query : norm(g.title+' '+g.desc).includes(query))
+  return <>
+    <Link className="notice" to="/leer/cambios?p=17">Señales nuevas de 2026 <span>Ver PDF ↗</span></Link>
+    <p className="note">Apéndice A · {results.length} {results.length===1?'señal':'señales'}</p>
+    {results.map(g=><Link className="row" key={g.num} to={'/leer/obr?p='+g.page+'&s='+g.num}>
+      <span className="idx">{g.num}</span><span className="body"><b>{g.title}</b><small>{g.desc}</small></span><span aria-hidden="true">›</span>
+    </Link>)}
+    {!results.length && <p>Sin coincidencias. Prueba con «reloj» o «falta».</p>}
+  </>
 }

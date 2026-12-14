@@ -7,7 +7,7 @@ import documents from './src/data/documentos.json'
 // Los manuales no permiten lectura directa desde otro origen. En producción se usa vercel.json.
 const proxy = Object.fromEntries(Object.values(documents).filter(doc=>doc.path).map(doc=>{
   const url = new URL(doc.url)
-  return [doc.path, { target:url.origin, changeOrigin:true, rewrite:()=>url.pathname }]
+  return [doc.path, { target:url.origin, changeOrigin:true, rewrite:()=>url.pathname+url.search }]
 }))
 
 export default defineConfig({
@@ -37,7 +37,14 @@ export default defineConfig({
         ]
       },
       workbox: {
-        globPatterns: ['**/*.{js,mjs,css,html,png,svg,woff2}'],
+        globPatterns: ['**/*.{js,mjs,css,html,png,svg,woff2,json}'],
+        globIgnores: ['lector-*/**'],
+        runtimeCaching: [{
+          urlPattern: ({url}) => (url.origin === self.location.origin && url.pathname.startsWith('/lector-0.4.9/')) ||
+            (url.hostname === 'firefox-settings-attachments.cdn.mozilla.net' && url.pathname.startsWith('/main-workspace/translations-models/')),
+          handler: 'CacheFirst',
+          options: { cacheName: 'lectura-es-049', cacheableResponse: { statuses: [200] } }
+        }],
         navigateFallback: '/index.html',
         navigateFallbackDenylist: [/^\/fuentes\//],
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024

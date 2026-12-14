@@ -169,7 +169,7 @@
   },
   {
     "id": "25",
-    "title": "Pasos (travelling)",
+    "title": "Pasos",
     "category": "Violaciones",
     "page": 30,
     "guide": "Para decidir si hay pasos, identifica el control del balón, los apoyos y el pie de pivote. Al arrancar desde parado, suelta el balón antes de levantar el pie de pivote."
@@ -282,35 +282,35 @@
   {
     "id": "41",
     "title": "Límites de faltas y descalificación del partido",
-    "category": "Provisiones generales",
+    "category": "Disposiciones generales",
     "page": 50,
     "guide": "Al cometer la quinta falta el jugador debe salir. Distingue este límite de la descalificación por combinación de faltas y de las sanciones al entrenador."
   },
   {
     "id": "42",
     "title": "Faltas de equipo · penalización",
-    "category": "Provisiones generales",
+    "category": "Disposiciones generales",
     "page": 50,
     "guide": "Tras cuatro faltas de equipo en un cuarto, una nueva personal defensiva sobre un jugador que no lanza normalmente da dos tiros libres. Revisa las excepciones de control de equipo y saque."
   },
   {
     "id": "43",
     "title": "Situaciones especiales",
-    "category": "Provisiones generales",
+    "category": "Disposiciones generales",
     "page": 51,
     "guide": "Si se acumulan infracciones con el reloj parado, identifica cada sanción en orden y comprueba cuáles se compensan antes de reanudar."
   },
   {
     "id": "44",
     "title": "Tiros libres",
-    "category": "Provisiones generales",
+    "category": "Disposiciones generales",
     "page": 51,
     "guide": "El tirador dispone de cinco segundos desde que recibe el balón a su disposición. Las restricciones de entrada al rebote dependen de la posición de cada jugador."
   },
   {
     "id": "45",
     "title": "Errores rectificables",
-    "category": "Provisiones generales",
+    "category": "Disposiciones generales",
     "page": 53,
     "guide": "Identifica la categoría del error, el momento en que se detectó y el plazo de corrección. No todos los errores admiten el mismo procedimiento."
   },
@@ -393,9 +393,9 @@
   },
   {
     "id": "F",
-    "title": "Revisión instantánea (IRS)",
+    "title": "Revisión instantánea",
     "category": "Apéndices",
     "page": 97,
-    "guide": "Consulta qué puede revisarse en video, en qué momento y cómo solicita el entrenador una revisión de jugada (challenge)."
+    "guide": "Consulta qué puede revisarse en video, en qué momento y cómo solicita el entrenador una revisión de jugada."
   }
 ]

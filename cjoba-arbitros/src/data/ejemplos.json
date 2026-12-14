@@ -1,0 +1,14 @@
+{
+  "2-5":["¿Se pueden pintar de distinto color las dos líneas de triple?","No. La misma marca debe tener el mismo color en ambas mitades de la cancha."],
+  "15-2":["Un jugador detiene el drible con ambos pies apoyados y recibe una falta antes de elevar el balón. ¿Ya estaba lanzando?","No. Para este tiro todavía faltaba el movimiento ascendente de los hombros y del balón hacia la canasta."],
+  "24-2":["Antes de empezar a botar, un jugador lanza el balón contra el tablero y vuelve a cogerlo. ¿Puede iniciar el drible?","Sí, en esta situación puede botar, pasar o tirar."],
+  "25-2":["Un jugador cae con la pelota en las manos y se desliza por el impulso. ¿Son pasos?","La caída y el deslizamiento por inercia son legales. Si después rueda para esquivar al defensor o intenta levantarse con la pelota agarrada, comete pasos."],
+  "25-3":["Un jugador en el suelo consigue el balón. ¿Cómo puede levantarse?","Puede pasar el balón o comenzar a botar desde el suelo y levantarse sin dejar de botar. Si se levanta con la pelota agarrada, comete pasos."],
+  "29/51-57":["El reloj de lanzamiento está apagado. El ataque falla sin tocar el aro y el defensor desvía el balón fuera. ¿Se reinicia la cuenta?","En este ejemplo el ataque conserva el saque en pista delantera. Con 15,5 o 12 segundos para el final, se mantiene el tiempo de partido restante y la pantalla de posesión sigue apagada."],
+  "37-2":["En un contraataque, un defensor agarra el brazo del atacante para frenarlo antes del tiro, sin intentar jugar el balón. ¿Qué se sanciona?","Falta disruptiva. El contacto innecesario cortó la transición antes de iniciarse la acción de tiro."],
+  "37-3":["Un defensor tira de la camiseta del atacante para frenar la transición antes de que inicie el tiro. ¿Qué corresponde?","Falta disruptiva. El defensor interrumpió la transición sin intentar jugar directamente la pelota."],
+  "37-4":["¿Se aplica el criterio de cortar la transición si el atacante ya inició el tiro?","Ese criterio termina cuando empieza la acción de tiro. Hay que valorar el contacto como personal o flagrante según su naturaleza y gravedad."],
+  "37-5":["Al intentar jugar el balón en transición, un defensor golpea el antebrazo del atacante. ¿Es siempre disruptiva?","No. La transición por sí sola no basta. Si el contacto ilegal no reúne criterios de falta disruptiva ni flagrante, se sanciona una personal."],
+  "38-2":["Un defensor golpea con fuerza excesiva al jugador que bota junto a la banda, sin realizar una acción legítima de baloncesto. ¿Qué corresponde?","Falta flagrante por la naturaleza y la intensidad del contacto."],
+  "38-3":["Un defensor invade de forma temeraria el espacio de caída del tirador, que aterriza sobre su pie y se lesiona. ¿Qué se sanciona?","Una falta flagrante. En esta jugada el defensor originó un contacto peligroso al ocupar el espacio de caída."]
+}

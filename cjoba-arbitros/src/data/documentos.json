@@ -16,7 +16,7 @@
     "language": "EN"
   },
   "cambios": {
-    "title": "Cambios en español",
+    "title": "Cambios oficiales de FIBA",
     "version": "2026 · v1.1",
     "pages": 26,
     "url": "https://assets.fiba.basketball/image/upload/documents-corporate-fiba-official-rules-2026-rule-changes-v1-1-es.pdf",
@@ -32,7 +32,7 @@
     "language": "EN"
   },
   "iot": {
-    "title": "Técnicas individuales (IOT)",
+    "title": "Técnicas individuales de arbitraje",
     "version": "2026 · v3.0a",
     "pages": 40,
     "url": "https://library.fibairef.basketball/images/documents/224fd66bc61af7fa35c70a06a6c2940f/FIBA_Referee_Manual_IOT_v3_0a_Oct2026_en.pdf",
@@ -41,7 +41,7 @@
     "path": "/fuentes/iot.pdf"
   },
   "2po": {
-    "title": "Dos árbitros (2PO nacional)",
+    "title": "Dos árbitros · Fundamentos",
     "version": "2024 · v1.0a",
     "pages": 76,
     "url": "https://library.fibairef.basketball/images/documents/846f47339b197f3869f51e8d23b08afa/2024_FIBA_2PO_Manual_v1_0a.pdf",
@@ -50,7 +50,7 @@
     "path": "/fuentes/2po.pdf"
   },
   "3po": {
-    "title": "Tres árbitros (3PO básico)",
+    "title": "Tres árbitros · Fundamentos",
     "version": "2026 · v3.0a",
     "pages": 59,
     "url": "https://library.fibairef.basketball/images/documents/4d74a028de82e7ae5cbb849f6cbd6186/FIBA_Referee_Manual_Basic_3PO_v3_0a_Oct2026_en.pdf",
@@ -59,7 +59,7 @@
     "path": "/fuentes/3po.pdf"
   },
   "avanzado": {
-    "title": "Tres árbitros (3PO avanzado)",
+    "title": "Tres árbitros · Mecánica avanzada",
     "version": "2026 · v3.0a",
     "pages": 63,
     "url": "https://library.fibairef.basketball/images/documents/e0072fec69d381d1f2272eb35cc5e4c4/FIBA_Referee_Manual_Advanced_3PO_v3_0a_.pdf",
@@ -68,7 +68,7 @@
     "path": "/fuentes/avanzado.pdf"
   },
   "nacional": {
-    "title": "Tres árbitros (3PO nacional)",
+    "title": "Tres árbitros · Competiciones nacionales",
     "version": "2025 · v1.0",
     "pages": 88,
     "url": "https://library.fibairef.basketball/images/documents/a5f1318a9da314d13f1c0004959b8677/2025_FIBA_NF_3PO_Manual_v1_0.pdf",
@@ -93,5 +93,14 @@
     "mb": 0.9,
     "language": "EN",
     "path": "/fuentes/glosario.pdf"
+  },
+  "feb": {
+    "title": "Dos árbitros · Mecánica avanzada",
+    "version": "FEB · 2026",
+    "pages": 168,
+    "language": "ES",
+    "url": "https://www.fbpa.es/descargar?delegacion=1&id=1853&seccion=noticia",
+    "path": "/fuentes/mecanica-dos.pdf",
+    "mb": 3.8
   }
 }

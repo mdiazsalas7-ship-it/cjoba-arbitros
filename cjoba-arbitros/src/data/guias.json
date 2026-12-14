@@ -1,0 +1,34 @@
+{
+  "feb":{
+    "intro":"Manual ilustrado de la Federación Española de Baloncesto. Contiene 168 páginas con ejemplos, posiciones, diagramas y procedimientos.",
+    "temas":[[13,"Posiciones y ángulos"],[29,"Preparación del partido"],[42,"Salto inicial"],[47,"Responsabilidades"],[60,"Transición y presión"],[70,"Líneas y saques"],[85,"Sustituciones y pausas"],[90,"Comunicación y señales"],[100,"Faltas"],[107,"Tiro"],[113,"Rebote"],[118,"Tiros libres"],[135,"Final de partido"]]
+  },
+  "iot":{
+    "intro":"Antes de sancionar, ubícate donde puedas ver el espacio entre los dos jugadores. Detén el desplazamiento cuando sea posible, observa al defensor y sigue la acción hasta el final. En el tiro, vigila también el aterrizaje.",
+    "temas":[[11,"Secuencia de observación"],[12,"Distancia"],[13,"Ángulo y defensa"],[16,"Decisiones"],[18,"Señales"],[21,"Salto"],[22,"Protección del tirador"],[23,"Saque"],[25,"Retraso"],[26,"Simulación"],[27,"Relojes"]]
+  },
+  "2po":{
+    "intro":"El árbitro de cabeza trabaja junto a la línea de fondo. El de cola sigue la jugada desde atrás. Mantengan una diagonal que deje a los jugadores entre ambos y repartan la atención entre la pelota y el juego sin balón.",
+    "temas":[[14,"Posiciones"],[17,"Salto inicial"],[20,"Reparto de zonas"],[22,"Árbitro de cola"],[30,"Árbitro de cabeza"],[36,"Transición"],[38,"Presión"],[40,"Saques"],[47,"Tiros libres"]]
+  },
+  "3po":{
+    "intro":"Cabeza se coloca cerca de la línea de fondo, cola permanece detrás de la jugada y centro observa desde el lado opuesto. Cabeza inicia la rotación. Los demás ajustan la cobertura sin dejar de observar a los jugadores que tienen asignados.",
+    "temas":[[12,"Posiciones"],[14,"Salto"],[16,"Cobertura"],[22,"Rotación"],[26,"Transición"],[29,"Contraataque"],[30,"Presión"],[31,"Saques"],[32,"Tiros"],[37,"Comunicar faltas"],[39,"Tiros libres"],[40,"Rebote"],[41,"Último tiro"]]
+  },
+  "avanzado":{
+    "intro":"En una penetración identifica al defensor inicial y al que llega en ayuda. Si tu compañero observa el duelo con balón, sigue la llegada del segundo defensor. Conserva el ángulo hasta que termine el contacto y evita anticipar el cambio de posición.",
+    "temas":[[17,"Zonas"],[19,"Uno contra uno"],[21,"Ayuda defensiva"],[22,"Intervención de apoyo"],[23,"Rotación"],[34,"Penetración"],[36,"Presión"],[37,"Saques"],[43,"Cambios tras una falta"],[50,"Tiros libres"],[51,"Rebote"],[53,"Último tiro"]]
+  },
+  "nacional":{
+    "intro":"Antes de comenzar, acuerden cómo intercambiar información sobre triples, saques, balón fuera de banda y el último tiro de cada período. Durante el partido, un árbitro sigue la acción con balón y los otros cubren las acciones que quedan fuera de su visión.",
+    "temas":[[9,"Analizar una jugada"],[16,"Posiciones"],[19,"Salto"],[22,"Cobertura"],[30,"Rotación"],[41,"Tiros"],[43,"Tiempos muertos"],[45,"Sustituciones"]]
+  },
+  "cuarto":{
+    "intro":"En competiciones que lo designan, el cuarto árbitro se prepara para sustituir a un compañero y apoya la coordinación del equipo. Aclaren antes del encuentro qué debe vigilar y cómo comunicará una incidencia al principal.",
+    "temas":[[2,"Introducción"],[3,"Responsabilidades"],[4,"Preparación"]]
+  },
+  "glosario":{
+    "intro":"El lado fuerte reúne a los árbitros de cabeza y cola en la mecánica de tres. El lado débil corresponde al centro. La cobertura primaria es la zona que cada árbitro observa primero. Una rotación redistribuye esas responsabilidades con el balón vivo.",
+    "temas":[[4,"Terminología de arbitraje"]]
+  }
+}

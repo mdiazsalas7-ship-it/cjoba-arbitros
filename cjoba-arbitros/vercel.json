@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/fuentes/mecanica-dos.pdf",
+      "destination": "https://www.fbpa.es/descargar?delegacion=1&id=1853&seccion=noticia"
+    },
+    {
       "source": "/fuentes/iot.pdf",
       "destination": "https://library.fibairef.basketball/images/documents/224fd66bc61af7fa35c70a06a6c2940f/FIBA_Referee_Manual_IOT_v3_0a_Oct2026_en.pdf"
     },

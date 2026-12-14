@@ -1,104 +1,142 @@
-import { useEffect, useRef, useState } from 'react'
-import { useLocation, useNavigate, useParams, useSearchParams, Navigate } from 'react-router-dom'
-import docs from '../data/documentos.json'
+import {useState,useRef,useEffect} from 'react'
+import {useLocation,useNavigate,useParams,useSearchParams, Navigate,Link} from 'react-router-dom'
 import worker from 'pdfjs-dist/legacy/build/pdf.worker.min.mjs?url'
+import docs from '../data/documentos.json'
+import gestures from '../data/senales.json'
+import ejemplos from '../data/ejemplos.json'
+import {traducir} from '../lectura.js'
 
-const cacheName = 'arbitro-documentos-v1'
+const cacheName='arbitro-documentos-v1'
 export default function Lector() {
-  const {id} = useParams()
-  if (!Object.hasOwn(docs,id)) return <Navigate to="/estudios" replace/>
-  return <Pdf key={id} doc={docs[id]}/>
+  const {id}=useParams()
+  return Object.hasOwn(docs,id)?<Reader key={id} id={id} doc={docs[id]}/>:<Navigate to="/estudios" replace/>
 }
 
-function Pdf({doc}) {
-  const [params,setParams] = useSearchParams()
-  const navigate = useNavigate()
-  const location = useLocation()
-  const page = Math.max(1,Math.min(doc.pages,parseInt(params.get('p'),10)||1))
-  const [zoom,setZoom] = useState(1)
-  const [pdf,setPdf] = useState(null)
-  const [error,setError] = useState(false)
-  const [saved,setSaved] = useState(false)
-  const [message,setMessage] = useState('')
-  const [loaded,setLoaded] = useState(false)
-  const container = useRef(null)
-  const canvas = useRef(null)
-  const go = p => setParams({p},{replace:true,state:location.state})
+function Reader({doc,id}) {
+  const [params,setParams]=useSearchParams()
+  const navigate=useNavigate()
+  const location=useLocation()
+  const page=Math.max(1,Math.min(doc.pages,parseInt(params.get('p'),10)||1))
+  const sig=id==='obr' && params.has('s') && page>=63 && page<=70
+  const signal=sig && (gestures.find(g=>g.num===Number(params.get('s'))&&g.page===page)||gestures.find(g=>g.page===page))
+  const auto=doc.language!=='ES'&&!sig
+  const ref=id==='obri'?params.get('caso'):null
+  const example=Object.hasOwn(ejemplos,ref)?ejemplos[ref]:null
+  const [pdf,setPdf]=useState(null)
+  const [zoom,setZoom]=useState(1)
+  const [saved,setSaved]=useState(false)
+  const [message,setMessage]=useState('')
+  const [error,setError]=useState(false)
+  const [content,setContent]=useState(null)
+
+  const canvas=useRef(null)
+  const paper=useRef(null)
+  const pos=sig?signal.num:page
+  const total=sig?gestures.length:doc.pages
+  function go(n) {
+    const target=sig?{p:gestures[n-1].page,s:n}:{p:n}
+    setParams(target,{replace:true,state:location.state})
+  }
 
   useEffect(()=>{
-    let active=true, task
+    let active=true,task
     const controller=new AbortController()
-    async function open(){
-      const library=await import('pdfjs-dist/legacy/build/pdf.mjs')
-      if (!active) return
-      library.GlobalWorkerOptions.workerSrc=worker
+    async function load(){
+      const lib=await import('pdfjs-dist/legacy/build/pdf.mjs')
+      if(!active) return
+      lib.GlobalWorkerOptions.workerSrc=worker
       const cache=await window.caches?.open(cacheName).catch(()=>null)
       const local=await cache?.match(doc.url).catch(()=>null)
-      if (!active) return
+      if(!active)return
       setSaved(!!local)
-      const response=local || await fetch(doc.path||doc.url,{signal:controller.signal})
-      if(!response.ok) throw Error('PDF')
+      const response=local||await fetch(doc.path||doc.url,{signal:controller.signal})
+      if(!response.ok)throw Error()
       const data=await response.arrayBuffer()
-      if(!active) return
-      task=library.getDocument({data,isEvalSupported:false,useWasm:false})
-      const result=await task.promise
-      if(active) setPdf(result)
+      if(!active)return
+      task=lib.getDocument({data,isEvalSupported:false,useWasm:false})
+      const handle=await task.promise
+      if(active)setPdf(handle)
     }
-    open().catch(()=>{if(active)setError(true)})
+    load().catch(()=>{if(active)setError(true)})
     return ()=>{active=false;controller.abort();task?.destroy()}
   },[doc])
 
   useEffect(()=>{
-    if(!pdf) return
+    if(!pdf)return
     let active=true,task
-    const el=container.current
-    el.scrollTo(0,0)
-    setLoaded(false)
-    async function draw(){
+    setContent(null)
+    setError(false)
+    paper.current.scrollTo(0,0)
+    async function show(){
       const p=await pdf.getPage(page)
-      if(!active) return
-      const w=el.clientWidth*zoom
-      const viewport=p.getViewport({scale:Math.min(w*Math.min(devicePixelRatio,2),2600)/p.getViewport({scale:1}).width})
+      if(!active)return
+      if(auto){
+        const lines=await traducir(p,()=>active)
+        if(active)setContent(lines)
+        return
+      }
+      const [x,y,x2,y2]=signal?.rect||[0,0,p.view[2],p.view[3]]
+      const width=sig?Math.min(320,paper.current.clientWidth-36,(x2-x)*1.75):paper.current.clientWidth*zoom
+      const scale=Math.min(2500,width*Math.min(2,devicePixelRatio))/(x2-x)
       const c=canvas.current
-      c.width=viewport.width
-      c.height=viewport.height
-      c.style.width=w+'px'
-      task=p.render({canvasContext:c.getContext('2d'),viewport})
+      c.width=Math.round((x2-x)*scale)
+      c.height=Math.round((y2-y)*scale)
+      c.style.width=width+'px'
+      task=p.render({canvasContext:c.getContext('2d'),viewport:p.getViewport({scale,offsetX:-x*scale,offsetY:-y*scale})})
       await task.promise
-      if(active) setLoaded(true)
+      if(active)setContent([])
     }
-    draw().catch(()=>{if(active)setError(true)})
+    show().catch(()=>{if(active)setError(true)})
     return ()=>{active=false;task?.cancel()}
-  },[pdf,page,zoom])
+  },[pdf,page,signal,auto,sig,zoom])
+
+  useEffect(()=>{
+    if (ref && content) paper.current.scrollTo(0,0)
+  },[ref,content])
 
   async function toggle(){
     try {
       const cache=await caches.open(cacheName)
-      if(saved) await cache.delete(doc.url)
+      if(saved)await cache.delete(doc.url)
       else await cache.put(doc.url,new Response(await pdf.getData(),{headers:{'Content-Type':'application/pdf'}}))
       setSaved(!saved)
-      setMessage(saved?'Copia eliminada del dispositivo.':'PDF disponible sin conexión en este dispositivo.')
-    }catch{setMessage('No se pudo cambiar la copia local. Comprueba el espacio disponible.')}
+      setMessage(saved?'Copia eliminada.':'Documento guardado en este dispositivo.')
+    }catch{setMessage('No se pudo cambiar la copia. Revisa el espacio disponible.')}
   }
+  const indice=ref&&content?content.findIndex(line=>line.startsWith(ref+' ')):-1
+  const volver=()=>window.history.state?.idx>0?navigate(-1):navigate('/estudios',{replace:true})
   return <div className="reader">
-    <header><button onClick={()=>window.history.state?.idx>0?navigate(-1):navigate('/estudios',{replace:true})}>← Volver</button>
-      <strong>{doc.title}</strong><a href={doc.url+'#page='+page} target="_blank" rel="noreferrer">PDF ↗</a></header>
+    <header><button onClick={volver}>‹ Volver</button>
+      <strong>{sig?'Señales arbitrales':doc.title}</strong>
+      {doc.language==='ES' && <a href={doc.url+'#page='+page} target="_blank" rel="noreferrer">PDF ↗</a>}</header>
     <div className="tools">
-      <button aria-label="Página anterior" disabled={page===1} onClick={()=>go(page-1)}>‹</button>
-      <form key={page} onSubmit={e=>{e.preventDefault();go(e.currentTarget.elements.hoja.value)}}>
-        <input aria-label="Página" type="number" name="hoja" required min="1" max={doc.pages} defaultValue={page}/> / {doc.pages}
+      <button aria-label="Anterior" disabled={pos===1} onClick={()=>go(pos-1)}>‹</button>
+      <form key={pos} onSubmit={e=>{e.preventDefault();go(Number(e.currentTarget.elements.hoja.value))}}>
+        <input aria-label={sig?'Señal':'Página'} type="number" name="hoja" required min="1" max={total} defaultValue={pos}/> / {total}
       </form>
-      <button aria-label="Página siguiente" disabled={page===doc.pages} onClick={()=>go(page+1)}>›</button>
-      <button aria-label="Reducir" disabled={zoom<=1} onClick={()=>setZoom(zoom-.5)}>−</button>
-      <button aria-label="Ampliar" disabled={zoom>=3} onClick={()=>setZoom(zoom+.5)}>+</button>
+      <button aria-label="Siguiente" disabled={pos===total} onClick={()=>go(pos+1)}>›</button>
+      {!sig&&!auto&&<><button aria-label="Reducir" disabled={zoom<=1} onClick={()=>setZoom(zoom-.5)}>−</button>
+      <button aria-label="Ampliar" disabled={zoom>=3} onClick={()=>setZoom(zoom+.5)}>+</button></>}
+      {sig&&<Link to="/estudios?tab=senales">Ver todas</Link>}
     </div>
-    <div ref={container} className="paper">
-      {error ? <p role="alert">No se pudo mostrar esta página. <a href={doc.url+'#page='+page} target="_blank" rel="noreferrer">Abrir el PDF original ↗</a></p>
-        : !loaded && <p role="status">Cargando página {page} · {doc.mb} MB…</p>}
-      <canvas ref={canvas} hidden={error||!loaded} aria-label={doc.title+' · página '+page}/>
-    </div>
-    <footer>{message && <span role="status">{message}</span>}
-      <small>{doc.version} · {doc.language}</small>
-      <button disabled={!pdf} onClick={toggle}>{saved?'Quitar copia local':'Guardar sin conexión'}</button></footer>
+    <section ref={paper} className={'paper'+(auto?' lectura':'')+(sig?' gesture':'')}>
+      {sig&&<><small>SEÑAL {pos} · APÉNDICE A</small><h2>{signal.title}</h2><p>{signal.desc}</p></>}
+      {example&&<aside><b>Caso {ref} · Guía de estudio</b><p>{example[0]}</p><p>{example[1]}</p></aside>}
+      {id==='obr'&&!sig&&page>=63&&page<=70&&<Link className="notice" to={'/leer/obr?p='+page+'&s='+gestures.find(g=>g.page===page).num}>Ver las señales ilustradas de esta página ›</Link>}
+      {auto&&<div className="aviso">Traducción automática de apoyo · Pág. {page}. Puede contener errores de terminología y omitir gráficos. No es una traducción oficial.</div>}
+      {error?<div role="alert"><p>No se pudo cargar la {auto?'lectura en español':'página'}. Comprueba tu conexión.</p>
+        <button onClick={()=>window.location.reload()}>Reintentar</button> <button onClick={volver}>Volver a la guía</button></div>
+        :content===null?<p role="status">{auto?'Preparando la lectura en español… La primera vez se descargan unos 26 MB para traducir en tu dispositivo.':'Cargando ilustración o documento…'}</p>:null}
+      <canvas ref={canvas} hidden={auto||error||content===null} aria-label={sig?signal.title:doc.title+' · página '+page}/>
+      {auto&&!error&&content&&(!content.length?<p>Página gráfica sin texto extraíble. Avanza para continuar.</p>:
+        <>
+          {indice>0&&<details key={ref}><summary>Ver el texto anterior al caso {ref}</summary>
+            {content.slice(0,indice).map((line,i)=><p key={i}>{line}</p>)}
+          </details>}
+          {content.slice(Math.max(0,indice)).map((line,i)=><p key={i} className={ref&&line.startsWith(ref+' ')?'seleccion':''}>{line}</p>)}
+        </>)}
+    </section>
+    <footer>{message&&<span role="status">{message}</span>}<small>{doc.version} · {String(doc.mb).replace('.',',')} MB</small>
+      <button disabled={!pdf||content===null||error} onClick={toggle}>{saved?'Quitar copia':'Guardar sin conexión'}</button></footer>
   </div>
 }
