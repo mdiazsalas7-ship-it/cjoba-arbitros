@@ -39,6 +39,13 @@ export function parrafos(items) {
 }
 
 const vocabulario = [
+  [/\b(?:descanso rápido|rotura rápida|pausa rápida|fast break)\b/gi,'contraataque'],
+  [/\b(?:descansos rápidos|roturas rápidas|pausas rápidas|fast breaks)\b/gi,'contraataques'],
+  [/\b([AB]\d{1,2})(?:[’']?s)\b/g,'$1'],
+  [/\bequipo ([AB])(?:ás|[’']s)\b/g,'equipo $1'],
+  [/\bel acto de tiro\b/gi,'la acción de tiro'],
+  [/\bla camisa ([AB]\d{1,2})\b/g,'la camiseta de $1'],
+  [/\b([AB]\d{1,2}) se le imputará una falta/g,'A $1 se le sancionará con una falta'],
   [/\bfaltas? disruptoras?\b/gi, s=>s.includes('s ')?'faltas disruptivas':'falta disruptiva'],
   [/\b(?:lead|plomo|LunTO)\b/gi,'árbitro de cabeza'],
   [/\bel lidere\b/gi,'el árbitro de cabeza'],

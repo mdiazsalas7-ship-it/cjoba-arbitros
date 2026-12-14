@@ -104,6 +104,11 @@ function Reader({doc,id}) {
     }catch{setMessage('No se pudo cambiar la copia. Revisa el espacio disponible.')}
   }
   const indice=ref&&content?content.findIndex(line=>line.startsWith(ref+' ')):-1
+  const texto=content?.map((line,i)=><p key={i} className={i===indice?'seleccion':''}>{line}</p>)
+  const lectura=<>
+    {indice>0&&<details key={ref}><summary>Ver el texto anterior al caso {ref}</summary>{texto.slice(0,indice)}</details>}
+    {texto?.slice(Math.max(0,indice))}
+  </>
   const volver=()=>window.history.state?.idx>0?navigate(-1):navigate('/estudios',{replace:true})
   return <div className="reader">
     <header><button onClick={volver}>‹ Volver</button>
@@ -129,12 +134,7 @@ function Reader({doc,id}) {
         :content===null?<p role="status">{auto?'Preparando la lectura en español… La primera vez se descargan unos 26 MB para traducir en tu dispositivo.':'Cargando ilustración o documento…'}</p>:null}
       <canvas ref={canvas} hidden={auto||error||content===null} aria-label={sig?signal.title:doc.title+' · página '+page}/>
       {auto&&!error&&content&&(!content.length?<p>Página gráfica sin texto extraíble. Avanza para continuar.</p>:
-        <>
-          {indice>0&&<details key={ref}><summary>Ver el texto anterior al caso {ref}</summary>
-            {content.slice(0,indice).map((line,i)=><p key={i}>{line}</p>)}
-          </details>}
-          {content.slice(Math.max(0,indice)).map((line,i)=><p key={i} className={ref&&line.startsWith(ref+' ')?'seleccion':''}>{line}</p>)}
-        </>)}
+        example?<details key={ref}><summary>Consultar la página traducida</summary>{lectura}</details>:lectura)}
     </section>
     <footer>{message&&<span role="status">{message}</span>}<small>{doc.version} · {String(doc.mb).replace('.',',')} MB</small>
       <button disabled={!pdf||content===null||error} onClick={toggle}>{saved?'Quitar copia':'Guardar sin conexión'}</button></footer>
