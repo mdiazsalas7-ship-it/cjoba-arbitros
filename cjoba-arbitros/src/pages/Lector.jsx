@@ -1,3 +1,5 @@
+import Articulo from './Articulo.jsx'
+import rules from '../data/reglas.json'
 import {useState,useRef,useEffect} from 'react'
 import {useLocation,useNavigate,useParams,useSearchParams, Navigate,Link} from 'react-router-dom'
 import worker from 'pdfjs-dist/legacy/build/pdf.worker.min.mjs?url'
@@ -9,6 +11,12 @@ import {traducir} from '../lectura.js'
 const cacheName='arbitro-documentos-v1'
 export default function Lector() {
   const {id}=useParams()
+  const [params]=useSearchParams()
+  const p=Number(params.get('p'))||5
+  if(id==='obr'&&!(params.has('s')&&p>=63&&p<=70)){
+    return <Articulo anterior={rules.findLast(r=>r.page<=p)?.id||'1'}/>
+  }
+  if(id==='equipo')return <Articulo anterior="3"/>
   return Object.hasOwn(docs,id)?<Reader key={id} id={id} doc={docs[id]}/>:<Navigate to="/estudios" replace/>
 }
 

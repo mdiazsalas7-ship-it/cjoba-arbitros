@@ -125,3 +125,11 @@ aside p:last-child {margin-bottom:0}
  .body b {font-size:14px}
  .edition {font-size:11px}
 }
+.ficha{max-width:690px;padding-bottom:90px;line-height:1.7}
+.ficha nav{display:flex;justify-content:space-between;margin:18px 0 28px}
+.ficha nav a,.ficha nav button{cursor:pointer;border:1px solid var(--line-2);background:var(--surface);padding:10px 16px;border-radius:12px;color:#ffad79;font-size:15px}
+.ficha small,.ficha strong,.ficha aside b{color:#ffa269}
+.ficha h1{font:700 clamp(23px,5vw,32px)/1.22 Sora,system-ui;margin:7px 0 20px}
+.ficha p{color:#e1e4eb}
+.ficha aside{margin:24px 0}
+.ficha strong{margin-right:5px}

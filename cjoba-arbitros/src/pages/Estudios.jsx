@@ -45,13 +45,13 @@ function Entry({r,group,obri}){
     </summary>
     <div className="info">
       {ids.map(id=><p key={id}>{byId(id).guide}</p>)}
-      {!obri&&notes[r.id]?.map(([num,text])=><p key={num} className="point"><strong>{num} </strong>{text}</p>)}
+
       {obri&&refs.map(([key])=>group+'-'+key).filter(id=>examples[id]).map(code=><Ejemplo key={code} codigo={code}/>)}
       <div className="actions">
         {obri&&<Link to={pageLink('obri',refs[0][1])}>Leer interpretaciones</Link>}
-        {ids.map(id=><Link key={id} to={id==='A'?'/estudios?tab=senales':pageLink('obr',byId(id).page)}>{id==='A'?'Ver ilustraciones':label(id)+' · Leer más'}</Link>)}
+        {ids.map(id=><Link key={id} to={'/articulo/'+id}>{label(id)+' · Leer más'}</Link>)}
         {changes[r.id]&&<Link to={pageLink('cambios',changes[r.id])}>Cambio oficial</Link>}
-        {r.id==='3'&&<Link to={pageLink('equipo',6)}>Equipamiento</Link>}
+
       </div>
       {group&&<><h3>Interpretaciones · {group}</h3><div className="actions refs">
         {refs.map(([key,page])=><Link key={key} to={pageLink('obri',page,group+'-'+key)}>{group}-{key}</Link>)}
@@ -121,10 +121,9 @@ export default function Estudios(){
         {entries.map(entry=>obri?<Entry key={'i'+entry} group={entry} r={byId(entry.split('/')[0])} obri/>:<Entry key={entry.id} group={groupFor(entry.id)} r={entry}/>)}
         {!entries.length&&<p>Sin coincidencias. Prueba con otro tema o número.</p>}
       </>}
-      {!q&&<div className="actions"><Link to={pageLink(tab,obri?6:5)}>Leer {obri?'interpretaciones':'reglamento'} por página</Link>
-        {!obri&&<Link to={pageLink('equipo',6)}>Equipamiento</Link>}
+      {!q&&<div className="actions">{obri?<Link to={pageLink('obri',6)}>Leer interpretaciones por página</Link>:<Link to="/articulo/1">Leer desde el artículo 1</Link>}
       </div>}
     </>}
-    {tab!=='senales'&&<footer className="foot">Las guías de estudio son propias. La lectura ampliada de textos de FIBA usa traducción automática en tu dispositivo y puede contener errores. La primera vez descarga unos 26 MB adicionales. Los documentos marcados como PDF en español se muestran directamente.</footer>}
+    {tab!=='senales'&&<footer className="foot">Las guías de estudio son propias. Los artículos se abren sin descargas adicionales. La lectura ampliada de interpretaciones y algunos manuales usa traducción automática en tu dispositivo y puede contener errores. La primera vez descarga unos 26 MB adicionales. Los documentos marcados como PDF en español se muestran directamente.</footer>}
   </div>
 }
