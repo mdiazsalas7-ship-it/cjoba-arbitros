@@ -1,3 +1,4 @@
+import {Galeria,figuras} from './Diagramas.jsx'
 import {favorito} from './Articulo.jsx'
 import practice from '../data/practica.json'
 import { Link, useSearchParams } from 'react-router-dom'
@@ -56,7 +57,7 @@ function Entry({r,group,obri}){
 
       </div>
       {group&&<><h3>Interpretaciones · {group}</h3><div className="actions refs">
-        {refs.map(([key,page])=><Link key={key} to={pageLink('obri',page,group+'-'+key)}>{group}-{key}</Link>)}
+        {refs.map(([key,page])=><Link key={key} to={pageLink('obri',page,group+'-'+key)}>{group}-{key}{figuras[page]?.[0]===group+'-'+key?' ◈':''}</Link>)}
       </div></>}
     </div>
   </details>
@@ -104,23 +105,25 @@ export default function Estudios(){
   const changeTab=id=>{set({tab:id});window.scrollTo(0,0)}
   return <div className="wrap library">
     <div className="lib-head">
-      <h1>Biblioteca de baloncesto</h1>
-      <p>Reglas FIBA para jugadores, entrenadores y árbitros</p>
+      <small>BALONCESTO · FIBA</small>
+      <h1>{tab==='obr'?'Reglamento':tab==='obri'?'Interpretaciones':tab==='manuals'?'Manuales':'Señales'}</h1>
+      <p>{['51 artículos y 6 apéndices','Casos y decisiones arbitrales','Mecánica y técnica arbitral','72 gestos arbitrales'][modes.indexOf(tab)]}</p>
     </div>
     <nav className="seg" aria-label="Secciones">{Object.entries(sections).map(([id,name])=>
-      <button key={id} aria-pressed={tab===id} onClick={()=>changeTab(id)}>{name}</button>)}</nav>
+      <button key={id} aria-pressed={tab===id} onClick={()=>changeTab(id)}><svg viewBox="0 0 24 24" width="21" height="21" stroke="currentColor" fill="none" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={({obr:'M12 6Q7 3 2 5V19Q7 17 12 20Q17 17 22 19V5Q17 3 12 6V20',obri:'M4 4H20Q22 4 22 6V16Q22 18 20 18H10L5 22V18H4Q2 18 2 16V6Q2 4 4 4ZM7 9H17M7 13H13',manuals:'M8 4H5V21H19V4H16M9 2H15V6H9ZM9 11H15M9 15H13',senales:'M7 12V5a1.5 1.5 0 0 1 3 0V11V3a1.5 1.5 0 0 1 3 0V11V5a1.5 1.5 0 0 1 3 0V12V8a1.5 1.5 0 0 1 3 0V15C19 23 11 24 7 19L3 13Q2 10 5 11L7 13Z'})[id]}/></svg>{name}</button>)}</nav>
     <div className="search">
       <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
       <input type="search" aria-label="Buscar en el índice" value={search} onChange={e=>filter('q',e.target.value)} placeholder={hints[modes.indexOf(tab)]}/>
     </div>
     {tab==='senales'?<Signals query={q}/>:tab==='manuals'?<Manuales q={q}/>:<>
+      {obri&&!q&&<Galeria/>}
       {!obri&&!q&&<>
         <div className="chips">{Object.keys(roles).map(name=><button key={name} aria-pressed={!fav&&role===name} onClick={()=>set({rol:name},{replace:true})}>{name}</button>)}</div>
         <button className="guardados" aria-pressed={fav} onClick={()=>set(fav?{}:{fav:'1'},{replace:true})}>{fav?'★ Ver todos':'☆ Favoritos'}</button>
       </>}
       {q==='antideportiva'&&<p className="note">La antigua antideportiva se divide en disruptiva y flagrante. Compara los artículos 37 y 38.</p>}
       {page?<>{examples[ref]&&<Ejemplo codigo={ref}/>}<Link className="notice" to={pageLink('obri',page,ref)}>Caso {ref}<span>Leer página {page} ›</span></Link></>:<>
-        <p className="note">{q||fav||role!=='Todos'?entries.length+' resultados':obri?numbers+' referencias · Selecciona el tema para ver los casos':'51 artículos y 6 apéndices · Guías en español'}</p>
+        <p className="note">{q||fav||role!=='Todos'?entries.length+' resultados':obri?numbers+' referencias · Selecciona el tema para ver los casos':'Índice de artículos y apéndices'}</p>
         {entries.map(entry=>obri?<Entry key={'i'+entry} group={entry} r={byId(entry.split('/')[0])} obri/>:<Link key={entry.id} className="row" to={'/articulo/'+entry.id+(q?'?q='+encodeURIComponent(q):'')}>
           <span className="idx">{entry.id}</span><span className="body"><b>{entry.title}</b>
           <small>{entry.category}{changes[entry.id]&&<em> · Cambio 2026</em>}</small></span>

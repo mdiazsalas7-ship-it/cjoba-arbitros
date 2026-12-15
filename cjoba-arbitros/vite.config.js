@@ -17,23 +17,23 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['apple-touch-icon.png', 'favicon-64.png'],
+      includeAssets: ['av26-180.png', 'av26-64.png'],
       manifest: {
         name: 'Árbitro Virtual',
         short_name: 'Árbitro V.',
         description: 'Reglas FIBA 5×5, interpretaciones y manuales para jugadores, entrenadores y árbitros.',
         lang: 'es',
         dir: 'ltr',
-        theme_color: '#0C0D11',
-        background_color: '#0C0D11',
+        theme_color: '#0b111b',
+        background_color: '#0b111b',
         display: 'standalone',
         orientation: 'portrait',
         start_url: '/',
         scope: '/',
         icons: [
-          { src: 'icon-192.png', sizes: '192x192', type: 'image/png' },
-          { src: 'icon-512.png', sizes: '512x512', type: 'image/png' },
-          { src: 'icon-512-maskable.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }
+          { src: 'av26-192.png', sizes: '192x192', type: 'image/png' },
+          { src: 'av26-512.png', sizes: '512x512', type: 'image/png' },
+          { src: 'av26-mask.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }
         ]
       },
       workbox: {

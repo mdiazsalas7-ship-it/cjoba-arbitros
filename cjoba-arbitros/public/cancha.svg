@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="180" viewBox="0 0 300 180">
+<g transform="rotate(-31 205 80)" fill="none" stroke="#ff964f" stroke-width="2">
+<circle cx="204" cy="86" r="82"/><path d="M122 86h164M204 4v164M148 26Q224 86 148 146M260 26Q184 86 260 146"/>
+<circle cx="204" cy="86" r="97" stroke-dasharray="2 6" opacity=".52"/><circle cx="204" cy="86" r="113" opacity=".23"/>
+</g></svg>

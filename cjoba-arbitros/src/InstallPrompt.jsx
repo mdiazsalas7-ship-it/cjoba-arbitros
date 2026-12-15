@@ -33,7 +33,7 @@ export default function InstallPrompt() {
   if (!show) return null
   return (
     <div className="install-bar" role="dialog" aria-label="Instalar la app">
-      <img src="/icon-192.png" alt="" className="install-ico" />
+      <img src="/av26-192.png" alt="" className="install-ico" />
       <div className="install-txt">
         <strong>Instala Árbitro Virtual</strong>
         {ios

@@ -1,3 +1,4 @@
+import {Diagrama,figuras} from './Diagramas.jsx'
 import Articulo from './Articulo.jsx'
 import rules from '../data/reglas.json'
 import {useState,useRef,useEffect} from 'react'
@@ -30,6 +31,9 @@ function Reader({doc,id}) {
   const auto=doc.language!=='ES'&&!sig
   const ref=id==='obri'?params.get('caso'):null
   const example=Object.hasOwn(ejemplos,ref)?ejemplos[ref]:null
+  const figura=id==='obri'&&figuras[page]
+  const [ampliada,ampliar]=useState(false)
+  const local=!!(figura&&(!ref||ref===figura[0])&&!ampliada)
   const [pdf,setPdf]=useState(null)
   const [zoom,setZoom]=useState(1)
   const [saved,setSaved]=useState(false)
@@ -39,15 +43,20 @@ function Reader({doc,id}) {
 
   const canvas=useRef(null)
   const paper=useRef(null)
-  const pos=sig?signal.num:page
-  const total=sig?gestures.length:doc.pages
+  const dibujos=Object.keys(figuras)
+  const galeria=local&&!!ref
+  const pos=galeria?dibujos.indexOf(String(page))+1:sig?signal.num:page
+  const total=galeria?dibujos.length:sig?gestures.length:doc.pages
   function go(n) {
-    const target=sig?{p:gestures[n-1].page,s:n}:{p:n}
+    ampliar(false)
+    const target=galeria?{p:dibujos[n-1],caso:figuras[dibujos[n-1]][0]}:sig?{p:gestures[n-1].page,s:n}:{p:n}
     setParams(target,{replace:true,state:location.state})
   }
 
   useEffect(()=>{
+    if(local)return
     let active=true,task
+    setError(false)
     const controller=new AbortController()
     async function load(){
       const lib=await import('pdfjs-dist/legacy/build/pdf.mjs')
@@ -66,11 +75,11 @@ function Reader({doc,id}) {
       if(active)setPdf(handle)
     }
     load().catch(()=>{if(active)setError(true)})
-    return ()=>{active=false;controller.abort();task?.destroy()}
-  },[doc])
+    return ()=>{active=false;controller.abort();task?.destroy();setPdf(null);setContent(null)}
+  },[doc,local])
 
   useEffect(()=>{
-    if(!pdf)return
+    if(!pdf||local)return
     let active=true,task
     setContent(null)
     setError(false)
@@ -96,11 +105,11 @@ function Reader({doc,id}) {
     }
     show().catch(()=>{if(active)setError(true)})
     return ()=>{active=false;task?.cancel()}
-  },[pdf,page,signal,auto,sig,zoom])
+  },[pdf,page,signal,auto,sig,zoom,local])
 
   useEffect(()=>{
-    if (ref && content) paper.current.scrollTo(0,0)
-  },[ref,content])
+    paper.current.scrollTo(0,0)
+  },[ref,page])
 
   async function toggle(){
     try {
@@ -125,7 +134,7 @@ function Reader({doc,id}) {
     <div className="tools">
       <button aria-label="Anterior" disabled={pos===1} onClick={()=>go(pos-1)}>‹</button>
       <form key={pos} onSubmit={e=>{e.preventDefault();go(Number(e.currentTarget.elements.hoja.value))}}>
-        <input aria-label={sig?'Señal':'Página'} type="number" name="hoja" required min="1" max={total} defaultValue={pos}/> / {total}
+        <input aria-label={galeria?'Caso ilustrado':sig?'Señal':'Página'} type="number" name="hoja" required min="1" max={total} defaultValue={pos}/> / {total}
       </form>
       <button aria-label="Siguiente" disabled={pos===total} onClick={()=>go(pos+1)}>›</button>
       {!sig&&!auto&&<><button aria-label="Reducir" disabled={zoom<=1} onClick={()=>setZoom(zoom-.5)}>−</button>
@@ -133,6 +142,9 @@ function Reader({doc,id}) {
       {sig&&<Link to="/estudios?tab=senales">Ver todas</Link>}
     </div>
     <section ref={paper} className={'paper'+(auto?' lectura':'')+(sig?' gesture':'')}>
+      {figura&&(!ref||ref===figura[0])&&<Diagrama page={page}/>}
+      {figura&&ref&&ref!==figura[0]&&<details><summary>Ver ilustración del caso {figura[0]}</summary><Diagrama page={page}/></details>}
+      {local?<button onClick={()=>ampliar(true)}>Lectura ampliada · traducción automática</button>:<>
       {sig&&<><small>SEÑAL {pos} · APÉNDICE A</small><h2>{signal.title}</h2><p>{signal.desc}</p></>}
       {example&&<aside><b>Caso {ref} · Guía de estudio</b><p>{example[0]}</p><p>{example[1]}</p></aside>}
       {id==='obr'&&!sig&&page>=63&&page<=70&&<Link className="notice" to={'/leer/obr?p='+page+'&s='+gestures.find(g=>g.page===page).num}>Ver las señales ilustradas de esta página ›</Link>}
@@ -143,8 +155,9 @@ function Reader({doc,id}) {
       <canvas ref={canvas} hidden={auto||error||content===null} aria-label={sig?signal.title:doc.title+' · página '+page}/>
       {auto&&!error&&content&&(!content.length?<p>Página gráfica sin texto extraíble. Avanza para continuar.</p>:
         example?<details key={ref}><summary>Consultar la página traducida</summary>{lectura}</details>:lectura)}
+      </>}
     </section>
-    <footer>{message&&<span role="status">{message}</span>}<small>{doc.version} · {String(doc.mb).replace('.',',')} MB</small>
-      <button disabled={!pdf||content===null||error} onClick={toggle}>{saved?'Quitar copia':'Guardar sin conexión'}</button></footer>
+    {local?<footer><small>Ilustración propia · FIBA 2026</small><Link to="/estudios?tab=obri">Índice ›</Link></footer>:<footer>{message&&<span role="status">{message}</span>}<small>{doc.version} · {String(doc.mb).replace('.',',')} MB</small>
+      <button disabled={!pdf||content===null||error} onClick={toggle}>{saved?'Quitar copia':'Guardar sin conexión'}</button></footer>}
   </div>
 }

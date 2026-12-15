@@ -9,8 +9,8 @@ export default function App() {
   return <div className="app">
     {!reading && <header className="topbar">
       <div className="bar">
-        <Link className="brand" to="/estudios"><img src="/icon-192.png" alt="" />Árbitro <span>Virtual</span></Link>
-        <span className="edition">5×5 · 2026</span>
+        <Link className="brand" to="/estudios"><img src="/silbato.svg" alt="" />Árbitro <span>Virtual</span></Link>
+        <span className="edition">5×5  •  2026</span>
       </div>
     </header>}
     <main>
