@@ -1,3 +1,5 @@
+import {favorito} from './Articulo.jsx'
+import practice from '../data/practica.json'
 import { Link, useSearchParams } from 'react-router-dom'
 import docs from '../data/documentos.json'
 import rules from '../data/reglas.json'
@@ -21,9 +23,9 @@ const matches=(r,q)=>{
   if(!q)return true
   if(q==='antideportiva')return ['37','38'].includes(r.id)
   if(/^\d+$/.test(q))return r.id===q
-  if(/^\d+\./.test(q))return r.id===q.split('.')[0]
+  if(/^[0-9a-f]+\./.test(q))return r.id===q.split('.')[0].toUpperCase()&&notes[r.id].some(([n])=>norm(n).startsWith(q))
   if(/^[a-f]$/.test(q))return r.id===q.toUpperCase()
-  return norm([r.title,r.category,r.guide,aliases[r.id],...(notes[r.id]||[]).map(x=>x[1])].join(' ')).includes(q) || norm(label(r.id))===q
+  return norm([r.title,r.category,r.guide,practice[r.id].practica,aliases[r.id],...notes[r.id].flat()].join(' ')).includes(q) || norm(label(r.id))===q
 }
 const modes=['obr','obri','manuals','senales']
 const hints=['Pasos, falta técnica, artículo 37…','Tema, artículo o caso 37-2…','Rotación, dos árbitros, rebote…','Gesto, nombre o número…']
@@ -89,15 +91,16 @@ export default function Estudios(){
     else next.delete(key)
     set(next,{replace:true})
   }
-  const q=norm(search).replace(/^(obri|articulo|art\.|caso)\s*/,'').replace(/\s*[-–]\s*/g,'-')
+  const q=norm(search).replace(/^(obri|articulo|art\.|caso|apendice)\s*/,'').replace(/\s*[-–]\s*/g,'-')
   const obri=tab==='obri'
+  const fav=params.get('fav')==='1'
   const query=q.match(/^([\d/]+|b|f)-([\d.]+)$/i)
   const code=query?.[1].toUpperCase()
   const group=query&&(groups.includes(code)?code:groupFor(code))
   const ref=group&&group+'-'+query[2]
   const page=group&&cases[group][query[2]]
   const entries=obri?groups.filter(k=>k.split('/').some(i=>matches(byId(i),q))||k===q)
-    :rules.filter(r=>q?matches(r,q):role==='Todos'||roles[role].includes(Number(r.id)||r.id))
+    :rules.filter(r=>(!fav||favorito(r.id))&&(q?matches(r,q):role==='Todos'||roles[role].includes(Number(r.id)||r.id)))
   const changeTab=id=>{set({tab:id});window.scrollTo(0,0)}
   return <div className="wrap library">
     <div className="lib-head">
@@ -112,18 +115,22 @@ export default function Estudios(){
     </div>
     {tab==='senales'?<Signals query={q}/>:tab==='manuals'?<Manuales q={q}/>:<>
       {!obri&&!q&&<>
-        <div className="chips">{Object.keys(roles).map(name=><button key={name} aria-pressed={role===name} onClick={()=>filter('rol',name)}>{name}</button>)}</div>
-        <Link className="notice" to="/leer/cambios?p=4">Cambios FIBA 2026<span>PDF en español ↗</span></Link>
+        <div className="chips">{Object.keys(roles).map(name=><button key={name} aria-pressed={!fav&&role===name} onClick={()=>set({rol:name},{replace:true})}>{name}</button>)}</div>
+        <button className="guardados" aria-pressed={fav} onClick={()=>set(fav?{}:{fav:'1'},{replace:true})}>{fav?'★ Ver todos':'☆ Favoritos'}</button>
       </>}
       {q==='antideportiva'&&<p className="note">La antigua antideportiva se divide en disruptiva y flagrante. Compara los artículos 37 y 38.</p>}
       {page?<>{examples[ref]&&<Ejemplo codigo={ref}/>}<Link className="notice" to={pageLink('obri',page,ref)}>Caso {ref}<span>Leer página {page} ›</span></Link></>:<>
-        <p className="note">{q||role!=='Todos'?entries.length+' resultados':obri?numbers+' referencias · Selecciona el tema para ver los casos':'51 artículos y 6 apéndices · Guías en español'}</p>
-        {entries.map(entry=>obri?<Entry key={'i'+entry} group={entry} r={byId(entry.split('/')[0])} obri/>:<Entry key={entry.id} group={groupFor(entry.id)} r={entry}/>)}
-        {!entries.length&&<p>Sin coincidencias. Prueba con otro tema o número.</p>}
+        <p className="note">{q||fav||role!=='Todos'?entries.length+' resultados':obri?numbers+' referencias · Selecciona el tema para ver los casos':'51 artículos y 6 apéndices · Guías en español'}</p>
+        {entries.map(entry=>obri?<Entry key={'i'+entry} group={entry} r={byId(entry.split('/')[0])} obri/>:<Link key={entry.id} className="row" to={'/articulo/'+entry.id+(q?'?q='+encodeURIComponent(q):'')}>
+          <span className="idx">{entry.id}</span><span className="body"><b>{entry.title}</b>
+          <small>{entry.category}{changes[entry.id]&&<em> · Cambio 2026</em>}</small></span>
+          <span aria-hidden="true">{favorito(entry.id)?'★':'›'}</span></Link>)}
+        {!entries.length&&<p>{fav&&!q?'Marca la estrella dentro de un artículo para guardarlo aquí.':'Sin coincidencias. Prueba con otro tema o número.'}</p>}
       </>}
       {!q&&<div className="actions">{obri?<Link to={pageLink('obri',6)}>Leer interpretaciones por página</Link>:<Link to="/articulo/1">Leer desde el artículo 1</Link>}
       </div>}
     </>}
+    {tab==='obr'&&<Link className="notice" to="/leer/cambios?p=4">Cambios FIBA 2026<span>PDF en español ↗</span></Link>}
     {tab!=='senales'&&<footer className="foot">Las guías de estudio son propias. Los artículos se abren sin descargas adicionales. La lectura ampliada de interpretaciones y algunos manuales usa traducción automática en tu dispositivo y puede contener errores. La primera vez descarga unos 26 MB adicionales. Los documentos marcados como PDF en español se muestran directamente.</footer>}
   </div>
 }

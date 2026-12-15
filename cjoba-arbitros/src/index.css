@@ -133,3 +133,10 @@ aside p:last-child {margin-bottom:0}
 .ficha p{color:#e1e4eb}
 .ficha aside{margin:24px 0}
 .ficha strong{margin-right:5px}
+.guardados{background:none;color:#ffb181;font-size:14px;border:0;padding:6px 0}
+.texto{overflow-wrap:anywhere}
+.texto .hallado{background:#382a21;border-left:3px solid #ff8945;padding:10px;border-radius:6px}
+.ficha .foot a{color:#ffac79}
+.ficha nav button:disabled{opacity:.4}
+.ficha nav button[aria-pressed=true]{color:#ffd168}
+@media(max-width:375px){.ficha nav a,.ficha nav button{padding:9px 10px}}

@@ -2,7 +2,7 @@
   "1": [
     [
       "1.1",
-      "En esta edición, las funciones del comisario se aplican también al delegado técnico."
+      "Se enfrentan dos equipos de cinco en cancha. Cada uno intenta encestar en el aro rival y evitar puntos en el propio. Los árbitros dirigen el encuentro con la colaboración de la mesa y, cuando hay uno, del comisario o delegado técnico."
     ],
     [
       "1.2",
@@ -39,6 +39,10 @@
       "Las líneas miden 5 cm de ancho. Las limítrofes deben compartir color y las marcas equivalentes deben coincidir en ambas mitades. El círculo y la línea central pueden llevar otros colores."
     ],
     [
+      "2.5.4",
+      "El arco de tres puntos tiene un radio de 6,75 m, medido hasta su borde exterior desde la proyección del centro del aro. La línea forma parte de la zona de dos."
+    ],
+    [
       "2.6",
       "La mesa de anotadores y las sillas de sustitución se sitúan sobre una plataforma junto a la cancha."
     ]
@@ -55,6 +59,10 @@
     [
       "4.3",
       "El equipo debe mantener un color dominante común en las medias. Ya no es obligatorio que queden visibles."
+    ],
+    [
+      "4.3.2",
+      "Para identificar a cada jugador se usan el 0, el 00 o los números del 1 al 99. Dos compañeros no pueden compartir número. El contraste debe permitir leerlo en el pecho y la espalda."
     ],
     [
       "4.4",
@@ -108,7 +116,7 @@
   "7": [
     [
       "7.1",
-      "40 min antes, el entrenador entrega al anotador la lista de jugadores con números y el capitán."
+      "El entrenador o un representante entrega al anotador la lista de jugadores y sus números al menos 40 minutos antes del inicio. Identifica también al capitán, al entrenador y al primer ayudante. Un inscrito puede llegar después del comienzo y participar."
     ],
     [
       "7.2",
@@ -158,11 +166,11 @@
     ],
     [
       "8.3",
-      "Intervalos de 2 minutos entre el 1.º-2.º y 3.º-4.º cuarto y antes de cada prórroga."
+      "Entre el primer y segundo cuarto, entre el tercero y cuarto y antes de cada prórroga hay dos minutos de intervalo."
     ],
     [
       "8.4",
-      "El descanso de medio tiempo dura 15 minutos."
+      "El descanso de mitad de partido dura quince minutos."
     ],
     [
       "8.5",
@@ -250,15 +258,15 @@
     ],
     [
       "12.2",
-      "Cada saltador se coloca con ambos pies en su mitad del círculo, un pie junto a la línea central. Los compañeros no ocupan posiciones contiguas."
+      "Los dos saltadores ocupan las mitades del círculo central más próximas a sus respectivos aros. Deben esperar a que el balón empiece a descender antes de palmearlo. Ninguno puede agarrarlo ni darle más de dos toques antes de que lo toque un jugador que no participó en el salto o el suelo."
     ],
     [
       "12.3",
-      "Penalización por infracción del salto: saque para el rival desde el punto más cercano."
+      "Una infracción en el procedimiento del salto da un saque al rival desde el lugar más próximo, salvo directamente detrás del tablero."
     ],
     [
       "12.4",
-      "Hay situación de salto al pitarse balón retenido, al dudar quién sacó el balón fuera, doble tiro libre fallido, etc."
+      "También se resuelve con posesión alterna un balón que queda retenido entre rivales sin que uno pueda obtenerlo sin brusquedad indebida, o una salida en la que los árbitros discrepan o dudan sobre el último toque. También se aplica si ambos equipos cometen violación en el último tiro libre fallado."
     ],
     [
       "12.5",
@@ -287,12 +295,28 @@
     [
       "14.1",
       "Un equipo controla el balón cuando un jugador lo sostiene, bota o lo tiene a su disposición. Termina con balón muerto, ganado por el rival o lanzado a tiro."
+    ],
+    [
+      "14.1.2",
+      "El equipo sigue controlando el balón mientras lo pasan sus jugadores. Un desvío del rival no inicia automáticamente un control nuevo."
+    ],
+    [
+      "14.1.3",
+      "El control termina si el contrario se apodera del balón, si el balón queda muerto o cuando deja las manos del tirador en un tiro de campo o libre."
     ]
   ],
   "15": [
     [
       "15.1",
       "En una entrada, observa cuándo el balón queda en las manos y el jugador continúa el gesto de tiro. Si tras el contacto pasa el balón, deja de considerarse tirador. Los pasos legales y la acción de tiro se valoran por separado."
+    ],
+    [
+      "15.1.2",
+      "En suspensión y otros tiros en movimiento, se observa el ascenso conjunto de hombros y balón hacia la canasta. Un gesto nuevo e independiente corta la continuidad. Si el tirador está en el aire se protege también su regreso al suelo con ambos pies."
+    ],
+    [
+      "15.1.3",
+      "En una penetración, el jugador reúne el balón al terminar de botar o recibirlo en el aire y enlaza ese control con el movimiento para lanzar. Si retiene el balón y después inicia otro gesto, deben evaluarse por separado."
     ]
   ],
   "16": [
@@ -303,6 +327,14 @@
     [
       "16.2",
       "Valor: 1 punto el tiro libre, 2 desde la zona de dos y 3 desde detrás de la línea de tres."
+    ],
+    [
+      "16.2.2",
+      "Si un último tiro libre toca el aro, cualquier jugador lo toca legalmente y termina dentro, la canasta vale dos puntos."
+    ],
+    [
+      "16.2.5",
+      "Para recibir un saque o capturar un rebote del último tiro libre e intentar un lanzamiento controlado se necesitan al menos tres décimas. Con una o dos décimas solo cabe un palmeo o un mate directo, con el balón ya fuera de las manos al agotarse el tiempo."
     ]
   ],
   "17": [
@@ -319,6 +351,10 @@
       "El sacador no puede tardar más de 5 s, pisar dentro con el balón, ni provocar que el balón salga tras soltarlo."
     ],
     [
+      "17.3.1",
+      "En un saque desde un punto designado, el sacador dispone en total de un metro lateral y puede retroceder cuanto permita el espacio. No puede volver a tocar el balón antes de que lo haga otro jugador ni anotar directamente desde fuera."
+    ],
+    [
       "17.4",
       "Penalización: saque para el rival desde el lugar del saque original."
     ]
@@ -333,6 +369,14 @@
       "Cada tiempo muerto dura 1 minuto y se concede en una oportunidad de tiempo muerto (balón muerto, reloj parado)."
     ],
     [
+      "18.2.3",
+      "La oportunidad empieza para ambos cuando el balón queda muerto, el reloj está parado y el árbitro ha terminado de comunicar con la mesa, o tras el último libre convertido. Tras una canasta de campo también la tiene el equipo que la recibió."
+    ],
+    [
+      "18.2.4",
+      "Al quedar el balón a disposición del sacador o del tirador del primer o único tiro libre se cierra la oportunidad."
+    ],
+    [
       "18.3",
       "Solo el entrenador o ayudante puede pedirlo, con contacto visual o acudiendo a la mesa y pidiéndolo con claridad."
     ]
@@ -345,6 +389,10 @@
     [
       "19.2",
       "Se permite en una oportunidad de sustitución (balón muerto, reloj parado tras pitar el árbitro)."
+    ],
+    [
+      "19.2.2",
+      "En los dos últimos minutos del cuarto final o de la prórroga, el equipo que recibe una canasta de campo puede sustituir. Si lo hace, también puede cambiar el que anotó."
     ],
     [
       "19.3",
@@ -369,6 +417,10 @@
     [
       "21.2",
       "Si el beneficiado va ganando, se mantiene el marcador. Si no, el resultado es 2-0."
+    ],
+    [
+      "21.2.1",
+      "Al equipo que pierde por inferioridad le corresponde un punto de clasificación. Es una consecuencia distinta de la incomparecencia."
     ]
   ],
   "22": [
@@ -387,6 +439,10 @@
       "Un jugador está fuera al tocar el suelo u objeto fuera. El balón está fuera al tocar fuera, a alguien fuera o los soportes."
     ],
     [
+      "23.1.2",
+      "El borde del tablero sigue en juego. La parte posterior del tablero, los soportes y los objetos suspendidos sobre la pista se consideran fuera."
+    ],
+    [
       "23.2",
       "Provoca la salida el último jugador que toca el balón (o es tocado por él) antes de que salga."
     ]
@@ -395,6 +451,10 @@
     [
       "24.1",
       "El regate empieza al lanzar, palmear o botar el balón controlándolo, y termina al tomarlo con una o ambas manos."
+    ],
+    [
+      "24.1.2",
+      "El drible finaliza al tocar el balón con las dos manos a la vez o dejar que repose en una o ambas. Durante el bote, llevar la mano debajo y transportar el balón puede constituir un regate ilegal."
     ],
     [
       "24.2",
@@ -409,12 +469,32 @@
     [
       "25.2",
       "Al recibir en movimiento o terminar el drible se permiten dos pasos para detenerse, pasar o tirar. El primero se cuenta al tocar el suelo con uno o ambos pies después del control. Para iniciar un drible tras recibir en movimiento, se debe soltar la pelota antes del segundo paso."
+    ],
+    [
+      "25.2.1",
+      "Si se recibe parado sobre ambos pies, al levantar uno el otro queda como pivote. Para empezar el drible hay que soltar el balón antes de despegar el pivote. Al pasar o tirar se puede saltar, pero hay que soltar el balón antes de volver al piso."
+    ],
+    [
+      "Apoyos",
+      "Si la primera parada se hace sobre los dos pies a la vez, se puede elegir pivote. Si se salta desde el primero y se aterriza simultáneamente sobre ambos en el segundo paso, ya no se puede pivotar. No se puede repetir un apoyo consecutivo con el mismo pie ni con ambos tras controlar."
+    ],
+    [
+      "25.2.2",
+      "Caer y deslizarse por inercia con el balón es legal. También lo es obtenerlo sentado o tendido. Rodar o intentar ponerse de pie mientras se sostiene el balón constituye pasos."
     ]
   ],
   "26": [
     [
       "26.1",
       "Un atacante no puede permanecer más de 3 s seguidos en la zona rival mientras su equipo controla el balón en ataque y corre el reloj."
+    ],
+    [
+      "26.1.2",
+      "Se permite completar una salida de la zona o una acción de lanzamiento ya iniciada. También se permite entrar botando para tirar si se estuvo en la zona menos de tres segundos antes de comenzar ese drible allí."
+    ],
+    [
+      "26.1.3",
+      "Para salir de la zona hay que apoyar ambos pies fuera del área restringida. Pisar su línea no es salir."
     ]
   ],
   "27": [
@@ -431,12 +511,28 @@
     [
       "28.1",
       "Al ganar el control en su pista de defensa, el equipo tiene 8 s para hacer pasar el balón a su pista de ataque."
+    ],
+    [
+      "28.1.2",
+      "Un pase alcanza la pista de ataque cuando el balón, sin control de jugador, toca ese campo o a un atacante situado con ambos pies allí. En un avance botando deben pasar los dos pies del jugador y el balón. También cuentan los contactos previstos con un defensor o árbitro situado en pista delantera."
+    ],
+    [
+      "28.1.3",
+      "Si un defensor desvía el balón fuera y el ataque repone en su pista trasera, el equipo solo dispone del tiempo que le restaba de los ocho segundos."
     ]
   ],
   "29": [
     [
       "29.1",
       "Al ganar el control, el equipo debe intentar un tiro a canasta antes de 24 segundos."
+    ],
+    [
+      "29.1.1",
+      "Para cumplir la cuenta, el balón debe salir de las manos del tirador antes de la señal y después tocar el aro o entrar. Si toca únicamente el tablero, el lanzamiento no cumple el requisito."
+    ],
+    [
+      "29.1.2",
+      "Si la señal suena con el tiro en vuelo y el balón entra, vale la canasta. Si rebota en el aro, sigue el juego. Si lo falla y el adversario obtiene control claro e inmediato, se deja continuar."
     ],
     [
       "29.2",
@@ -447,6 +543,10 @@
     [
       "30.1",
       "Un equipo controla en ataque cuando un jugador toca con ambos pies la pista de ataque con el balón, o el balón ya estaba allí controlado."
+    ],
+    [
+      "30.1.2",
+      "Comprueba quién tenía el control, quién tocó por última vez en pista delantera y quién fue el primero en tocar en pista trasera. Existe una excepción cuando un jugador salta desde su campo de ataque, obtiene un control nuevo en el aire y cae en el de defensa."
     ],
     [
       "30.2",
@@ -464,7 +564,19 @@
     ],
     [
       "31.2",
-      "Interposición: tocar el balón sobre el nivel del aro en su descenso o tras tocar el tablero. Interferencia: tocarlo sobre el aro o tocar aro/canasta."
+      "Distingue entre tocar el balón durante su trayectoria protegida e intervenir sobre la canasta o el balón de otra forma ilegal. Un toque después de un rebote en el aro no constituye por sí solo una infracción."
+    ],
+    [
+      "31.2.1",
+      "Durante un tiro de campo, el balón debe estar por completo encima del nivel del aro y estar descendiendo hacia la canasta o haber tocado el tablero. La restricción por interposición acaba cuando el balón toca el aro o pierde la posibilidad de entrar."
+    ],
+    [
+      "31.2.2",
+      "En un tiro libre no se puede tocar el balón en su trayectoria hacia el aro antes de que lo alcance."
+    ],
+    [
+      "31.2.4",
+      "Interferir incluye tocar el tablero o la canasta mientras el balón está en contacto con el aro, introducir la mano desde abajo para tocar el balón o hacer vibrar la canasta de forma que altere el resultado del tiro."
     ],
     [
       "31.3",
@@ -550,13 +662,21 @@
     ],
     [
       "34.2",
-      "Penalización: se registra al infractor. Saque o tiros libres según haya o no acción de tiro y la situación de penalización."
+      "Si el jugador no estaba lanzando, corresponde saque salvo penalización de equipo u otra excepción. Si estaba tirando y convierte, se suma un libre. Si falla, le corresponden dos o tres libres según la zona."
+    ],
+    [
+      "34.2.3",
+      "Durante los últimos dos minutos del cuarto final o de una prórroga, si un defensor comete una falta personal sobre un rival en cancha con el balón aún en manos del árbitro o a disposición del sacador para el saque, el afectado lanza un libre. Su equipo conserva el saque, independientemente de las faltas de equipo."
     ]
   ],
   "35": [
     [
       "35.1",
-      "Los contactos deben darse entre los mismos dos rivales casi a la vez. Pueden ser dos personales o una combinación entre disruptivas, flagrantes y descalificantes."
+      "La doble falta requiere valorar en conjunto dos infracciones recíprocas. Si solo un jugador provoca contacto ilegal, se sanciona únicamente su acción."
+    ],
+    [
+      "35.1.2",
+      "Ambos infractores deben ser jugadores rivales, con contacto físico recíproco casi simultáneo. Se admiten dos personales o una combinación entre disruptivas, flagrantes y descalificantes. Una personal y una flagrante no forman doble falta."
     ],
     [
       "35.2",
@@ -573,6 +693,14 @@
       "La categoría 1 comprende conductas como provocar al adversario o simular una falta. La categoría 2 incluye demoras como impedir deliberadamente un saque rápido después de una canasta."
     ],
     [
+      "36.2.1",
+      "Las técnicas de categoría 1 incluyen provocaciones, simulación y gestos irrespetuosos. Entre las de categoría 2 están demorar deliberadamente la reposición y colgarse del aro soportando el peso propio fuera de los supuestos de seguridad o del agarre momentáneo al completar un mate."
+    ],
+    [
+      "36.2.2",
+      "La técnica de una persona autorizada a estar en el banco es de categoría 1. Se registra al entrenador y no incrementa la cuenta de faltas de equipo."
+    ],
+    [
       "36.3",
       "El rival lanza un tiro libre. En general, se vuelve al punto de interrupción y conserva la posesión quien tenía el balón o derecho a él. Una técnica de jugador suma falta de equipo."
     ]
@@ -581,6 +709,14 @@
     [
       "37.1",
       "También puede ser disruptivo el contacto innecesario para detener el reloj al final de un cuarto o prórroga sin intentar jugar el balón. Otro criterio contempla frenar de lado o por detrás a quien avanza sin rivales entre él y el aro, antes de iniciar el tiro, bajo las condiciones del artículo."
+    ],
+    [
+      "37.1.1",
+      "En el supuesto de contacto lateral o por detrás no debe quedar otro rival entre el atacante y la canasta. El atacante puede controlar el balón, intentar obtenerlo o ser el destinatario de un pase que ya salió. Este criterio deja de aplicarse cuando inicia la acción de tiro."
+    ],
+    [
+      "37.1.2",
+      "Aplica el mismo criterio desde el primer cuarto hasta el último y juzga la acción observable."
     ],
     [
       "37.2",
@@ -595,6 +731,10 @@
     [
       "38.2",
       "La víctima lanza dos libres si no tiraba. Si tiraba y anotó, cuenta la canasta y lanza uno más. Si falló, lanza dos o tres. Sigue saque en ataque o salto inicial si corresponde al comienzo del partido."
+    ],
+    [
+      "38.2.1",
+      "Se anota la falta a quien la comete y también cuenta como falta de equipo. La combinación para descalificación se comprueba por separado."
     ]
   ],
   "39": [
@@ -657,8 +797,20 @@
       "Las faltas personales, técnicas, disruptivas, flagrantes y descalificantes de los jugadores suman para el equipo. Las de las prórrogas se acumulan con las del cuarto final."
     ],
     [
+      "42.1.2",
+      "Las faltas cometidas durante un intervalo cuentan para el cuarto siguiente o la prórroga correspondiente."
+    ],
+    [
+      "42.1.3",
+      "Las faltas de todas las prórrogas se siguen sumando a las del cuarto final."
+    ],
+    [
       "42.2",
       "La penalización de dos tiros no se aplica a una personal cometida por el equipo que controla el balón vivo o tiene derecho a él. En ese supuesto el rival saca."
+    ],
+    [
+      "42.2.2",
+      "Si comete la personal un jugador del equipo que controla el balón vivo o tiene derecho a él, el contrario recibe un saque aunque ya se haya alcanzado la penalización."
     ]
   ],
   "43": [
@@ -692,11 +844,15 @@
     ],
     [
       "45.2",
-      "Errores de categoría 1: tiro libre indebido, no conceder uno merecido, puntos al equipo equivocado, etc."
+      "En la categoría 1 entran libres omitidos o indebidos, tirador equivocado, puntos concedidos o anulados por error, faltas mal atribuidas, errores en el acta y fallos del reloj del partido."
     ],
     [
-      "45.3",
-      "Procedimiento y plazos para identificar y corregir los errores de categoría 1."
+      "45.3.1",
+      "Si el error es anterior a los dos minutos finales del cuarto período, debe corregirse antes de ese tramo. Si la primera interrupción arbitral llega ya dentro de esos dos minutos, aún se puede corregir antes de que el balón vuelva a estar vivo. En los dos minutos finales o en prórroga, el límite es la reanudación tras la primera parada arbitral posterior al error."
+    ],
+    [
+      "45.3.2",
+      "Al final del partido solo queda la excepción del error posterior a la última interrupción arbitral. Se corrige inmediatamente y los equipos permanecen en la pista o en sus zonas de banco."
     ],
     [
       "45.4",
@@ -707,8 +863,12 @@
       "Error de categoría 2: fallos del reloj de lanzamiento (arranque, parada o reinicio incorrectos)."
     ],
     [
-      "45.6",
-      "Ante un error del reloj de lanzamiento, verifica el plazo exacto de corrección antes de modificar la cuenta."
+      "45.6.1",
+      "El reloj de lanzamiento puede corregirse al detener de inmediato el juego o en la primera interrupción, si el equipo conserva el control o el derecho al balón que tenía al producirse el error."
+    ],
+    [
+      "45.6.2",
+      "El plazo se cierra si hay cambio de posesión del balón vivo, canasta válida del equipo con control o fin del partido con balón muerto."
     ]
   ],
   "46": [
@@ -885,6 +1045,356 @@
     [
       "51.5",
       "Con el balón muerto y el reloj de partido detenido, si hay nuevo control de cualquier equipo y quedan menos de 14 segundos en el período, se apaga el reloj de lanzamiento."
+    ]
+  ],
+  "3": [
+    [
+      "3",
+      "Canastas y cancha. Se necesitan tableros, aros con mecanismo de liberación de presión, redes y soportes protegidos, balones, superficie de juego, líneas e iluminación adecuada."
+    ],
+    [
+      "Mesa",
+      "El tiempo de partido y el de lanzamiento se controlan por separado. Para medir los tiempos muertos se usa otro dispositivo visible. Las dos señales sonoras de la mesa deben distinguirse entre sí."
+    ],
+    [
+      "Registro",
+      "El marcador complementa el acta. La mesa dispone de indicadores de faltas de jugadores y entrenadores, señales de penalización de equipo y una flecha para la posesión alterna."
+    ]
+  ],
+  "B": [
+    [
+      "B",
+      "Registro del partido. Identifica a los equipos, cuerpos técnicos, jugadores y árbitros. Distingue titulares y sustitutos y registra el momento en que estos últimos participan por primera vez."
+    ],
+    [
+      "B.10",
+      "Durante el partido, verifica el tanteo con el número del anotador en cada canasta. En cada cierre de período compara parciales y tanteo acumulado antes de cerrar el acta."
+    ]
+  ],
+  "C": [
+    [
+      "C.1",
+      "La protesta tiene motivos delimitados. Entre ellos figuran errores no corregidos de tanteo o de los relojes, decisiones de no jugar o no reanudar y cuestiones sobre la elegibilidad de un participante."
+    ],
+    [
+      "C.2",
+      "El capitán comunica la protesta al árbitro principal o al comisario y firma dentro de los quince minutos siguientes al final. Los fundamentos se presentan por escrito antes de cumplirse una hora."
+    ]
+  ],
+  "D": [
+    [
+      "D.1",
+      "En una liga de todos contra todos, una victoria aporta dos puntos, una derrota ordinaria o por inferioridad aporta uno y una incomparecencia ninguno. Para resolver empates se considera primero el balance entre los implicados."
+    ],
+    [
+      "D.1.3",
+      "Si persiste el empate, se compara la diferencia de tantos y después los puntos anotados entre los implicados. Si es necesario se aplican esas dos comparaciones al conjunto de los partidos del grupo."
+    ]
+  ],
+  "E": [
+    [
+      "E.2",
+      "En las competiciones que lo permiten hay una pausa para medios por cuarto. El primer tiempo del cuarto puede durar 60, 75, 90 o 100 segundos, según lo establecido. Los demás duran un minuto."
+    ]
+  ],
+  "F": [
+    [
+      "F.3",
+      "El tipo de jugada y el momento determinan si procede la revisión. Entre los supuestos están comprobar un lanzamiento al terminar un período o decidir si una canasta vale dos o tres."
+    ],
+    [
+      "F.4.2",
+      "El primer entrenador dispone de una solicitud de revisión por partido incluso si acierta. Debe dirigirse al árbitro más cercano, establecer contacto visual y hacer la señal del rectángulo con las manos. Solo se revisan situaciones admitidas por el procedimiento."
+    ]
+  ],
+  "A": [
+    [
+      "1 · Parar el reloj",
+      "Levanta la mano abierta."
+    ],
+    [
+      "2 · Parar por falta",
+      "Levanta un puño cerrado."
+    ],
+    [
+      "3 · Poner en marcha el reloj",
+      "Baja la mano con un movimiento de corte."
+    ],
+    [
+      "4 · Un punto",
+      "Extiende un dedo y flexiona la muñeca."
+    ],
+    [
+      "5 · Dos puntos",
+      "Extiende dos dedos y flexiona la muñeca."
+    ],
+    [
+      "6 · Lanzamiento de tres",
+      "Muestra tres dedos con un brazo para el intento y con ambos para la canasta."
+    ],
+    [
+      "7 · Sustitución",
+      "Cruza los antebrazos."
+    ],
+    [
+      "8 · Autorizar la entrada",
+      "Con la palma abierta, mueve la mano hacia el cuerpo."
+    ],
+    [
+      "9 · Tiempo muerto",
+      "Forma una T con las manos y muestra el índice."
+    ],
+    [
+      "10 · Pausa para medios",
+      "Abre los brazos con ambos puños cerrados."
+    ],
+    [
+      "11 · Anular la canasta o la acción",
+      "Cruza los brazos una vez delante del pecho en forma de tijera."
+    ],
+    [
+      "12 · Cuenta visible",
+      "Mueve la palma al contar."
+    ],
+    [
+      "13 · Comunicación",
+      "Levanta el pulgar."
+    ],
+    [
+      "14 · Reiniciar el reloj de lanzamiento",
+      "Haz un círculo con la mano y el índice extendido."
+    ],
+    [
+      "15 · Dirección del saque",
+      "Extiende el brazo paralelo a la banda hacia la dirección de juego."
+    ],
+    [
+      "16 · Balón retenido",
+      "Eleva los dos pulgares y después indica la dirección según la flecha."
+    ],
+    [
+      "17 · Pasos",
+      "Haz girar los puños uno alrededor del otro."
+    ],
+    [
+      "18 · Doble drible",
+      "Alterna las palmas como si botaras dos balones."
+    ],
+    [
+      "19 · Acompañamiento del balón",
+      "Gira la palma media vuelta."
+    ],
+    [
+      "20 · Tres segundos",
+      "Mueve el brazo con tres dedos extendidos."
+    ],
+    [
+      "21 · Cinco segundos",
+      "Muestra los cinco dedos de una mano."
+    ],
+    [
+      "22 · Ocho segundos",
+      "Muestra ocho dedos entre ambas manos."
+    ],
+    [
+      "23 · Fin de posesión",
+      "Toca el hombro con las yemas de los dedos."
+    ],
+    [
+      "24 · Campo atrás",
+      "Mueve el brazo por delante del cuerpo."
+    ],
+    [
+      "25 · Pie intencionado",
+      "Señala el pie."
+    ],
+    [
+      "26 · Interposición o interferencia",
+      "Gira el índice y señala el círculo formado por la otra mano."
+    ],
+    [
+      "27 · Dorsales 00 y 0",
+      "Para el 00 forma dos ceros. Para el 0 usa solo la derecha."
+    ],
+    [
+      "28 · Dorsales del 1 al 5",
+      "Usa los dedos de la mano derecha."
+    ],
+    [
+      "29 · Dorsales del 6 al 10",
+      "Muestra cinco con la derecha y completa con la izquierda."
+    ],
+    [
+      "30 · Dorsales del 11 al 15",
+      "Muestra el puño derecho y las unidades con la izquierda."
+    ],
+    [
+      "31 · Dorsal 16",
+      "Indica una decena con el dorso y seis unidades con las palmas."
+    ],
+    [
+      "32 · Dorsal 24",
+      "Indica dos decenas con el dorso y cuatro unidades con la palma."
+    ],
+    [
+      "33 · Dorsal 40",
+      "Indica cuatro decenas con el dorso y luego cero."
+    ],
+    [
+      "34 · Dorsal 62",
+      "Indica seis decenas con los dorsos y dos unidades con la palma."
+    ],
+    [
+      "35 · Dorsal 78",
+      "Indica siete decenas con los dorsos y ocho unidades con las palmas."
+    ],
+    [
+      "36 · Dorsal 99",
+      "Indica nueve con los dorsos y luego nueve con las palmas."
+    ],
+    [
+      "37 · Agarrar",
+      "Sujeta la muñeca contraria hacia abajo."
+    ],
+    [
+      "38 · Bloqueo o pantalla ilegal",
+      "Coloca ambas manos en las caderas."
+    ],
+    [
+      "39 · Empujón o carga sin balón",
+      "Imita el empujón con las dos manos."
+    ],
+    [
+      "40 · Control ilegal con las manos",
+      "Agarra la palma y lleva las manos hacia delante."
+    ],
+    [
+      "41 · Uso ilegal de las manos",
+      "Golpea la muñeca contraria."
+    ],
+    [
+      "42 · Carga con balón",
+      "Lleva el puño cerrado a la palma abierta."
+    ],
+    [
+      "43 · Contacto ilegal sobre la mano",
+      "Golpea la palma en dirección al otro antebrazo."
+    ],
+    [
+      "44 · Enganchar",
+      "Lleva el antebrazo hacia atrás."
+    ],
+    [
+      "45 · Invasión del cilindro",
+      "Mueve ambos brazos verticalmente con las palmas abiertas."
+    ],
+    [
+      "46 · Balanceo excesivo de codos",
+      "Mueve el codo hacia atrás."
+    ],
+    [
+      "47 · Golpe en la cabeza",
+      "Simula el contacto sobre la cabeza."
+    ],
+    [
+      "48 · Falta del equipo con control",
+      "Dirige el puño cerrado hacia la canasta del equipo infractor."
+    ],
+    [
+      "49 · Falta en acción de tiro",
+      "Levanta un puño y después indica cuántos tiros libres corresponden."
+    ],
+    [
+      "50 · Falta fuera de la acción de tiro",
+      "Levanta un puño y después señala el suelo."
+    ],
+    [
+      "51 · Pase después de la falta",
+      "Mueve los dos brazos a un lado con las palmas abiertas."
+    ],
+    [
+      "52 · Doble falta",
+      "Balancea ambos puños cerrados."
+    ],
+    [
+      "53 · Falta técnica",
+      "Forma una T mostrando las palmas."
+    ],
+    [
+      "54 · Falta disruptiva",
+      "Levanta un puño y después muestra dos dedos a la altura de la cara."
+    ],
+    [
+      "55 · Falta flagrante",
+      "Agarra la muñeca contraria hacia arriba."
+    ],
+    [
+      "56 · Falta descalificante",
+      "Levanta los dos puños cerrados."
+    ],
+    [
+      "57 · Simulación",
+      "Baja el antebrazo dos veces."
+    ],
+    [
+      "58 · Retraso del juego",
+      "Mueve el antebrazo horizontalmente dos veces."
+    ],
+    [
+      "59 · Cruzar la línea en el saque",
+      "Mueve el brazo paralelo a la línea limítrofe."
+    ],
+    [
+      "60 · Revisión instantánea",
+      "Gira la mano con el índice extendido en horizontal."
+    ],
+    [
+      "61 · Revisión solicitada por el entrenador",
+      "Confirma la solicitud del entrenador con el gesto ilustrado."
+    ],
+    [
+      "62 · Saque sin tiros libres",
+      "Señala la dirección del ataque con el brazo paralelo a la banda."
+    ],
+    [
+      "63 · Falta en control de equipo",
+      "Dirige el puño en la dirección del saque."
+    ],
+    [
+      "64 · Un tiro libre",
+      "Indica un dedo a la mesa."
+    ],
+    [
+      "65 · Dos tiros libres",
+      "Indica dos dedos a la mesa."
+    ],
+    [
+      "66 · Tres tiros libres",
+      "Indica tres dedos a la mesa."
+    ],
+    [
+      "67 · Un tiro libre desde el fondo",
+      "Muestra un dedo en horizontal."
+    ],
+    [
+      "68 · Dos tiros libres desde el fondo",
+      "Muestra dos dedos en horizontal."
+    ],
+    [
+      "69 · Tres tiros libres desde el fondo",
+      "Muestra tres dedos en horizontal."
+    ],
+    [
+      "70 · Un tiro libre desde el exterior",
+      "Levanta el índice."
+    ],
+    [
+      "71 · Dos tiros libres desde el exterior",
+      "Mantén los dedos juntos en ambas manos."
+    ],
+    [
+      "72 · Tres tiros libres desde el exterior",
+      "Extiende tres dedos en cada mano."
     ]
   ]
 }
