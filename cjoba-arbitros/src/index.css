@@ -107,11 +107,20 @@ aside p:last-child {margin-bottom:0}
 .reader .paper.lectura {text-align:left;padding:0 12px 16px;font-size:17px;line-height:1.65;color:#e6e9f0;max-width:710px;overflow-wrap:anywhere}
 .reader .aviso {font-size:13px;color:#f7cb9f;background:#30241e;padding:10px 12px;border-radius:9px;margin-top:8px}
 .reader .tools a {font-size:14px;color:#ffad79}
-.reader .gesture {padding:25px 15px;background:var(--surface);border-radius:15px}
+.reader .gesture {display:flex;flex-direction:column;padding:10px 8px;background:var(--surface);border-radius:15px}
 .gesture small {font:13px 'Space Mono',monospace;color:#ffa16f}
-.gesture h2 {margin-bottom:7px}
-.gesture p {margin:10px auto 20px;max-width:450px;color:#c7cedd}
-.gesture canvas {border-radius:9px}
+.gesture h2 {margin:4px 0;font-size:clamp(18px,5.5vw,24px)}
+.gesture p {margin:0 auto 10px;max-width:450px;color:#c7cedd}
+.reader .gesture .fotoSenal {flex:1;min-height:240px;width:100%;padding:0;background:none;border:0;cursor:zoom-in}
+.fotoSenal:not([hidden]) {display:grid;grid-template-rows:minmax(0,1fr) auto;gap:7px}
+.fotoSenal canvas {width:100%;height:100%;object-fit:contain;min-width:0;min-height:0}
+.reader .visorSenal {position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);border:none;background:var(--bg);color:inherit}
+.visorSenal[open] {display:flex;flex-direction:column}
+.barraSenal {display:flex;align-items:center;gap:8px;padding:8px}
+.barraSenal strong {margin-right:auto}
+.zonaSenal {flex:1;overflow:auto;overscroll-behavior:contain;cursor:zoom-in}
+.zonaSenal img {display:block;width:100%;height:100%;object-fit:contain;max-width:none}
+.zonaSenal img.doble {width:200%;height:200%;cursor:zoom-out;object-position:center top}
 .lectura .seleccion {border-left:3px solid #ff8c51;padding-left:12px}
 @media(max-width:535px){
  .wrap,.bar {padding-left:13px;padding-right:13px}

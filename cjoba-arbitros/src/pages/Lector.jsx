@@ -42,6 +42,19 @@ function Reader({doc,id}) {
   const content=actual
 
   const canvas=useRef(null)
+  const visor=useRef(null)
+  const detalle=useRef(null)
+  const [ampliado,ampliar]=useState(false)
+  function verSenal(){
+    detalle.current.src=canvas.current.toDataURL()
+    visor.current.showModal()
+  }
+  useEffect(()=>{
+    if(visor.current?.open){
+      const zona=detalle.current.parentElement
+      zona.scrollTo((zona.scrollWidth-zona.clientWidth)/2,0)
+    }
+  },[ampliado])
   const paper=useRef(null)
   const dibujos=Object.keys(figuras)
   const galeria=figura&&ref===figura[0]&&params.has('galeria')
@@ -111,12 +124,13 @@ function Reader({doc,id}) {
         return
       }
       const [x,y,x2,y2]=signal?.rect||[0,0,p.view[2],p.view[3]]
-      const width=sig?Math.min(320,paper.current.clientWidth-36,(x2-x)*1.75):paper.current.clientWidth*zoom
-      const scale=Math.min(2500,width*Math.min(2,devicePixelRatio))/(x2-x)
+      const width=paper.current.clientWidth*zoom
+      // El visor reutiliza el mismo recorte al ampliar o girar la pantalla.
+      const scale=sig?1800/Math.max(x2-x,y2-y):Math.min(2500,width*Math.min(2,devicePixelRatio))/(x2-x)
       const c=canvas.current
       c.width=Math.round((x2-x)*scale)
       c.height=Math.round((y2-y)*scale)
-      c.style.width=width+'px'
+      c.style.width=sig?'':width+'px'
       task=p.render({canvasContext:c.getContext('2d'),viewport:p.getViewport({scale,offsetX:-x*scale,offsetY:-y*scale})})
       await task.promise
       if(active)setContent([])
@@ -162,7 +176,20 @@ function Reader({doc,id}) {
       {error?<div role="alert"><p>No se pudo abrir {fase==='traducción'?'la traducción en este dispositivo':'el documento de origen'}.</p>
         <button onClick={()=>window.location.reload()}>Reintentar</button> <button onClick={volver}>Volver a la guía</button></div>
         :content===null?<p role="status">{auto?'Preparando la lectura en español… La primera vez se descargan unos 26 MB para traducir en tu dispositivo.':'Cargando ilustración o documento…'}</p>:null}
-      <canvas ref={canvas} hidden={auto||error||content===null} aria-label={sig?signal.title:doc.title+' · página '+page}/>
+      {sig?<button type="button" className="fotoSenal" hidden={error||content===null} onClick={verSenal} aria-label={'Ampliar señal '+pos}>
+        <canvas ref={canvas} aria-label={signal.title}/>
+        <span>⤢　Toca para ampliar</span>
+      </button>:<canvas ref={canvas} hidden={auto||error||content===null} aria-label={doc.title+' · página '+page}/>}
+      {sig&&<dialog className="visorSenal" ref={visor} aria-label={signal.title} onClose={()=>{ampliar(false);detalle.current.removeAttribute('src')}}>
+        <div className="barraSenal">
+          <strong>Señal {pos}</strong>
+          <button onClick={()=>ampliar(!ampliado)}>{ampliado?'Ajustar':'Ampliar ×2'}</button>
+          <button autoFocus onClick={()=>visor.current.close()}>Cerrar ✕</button>
+        </div>
+        <div className="zonaSenal" onClick={()=>ampliar(!ampliado)}>
+          <img ref={detalle} className={ampliado?'doble':''} alt={signal.title}/>
+        </div>
+      </dialog>}
       {auto&&!error&&content&&(!content.length?<p>Página gráfica sin texto extraíble. Avanza para continuar.</p>:
         lectura)}
       </>}
