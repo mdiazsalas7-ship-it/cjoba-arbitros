@@ -1,6 +1,22 @@
 {
   "rewrites": [
     {
+      "source": "/fuentes/interpretaciones-2026.pdf",
+      "destination": "https://assets.fiba.basketball/image/upload/documents-corporate-fiba-official-rules-2026-interpretations-v1-0.pdf"
+    },
+    {
+      "source": "/fuentes/idioma/model",
+      "destination": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/50fbae09-5219-4393-ad75-28b23f44a17d.bin"
+    },
+    {
+      "source": "/fuentes/idioma/lex",
+      "destination": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/d2d8de5b-b41e-4eb0-b978-dd48725e3e77.bin"
+    },
+    {
+      "source": "/fuentes/idioma/vocab",
+      "destination": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/e9c774ba-69ff-4951-8783-895aeeb05439.spm"
+    },
+    {
       "source": "/fuentes/mecanica-dos.pdf",
       "destination": "https://www.fbpa.es/descargar?delegacion=1&id=1853&seccion=noticia"
     },

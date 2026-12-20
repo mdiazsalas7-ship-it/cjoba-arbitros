@@ -48,3 +48,10 @@
 .reader footer small{font-size:12px}
 .galeria a{line-height:1.45}
 @media(max-width:350px){.lib-head:before{opacity:.6}.brand{font-size:17px}}
+.casosES{padding:16px 0}
+.casosES section{margin-bottom:14px;padding:17px;border-radius:16px;background:var(--surface);border:1px solid var(--line)}
+.casosES h2{margin:4px 0 16px}
+.casosES strong,.casosES>small{font-size:14px;color:#ffab6e}
+.casosES h3{margin:5px 0 8px;font-size:17px;line-height:1.45}
+.casosES p{margin:0;color:#cad5e2;font-size:16px}
+.reader .paper>button{white-space:normal}

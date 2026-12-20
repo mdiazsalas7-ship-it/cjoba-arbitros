@@ -40,7 +40,7 @@ export default defineConfig({
         globPatterns: ['**/*.{js,mjs,css,html,png,svg,woff2,json}'],
         globIgnores: ['lector-*/**'],
         runtimeCaching: [{
-          urlPattern: ({url}) => (url.origin === self.location.origin && url.pathname.startsWith('/lector-0.4.9/')) ||
+          urlPattern: ({url}) => (url.origin === self.location.origin && (url.pathname.startsWith('/lector-0.4.9/') || url.pathname.startsWith('/fuentes/idioma/'))) ||
             (url.hostname === 'firefox-settings-attachments.cdn.mozilla.net' && url.pathname.startsWith('/main-workspace/translations-models/')),
           handler: 'CacheFirst',
           options: { cacheName: 'lectura-es-049', cacheableResponse: { statuses: [200] } }

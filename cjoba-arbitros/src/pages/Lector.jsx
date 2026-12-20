@@ -1,7 +1,8 @@
+import {Casos,localDisponible,Apoyo} from './Casos.jsx'
 import {Diagrama,figuras} from './Diagramas.jsx'
 import Articulo from './Articulo.jsx'
 import rules from '../data/reglas.json'
-import {useState,useRef,useEffect} from 'react'
+import {useState,useRef,useEffect,useMemo} from 'react'
 import {useLocation,useNavigate,useParams,useSearchParams, Navigate,Link} from 'react-router-dom'
 import worker from 'pdfjs-dist/legacy/build/pdf.worker.min.mjs?url'
 import docs from '../data/documentos.json'
@@ -21,6 +22,14 @@ export default function Lector() {
   return Object.hasOwn(docs,id)?<Reader key={id} id={id} doc={docs[id]}/>:<Navigate to="/estudios" replace/>
 }
 
+function lecturaGuardada(clave){
+  if(!clave)return null
+  try {
+    const data=JSON.parse(localStorage.getItem(clave))
+    return Array.isArray(data)&&data.length>0&&data.every(x=>typeof x==='string')?data:null
+  } catch{return null}
+}
+
 function Reader({doc,id}) {
   const [params,setParams]=useSearchParams()
   const navigate=useNavigate()
@@ -33,18 +42,24 @@ function Reader({doc,id}) {
   const example=Object.hasOwn(ejemplos,ref)?ejemplos[ref]:null
   const figura=id==='obri'&&figuras[page]
   const [ampliada,ampliar]=useState(false)
-  const local=!!(figura&&(!ref||ref===figura[0])&&!ampliada)
+  const ilustrado=figura&&(!ref||ref===figura[0])
+  const nativo=id==='obri'&&localDisponible(page,ref)&&!(ilustrado&&ref)
+  const local=!ampliada&&!!(nativo||ilustrado)
+  const clave=id==='obri'?'obri-es-v2:'+doc.url+'#'+page:null
+  const almacenada=useMemo(()=>lecturaGuardada(clave),[clave])
+  const [fase,setFase]=useState('documento')
   const [pdf,setPdf]=useState(null)
   const [zoom,setZoom]=useState(1)
   const [saved,setSaved]=useState(false)
   const [message,setMessage]=useState('')
   const [error,setError]=useState(false)
-  const [content,setContent]=useState(null)
+  const [actual,setContent]=useState(null)
+  const content=almacenada||actual
 
   const canvas=useRef(null)
   const paper=useRef(null)
   const dibujos=Object.keys(figuras)
-  const galeria=local&&!!ref
+  const galeria=local&&ilustrado&&!!ref
   const pos=galeria?dibujos.indexOf(String(page))+1:sig?signal.num:page
   const total=galeria?dibujos.length:sig?gestures.length:doc.pages
   function go(n) {
@@ -54,11 +69,12 @@ function Reader({doc,id}) {
   }
 
   useEffect(()=>{
-    if(local)return
+    if(local||almacenada){setError(false);return}
     let active=true,task
     setError(false)
     const controller=new AbortController()
     async function load(){
+      setFase('documento')
       const lib=await import('pdfjs-dist/legacy/build/pdf.mjs')
       if(!active) return
       lib.GlobalWorkerOptions.workerSrc=worker
@@ -66,9 +82,26 @@ function Reader({doc,id}) {
       const local=await cache?.match(doc.url).catch(()=>null)
       if(!active)return
       setSaved(!!local)
-      const response=local||await fetch(doc.path||doc.url,{signal:controller.signal})
-      if(!response.ok)throw Error()
-      const data=await response.arrayBuffer()
+      const urls=id==='obri'?[doc.url,'/fuentes/interpretaciones-2026.pdf']:[doc.path||doc.url]
+      let data
+      for(const origen of [local,...urls]){
+        if(!active)return
+        if(!origen)continue
+        const limite=new AbortController()
+        const cancelar=()=>limite.abort()
+        controller.signal.addEventListener('abort',cancelar)
+        const timer=setTimeout(cancelar,20000)
+        try{
+          const respuesta=typeof origen==='string'?await fetch(origen,{signal:limite.signal}):origen
+          if(!respuesta.ok)continue
+          const bytes=await respuesta.arrayBuffer()
+          if(!new TextDecoder().decode(bytes.slice(0,1024)).includes('%PDF-'))continue
+          data=bytes
+          break
+        }catch{if(!active)return}
+        finally{clearTimeout(timer);controller.signal.removeEventListener('abort',cancelar)}
+      }
+      if(!data)throw Error('Documento no disponible')
       if(!active)return
       task=lib.getDocument({data,isEvalSupported:false,useWasm:false})
       const handle=await task.promise
@@ -76,10 +109,10 @@ function Reader({doc,id}) {
     }
     load().catch(()=>{if(active)setError(true)})
     return ()=>{active=false;controller.abort();task?.destroy();setPdf(null);setContent(null)}
-  },[doc,local])
+  },[doc,local,almacenada])
 
   useEffect(()=>{
-    if(!pdf||local)return
+    if(!pdf||local||almacenada)return
     let active=true,task
     setContent(null)
     setError(false)
@@ -88,8 +121,14 @@ function Reader({doc,id}) {
       const p=await pdf.getPage(page)
       if(!active)return
       if(auto){
+        setFase('traducción')
         const lines=await traducir(p,()=>active)
-        if(active)setContent(lines)
+        if(active){
+          if(clave&&lines.length&&lines.some(x=>x.length>40)){
+            try {localStorage.setItem(clave,JSON.stringify(lines))}catch{}
+          }
+          setContent(lines)
+        }
         return
       }
       const [x,y,x2,y2]=signal?.rect||[0,0,p.view[2],p.view[3]]
@@ -142,14 +181,16 @@ function Reader({doc,id}) {
       {sig&&<Link to="/estudios?tab=senales">Ver todas</Link>}
     </div>
     <section ref={paper} className={'paper'+(auto?' lectura':'')+(sig?' gesture':'')}>
-      {figura&&(!ref||ref===figura[0])&&<Diagrama page={page}/>}
-      {figura&&ref&&ref!==figura[0]&&<details><summary>Ver ilustración del caso {figura[0]}</summary><Diagrama page={page}/></details>}
+      {nativo&&<Casos page={page} referencia={ref}/>}
+      {!nativo&&ilustrado&&<Diagrama page={page}/>}
+      {!nativo&&figura&&ref&&ref!==figura[0]&&<details><summary>Ver ilustración del caso {figura[0]}</summary><Diagrama page={page}/></details>}
       {local?<button onClick={()=>ampliar(true)}>Lectura ampliada · traducción automática</button>:<>
       {sig&&<><small>SEÑAL {pos} · APÉNDICE A</small><h2>{signal.title}</h2><p>{signal.desc}</p></>}
-      {example&&<aside><b>Caso {ref} · Guía de estudio</b><p>{example[0]}</p><p>{example[1]}</p></aside>}
+      {!nativo&&example&&<aside><b>Caso {ref} · Guía de estudio</b><p>{example[0]}</p><p>{example[1]}</p></aside>}
       {id==='obr'&&!sig&&page>=63&&page<=70&&<Link className="notice" to={'/leer/obr?p='+page+'&s='+gestures.find(g=>g.page===page).num}>Ver las señales ilustradas de esta página ›</Link>}
       {auto&&<div className="aviso">Traducción automática de apoyo · Pág. {page}. Puede contener errores de terminología y omitir gráficos. No es una traducción oficial.</div>}
-      {error?<div role="alert"><p>No se pudo cargar la {auto?'lectura en español':'página'}. Comprueba tu conexión.</p>
+      {error?<div role="alert"><p>No se pudo abrir {fase==='traducción'?'la traducción en este dispositivo':'el documento de origen'}.</p>
+        {id==='obri'&&<Apoyo page={page}/>}
         <button onClick={()=>window.location.reload()}>Reintentar</button> <button onClick={volver}>Volver a la guía</button></div>
         :content===null?<p role="status">{auto?'Preparando la lectura en español… La primera vez se descargan unos 26 MB para traducir en tu dispositivo.':'Cargando ilustración o documento…'}</p>:null}
       <canvas ref={canvas} hidden={auto||error||content===null} aria-label={sig?signal.title:doc.title+' · página '+page}/>
@@ -157,7 +198,7 @@ function Reader({doc,id}) {
         example?<details key={ref}><summary>Consultar la página traducida</summary>{lectura}</details>:lectura)}
       </>}
     </section>
-    {local?<footer><small>Ilustración propia · FIBA 2026</small><Link to="/estudios?tab=obri">Índice ›</Link></footer>:<footer>{message&&<span role="status">{message}</span>}<small>{doc.version} · {String(doc.mb).replace('.',',')} MB</small>
+    {almacenada&&!local?<footer><small>Página guardada en este dispositivo</small><Link to="/estudios?tab=obri">Índice ›</Link></footer>:local?<footer><small>{nativo?'Lectura sin conexión':'Ilustración propia'} · 2026</small><Link to="/estudios?tab=obri">Índice ›</Link></footer>:<footer>{message&&<span role="status">{message}</span>}<small>{doc.version} · {String(doc.mb).replace('.',',')} MB</small>
       <button disabled={!pdf||content===null||error} onClick={toggle}>{saved?'Quitar copia':'Guardar sin conexión'}</button></footer>}
   </div>
 }

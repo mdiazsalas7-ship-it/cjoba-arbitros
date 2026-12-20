@@ -4,8 +4,21 @@ let motor
 function cargarMotor() {
   if (!motor) {
     const ruta = new URL('/lector-0.4.9/translator.js',window.location.origin).href
-    motor = import(/* @vite-ignore */ ruta).then(({BatchTranslator})=>
-      new BatchTranslator({registryUrl:'/idioma.json',workers:1,downloadTimeout:120000,cacheSize:512}))
+    motor = import(/* @vite-ignore */ ruta).then(({BatchTranslator,TranslatorBacking})=>{
+      class Respaldo extends TranslatorBacking {
+        async fetch(url,checksum,options){
+          try {return await super.fetch(url,checksum,options)}
+          catch(error){
+            const registro=await (await fetch('/idioma.json')).json()
+            const parte=Object.keys(registro.enes).find(k=>registro.enes[k].name===url)
+            if(!parte||options?.signal?.aborted)throw error
+            return super.fetch('/fuentes/idioma/'+parte,checksum,options)
+          }
+        }
+      }
+      const opciones={registryUrl:'/idioma.json',workers:1,downloadTimeout:45000,cacheSize:512}
+      return new BatchTranslator(opciones,new Respaldo(opciones))
+    })
   }
   return motor
 }
@@ -39,6 +52,8 @@ export function parrafos(items) {
 }
 
 const vocabulario = [
+  [/mesa del goleador/gi,'mesa de anotadores'],
+  [/se adjudica (\d+) tiros libres/gi,'recibe $1 tiros libres'],
   [/\b(?:descanso rápido|rotura rápida|pausa rápida|fast break)\b/gi,'contraataque'],
   [/\b(?:descansos rápidos|roturas rápidas|pausas rápidas|fast breaks)\b/gi,'contraataques'],
   [/\b([AB]\d{1,2})(?:[’']?s)\b/g,'$1'],
