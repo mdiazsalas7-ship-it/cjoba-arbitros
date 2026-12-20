@@ -12,7 +12,7 @@ import guides from '../data/guias.json'
 import { Signals, norm } from './Senales.jsx'
 import './biblioteca.css'
 
-const groups = Object.keys(cases)
+const groups = Object.keys(cases).sort((a,b)=>a.localeCompare(b,'es',{numeric:true}))
 const busqueda=Object.entries(textos).map(([codigo,parrafos])=>[codigo,norm(parrafos.slice(1).join(' '))])
 const changes = {1:5, 2:6, 4:7, 15:8, 24:10, 36:11, 37:13, 38:15, A:17, B:19, D:20, F:23}
 const aliases = { 12:'flecha', 15:'continuidad', 17:'reposición', 18:'minuto descuento', 19:'cambio', 24:'doble drible dobles bote', 25:'caminar caminar con balón paso cero pivote', 26:'3 segundos', 27:'5 segundos', 28:'8 segundos', 29:'24 segundos posesión', 30:'campo atrás zona atrás', 31:'tapón ilegal', 33:'cortina bloqueo carga', 37:'antideportiva táctica contraataque', 38:'antideportiva', 39:'expulsión', 42:'bonificación colectiva', B:'planilla', F:'reto del entrenador hcc' }
@@ -126,8 +126,8 @@ export default function Estudios(){
         <button className="guardados" aria-pressed={fav} onClick={()=>set(fav?{}:{fav:'1'},{replace:true})}>{fav?'★ Ver todos':'☆ Favoritos'}</button>
       </>}
       {q==='antideportiva'&&<p className="note">La antigua antideportiva se divide en disruptiva y flagrante. Compara los artículos 37 y 38.</p>}
-      {page?<>{!textos[ref]&&examples[ref]&&<Ejemplo codigo={ref}/>}<Link className="notice" to={pageLink('obri',page,ref)}>Caso {ref}<span>Leer página {page} ›</span></Link></>:<>
-        <p className="note">{q||fav||role!=='Todos'?entries.length+' resultados':obri?numbers+' referencias · Selecciona el tema para ver los casos':'Índice de artículos y apéndices'}</p>
+      {page?<>{!textos[ref]&&examples[ref]&&<Ejemplo codigo={ref}/>}<Link className="notice" to={pageLink('obri',page,ref)}>{textos[ref]?.[0]==='Sección'?'Sección':'Caso'} {ref}<span>Leer página {page} ›</span></Link></>:<>
+        <p className="note">{q||fav||role!=='Todos'?entries.length+' resultados':obri?numbers+' referencias · Versión de estudio no oficial en español. El apéndice F incluye resúmenes.':'Índice de artículos y apéndices'}</p>
         {entries.map(entry=>obri?<Entry filtrar={porTema(entry)?null:coinciden} key={'i'+entry} group={entry} r={byId(entry.split('/')[0])} obri/>:<Link key={entry.id} className="row" to={'/articulo/'+entry.id+(q?'?q='+encodeURIComponent(q):'')}>
           <span className="idx">{entry.id}</span><span className="body"><b>{entry.title}</b>
           <small>{entry.category}{changes[entry.id]&&<em> · Cambio 2026</em>}</small></span>
@@ -138,6 +138,6 @@ export default function Estudios(){
       </div>}
     </>}
     {tab==='obr'&&<Link className="notice" to="/leer/cambios?p=4">Cambios FIBA 2026<span>PDF en español ↗</span></Link>}
-    {tab!=='senales'&&<footer className="foot">Las guías de estudio son propias. Los artículos se abren sin descargas adicionales. Las interpretaciones del artículo 2 al bloque 18/19 están en español sin conexión. La lectura ampliada de los demás casos y algunos manuales usa traducción automática en tu dispositivo y puede contener errores. La primera vez descarga unos 26 MB adicionales. Los documentos marcados como PDF en español se muestran directamente.</footer>}
+    {tab!=='senales'&&<footer className="foot">Las guías de estudio son propias. Los artículos se abren sin descargas adicionales. Las interpretaciones están disponibles sin conexión en una versión de estudio no oficial. El apéndice F incluye resúmenes. Algunos manuales usan traducción automática y pueden contener errores. Esa función descarga unos 26 MB la primera vez. Los documentos marcados como PDF en español se muestran directamente.</footer>}
   </div>
 }
