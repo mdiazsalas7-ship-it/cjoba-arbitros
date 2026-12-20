@@ -65,5 +65,5 @@ export function Diagrama({page}){
 }
 export function Galeria(){
  return <details className="entry galeria"><summary><span className="idx">8</span><span className="body"><b>Casos ilustrados</b><small>Diagramas y ejemplos de actas</small></span></summary><div className="info">
- {Object.entries(figuras).map(([p,[id,title]])=><Link key={p} to={'/leer/obri?p='+p+'&caso='+id}>{id} · {title} ›</Link>)}</div></details>
+ {Object.entries(figuras).map(([p,[id,title]])=><Link key={p} to={'/leer/obri?p='+p+'&galeria=1&caso='+id}>{id} · {title} ›</Link>)}</div></details>
 }

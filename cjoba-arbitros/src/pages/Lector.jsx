@@ -1,4 +1,4 @@
-import {Casos,localDisponible,Apoyo} from './Casos.jsx'
+import {Casos,localDisponible,paginaEnEspanol,Apoyo} from './Casos.jsx'
 import {Diagrama,figuras} from './Diagramas.jsx'
 import Articulo from './Articulo.jsx'
 import rules from '../data/reglas.json'
@@ -43,9 +43,10 @@ function Reader({doc,id}) {
   const figura=id==='obri'&&figuras[page]
   const [ampliada,ampliar]=useState(false)
   const ilustrado=figura&&(!ref||ref===figura[0])
-  const nativo=id==='obri'&&localDisponible(page,ref)&&!(ilustrado&&ref)
-  const local=!ampliada&&!!(nativo||ilustrado)
-  const clave=id==='obri'?'obri-es-v2:'+doc.url+'#'+page:null
+  const enEspanol=id==='obri'&&paginaEnEspanol(page)
+  const nativo=enEspanol||(id==='obri'&&localDisponible(page,ref)&&!(ilustrado&&ref))
+  const local=enEspanol||(!ampliada&&!!(nativo||ilustrado))
+  const clave=id==='obri'&&!enEspanol?'obri-es-v2:'+doc.url+'#'+page:null
   const almacenada=useMemo(()=>lecturaGuardada(clave),[clave])
   const [fase,setFase]=useState('documento')
   const [pdf,setPdf]=useState(null)
@@ -59,12 +60,12 @@ function Reader({doc,id}) {
   const canvas=useRef(null)
   const paper=useRef(null)
   const dibujos=Object.keys(figuras)
-  const galeria=local&&ilustrado&&!!ref
+  const galeria=local&&ilustrado&&!!ref&&params.has('galeria')
   const pos=galeria?dibujos.indexOf(String(page))+1:sig?signal.num:page
   const total=galeria?dibujos.length:sig?gestures.length:doc.pages
   function go(n) {
     ampliar(false)
-    const target=galeria?{p:dibujos[n-1],caso:figuras[dibujos[n-1]][0]}:sig?{p:gestures[n-1].page,s:n}:{p:n}
+    const target=galeria?{p:dibujos[n-1],caso:figuras[dibujos[n-1]][0],galeria:1}:sig?{p:gestures[n-1].page,s:n}:{p:n}
     setParams(target,{replace:true,state:location.state})
   }
 
@@ -184,7 +185,7 @@ function Reader({doc,id}) {
       {nativo&&<Casos page={page} referencia={ref}/>}
       {!nativo&&ilustrado&&<Diagrama page={page}/>}
       {!nativo&&figura&&ref&&ref!==figura[0]&&<details><summary>Ver ilustración del caso {figura[0]}</summary><Diagrama page={page}/></details>}
-      {local?<button onClick={()=>ampliar(true)}>Lectura ampliada · traducción automática</button>:<>
+      {local?enEspanol?null:<button onClick={()=>ampliar(true)}>Lectura ampliada · traducción automática</button>:<>
       {sig&&<><small>SEÑAL {pos} · APÉNDICE A</small><h2>{signal.title}</h2><p>{signal.desc}</p></>}
       {!nativo&&example&&<aside><b>Caso {ref} · Guía de estudio</b><p>{example[0]}</p><p>{example[1]}</p></aside>}
       {id==='obr'&&!sig&&page>=63&&page<=70&&<Link className="notice" to={'/leer/obr?p='+page+'&s='+gestures.find(g=>g.page===page).num}>Ver las señales ilustradas de esta página ›</Link>}

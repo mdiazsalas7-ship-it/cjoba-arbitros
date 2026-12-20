@@ -1,0 +1,1151 @@
+{
+  "2-1": [
+    "Enunciado",
+    "Los colores de las líneas limítrofes y demás demarcaciones del terreno de juego pueden diferir. El color de cada par de las demás demarcaciones del terreno de juego debe coincidir en ambas medias canchas. La línea central y el círculo central pueden ser de un color diferente al de las líneas limítrofes y demás demarcaciones del terreno de juego."
+  ],
+  "2-2": [
+    "Ejemplo",
+    "Las líneas laterales y las líneas de fondo son blancas; las líneas de 3 puntos y los semicírculos de tiros libres son verdes.",
+    "Interpretación: Estas demarcaciones del terreno de juego están permitidas. Todas las líneas limítrofes, incluidas las líneas laterales y las líneas de fondo, deben ser del mismo color. El color de cada par de líneas de 3 puntos y semicírculos de tiros libres en ambas medias canchas puede diferir del color de las líneas laterales y las líneas de fondo."
+  ],
+  "2-3": [
+    "Ejemplo",
+    "La línea central es naranja y la línea del círculo central es azul.",
+    "Interpretación: Estas demarcaciones del terreno de juego están permitidas. La línea central y el círculo central pueden ser de diferentes colores entre sí."
+  ],
+  "2-4": [
+    "Ejemplo",
+    "Las líneas laterales, las líneas de fondo, las líneas de saque y las líneas de la zona de banco de equipo son negras. Las zonas restringidas y las líneas de tiros libres son rojas en ambas medias canchas. La línea central es blanca y el círculo central es verde. Todas las demarcaciones son claramente visibles.",
+    "Interpretación: Estas demarcaciones del terreno de juego están permitidas. Las líneas limítrofes son del mismo color, las demarcaciones emparejadas coinciden en ambas medias canchas, y la línea central y el círculo central pueden ser de colores diferentes."
+  ],
+  "2-5": [
+    "Ejemplo",
+    "Una línea de 3 puntos es azul y la línea de 3 puntos en la media cancha opuesta es blanca.",
+    "Interpretación: Esto no está permitido. El color de cada par de demarcaciones del terreno de juego debe coincidir en ambas medias canchas."
+  ],
+  "4-1": [
+    "Enunciado",
+    "Todos los jugadores del equipo deben llevar todas sus prendas de compresión de brazos y piernas —incluidas las camisetas interiores y los pantalones cortos interiores—, accesorios para la cabeza, muñequeras, cintas para la cabeza y vendajes del mismo color sólido."
+  ],
+  "4-2": [
+    "Ejemplo",
+    "A1 lleva una cinta para la cabeza blanca y A2 lleva una cinta para la cabeza roja en el terreno de juego.",
+    "Interpretación: No está permitido que A1 y A2 lleven cintas para la cabeza de diferente color."
+  ],
+  "4-3": [
+    "Ejemplo",
+    "A1 lleva una cinta para la cabeza blanca y A2 lleva una muñequera roja en el terreno de juego.",
+    "Interpretación: No está permitido que A1 lleve una cinta para la cabeza blanca y A2 una muñera roja."
+  ],
+  "4-4": [
+    "Enunciado",
+    "No está permitido el uso de cintas para la cabeza tipo pañuelo (Diagrama 1: Ejemplos de cintas para la cabeza tipo pañuelo)."
+  ],
+  "4-5": [
+    "Ejemplo",
+    "A1 lleva una cinta para la cabeza tipo pañuelo del mismo color sólido que cualquier otro equipamiento adicional permitido de sus compañeros de equipo.",
+    "Interpretación: No está permitido que A1 lleve una cinta para la cabeza tipo pañuelo. La cinta para la cabeza no deberá tener elementos de apertura/cierre alrededor de la cabeza ni ninguna parte que sobresalga de su superficie."
+  ],
+  "4-6": [
+    "Ejemplo",
+    "A6 solicita una sustitución. Los árbitros advierten que A6 lleva una camiseta que no es de compresión debajo de la camiseta de juego.",
+    "Interpretación: No se concederá la sustitución. Solo se pueden usar prendas de compresión debajo del uniforme."
+  ],
+  "4-7": [
+    "Ejemplo",
+    "A6 lleva una prenda de compresión debajo del pantalón corto que se extiende hasta:",
+    "(a) por encima de las rodillas.",
+    "(b) los tobillos.",
+    "Interpretación: La prenda de compresión (pantalón corto interior) es legal y puede llevarse de cualquier longitud. Todos los jugadores del equipo deben llevar todas sus prendas de compresión —incluidas las camisetas interiores y los pantalones cortos interiores—, accesorios para la cabeza, muñequeras, cintas para la cabeza y vendajes del mismo color sólido."
+  ],
+  "4-8": [
+    "Ejemplo",
+    "A6 lleva una prenda de compresión (camiseta interior) debajo de la camiseta de juego que se extiende hasta:",
+    "(a) los hombros.",
+    "(b) el cuello.",
+    "Interpretación: La prenda de compresión (camiseta interior) es legal y puede llevarse (a) de cualquier longitud en y por debajo de los hombros; (b) hasta la base del cuello. Todos los jugadores del equipo deben llevar todas sus prendas de compresión —incluidas las camisetas interiores y los pantalones cortos interiores—, accesorios para la cabeza, muñequeras, cintas para la cabeza y vendajes del mismo color sólido."
+  ],
+  "4-9": [
+    "Enunciado",
+    "Los calcetines de todos los miembros del equipo deberán ser del mismo color dominante. Los calcetines no tienen que ser visibles."
+  ],
+  "4-10": [
+    "Ejemplo",
+    "10 jugadores del equipo A llevan calcetines blancos y 2 jugadores llevan calcetines negros.",
+    "Interpretación: Esto no está permitido. Los calcetines de todos los miembros del equipo deberán tener el mismo color dominante."
+  ],
+  "4-11": [
+    "Ejemplo",
+    "7 jugadores del equipo A llevan calcetines negros mientras que los calcetines de otros 5 jugadores del equipo A están cubiertos por tobilleras o prendas de compresión, o no son visibles de otro modo.",
+    "Interpretación: Esto está permitido. Los calcetines no tienen que ser visibles."
+  ],
+  "5-1": [
+    "Enunciado",
+    "Si un jugador está lesionado, parece estar lesionado o necesita asistencia y, como resultado, cualquier persona autorizada a sentarse en el banco de equipo (entrenador principal, primer entrenador asistente, sustitutos, jugadores excluidos o miembros de la delegación acompañante del mismo equipo) ingresa en el terreno de juego, se considera que ese jugador ha recibido tratamiento o asistencia, se haya realizado o no efectivamente dicho tratamiento o asistencia."
+  ],
+  "5-2": [
+    "Ejemplo",
+    "A1 parece tener un tobillo lesionado y se detiene el partido.",
+    "(a) El médico del equipo A ingresa al terreno de juego y trata el tobillo lesionado de A1.",
+    "(b) El médico ingresa al terreno de juego, pero A1 ya se ha recuperado.",
+    "(c) El entrenador principal ingresa al terreno de juego para atender al jugador lesionado.",
+    "(d) El primer entrenador asistente, un sustituto, un jugador excluido o cualquier otro miembro de la delegación acompañante ingresa al terreno de juego pero no trata a A1.",
+    "Interpretación: En todos los casos, A1 recibió tratamiento y deberá ser sustituido."
+  ],
+  "5-3": [
+    "Ejemplo",
+    "El fisioterapeuta del equipo ingresa al terreno de juego y arregla un vendaje suelto en A1.",
+    "Interpretación: A1 recibió asistencia y deberá ser sustituido."
+  ],
+  "5-4": [
+    "Ejemplo",
+    "El médico del equipo ingresa al terreno de juego para buscar el lente de contacto perdido de A1.",
+    "Interpretación: A1 recibió asistencia y deberá ser sustituido."
+  ],
+  "5-5": [
+    "Enunciado",
+    "Cualquier persona autorizada a sentarse en el banco de equipo, mientras permanezca en la zona del banco de equipo, puede proporcionar asistencia a un jugador de su propio equipo. Si la asistencia no retrasa la reanudación rápida del partido, no se considera que ese jugador haya recibido asistencia y no se exigirá que sea sustituido."
+  ],
+  "5-6": [
+    "Ejemplo",
+    "B1 comete falta contra A1 en acción de tiro, cerca de la zona del banco del equipo A. El balón no entra en la canasta. Mientras A1 lanza 2 o 3 tiros libres:",
+    "(a) el delegado/mánager del equipo A o A6, desde la zona del banco del equipo, pasa una toalla, una botella de agua o una cinta para la cabeza a cualquier otro jugador del equipo A en el terreno de juego.",
+    "(b) el fisioterapeuta del equipo A, desde la zona del banco del equipo, arregla un vendaje suelto de cualquier otro jugador del equipo A en el terreno de juego, o le aplica espray en la pierna, o le masajea el cuello, etc.",
+    "Interpretación: En ambos casos, el jugador del equipo A no ha recibido asistencia que retrase la reanudación rápida del partido. No se exigirá que el jugador del equipo A sea sustituido. A1 continuará lanzando los 2 o 3 tiros libres."
+  ],
+  "5-7": [
+    "Ejemplo",
+    "B1 comete falta contra A1 en acción de tiro, cerca de la zona del banco del equipo A. El balón no entra en la canasta. Después de la falta, A1 cae en el terreno de juego y hacia la zona del banco del equipo. A6 se levanta y ayuda a A1 a ponerse de pie. A1 está listo para jugar inmediatamente; a más tardar, en aproximadamente 15 segundos.",
+    "Interpretación: A1 no ha recibido asistencia que retrase la reanudación rápida del partido. No se exigirá que A1 sea sustituido. A1 lanzará 2 o 3 tiros libres."
+  ],
+  "5-8": [
+    "Ejemplo",
+    "Se conceden 2 tiros libres a A1. Mientras el árbitro comunica la falta a la mesa de anotadores, A1 se dirige a un lugar frente a la zona del banco de su equipo en el extremo opuesto de la cancha y pide una toalla o una botella de agua. Cualquier persona de la zona del banco del equipo le pasa una toalla o una botella de agua. A1 se seca las manos o bebe agua. A1 está listo para jugar inmediatamente; a más tardar, en aproximadamente 15 segundos.",
+    "Interpretación: A1 no ha recibido asistencia que retrase la reanudación rápida del partido. No se exigirá que A1 sea sustituido. A1 lanzará 2 tiros libres."
+  ],
+  "5-9": [
+    "Ejemplo",
+    "A1 anota una canasta. El sacador B1 indica al árbitro que el balón está mojado. El árbitro detiene el partido. Cualquier persona de la zona del banco del equipo B ingresa al terreno de juego y seca el balón o le entrega una toalla a B1 para secarlo.",
+    "Interpretación: En ambos casos, B1 no ha recibido asistencia que retrase la reanudación rápida del partido. No se exigirá que B1 sea sustituido. El partido se reanudará con un saque del equipo B desde cualquier lugar detrás de la línea de fondo, excepto directamente detrás del tablero. El árbitro entregará el balón a un jugador del equipo B para el saque."
+  ],
+  "5-10": [
+    "Ejemplo",
+    "A1 tiene el balón en las manos para un saque desde la pista delantera. El fisioterapeuta del equipo A abandona la zona del banco del equipo en la pista trasera, permanece fuera del terreno de juego y arregla el vendaje de A1.",
+    "Interpretación: El fisioterapeuta del equipo A proporcionó asistencia a A1 fuera de la zona del banco del equipo. Se exigirá que A1 sea sustituido."
+  ],
+  "5-11": [
+    "Ejemplo",
+    "A1 aún no tiene el balón en las manos para un saque desde la pista delantera. El fisioterapeuta del equipo A permanece en la zona del banco del equipo en la pista delantera y arregla el vendaje de A1.",
+    "Interpretación: El fisioterapeuta del equipo A proporcionó asistencia a A1 dentro de la zona del banco del equipo. Si la asistencia se completa en 15 segundos, no se exigirá que A1 sea sustituido. Si la asistencia dura más de 15 segundos, se exigirá que A1 sea sustituido."
+  ],
+  "5-12": [
+    "Enunciado",
+    "No hay límite de tiempo para retirar del terreno de juego a un jugador gravemente lesionado si, según la opinión de un médico, retirarlo resulta peligroso para el jugador."
+  ],
+  "5-13": [
+    "Ejemplo",
+    "A1 parece estar gravemente lesionado y el partido se detiene durante unos 15 minutos porque el médico considera que retirarlo del terreno de juego podría ser peligroso para el jugador.",
+    "Interpretación: La opinión del médico determinará el momento adecuado para retirar al jugador lesionado del terreno de juego. Tras la sustitución, el partido se reanudará sin penalización alguna."
+  ],
+  "5-14": [
+    "Enunciado",
+    "Si un jugador está lesionado o sangrando o tiene una herida abierta y no puede continuar jugando inmediatamente (en aproximadamente 15 segundos), o si es asistido por cualquier persona autorizada a sentarse en el banco de ese equipo, el jugador debe ser sustituido. Si se concede un tiempo muerto a cualquiera de los equipos en ese mismo periodo de reloj de partido detenido, y ese jugador se recupera o la asistencia se completa durante el tiempo muerto, el jugador solo podrá continuar jugando si la señal del cronometrador para el final del tiempo muerto suena antes de que un árbitro llame al sustituto para reemplazar al jugador lesionado o asistido."
+  ],
+  "5-15": [
+    "Ejemplo",
+    "A1 está lesionado y se detiene el partido. Como A1 no puede continuar jugando inmediatamente, un árbitro hace sonar el silbato realizando la señal convencional de sustitución. Cualquiera de los equipos solicita un tiempo muerto:",
+    "(a) antes de que un sustituto de A1 ingrese al partido.",
+    "(b) después de que un sustituto de A1 ingrese al partido.",
+    "Al final del tiempo muerto, A1 se ha recuperado y solicita permanecer en el partido.",
+    "Interpretación: (a) Si A1 se recupera durante el tiempo muerto, A1 podrá continuar jugando. (b) Ya ha ingresado un sustituto para A1 en el partido; por lo tanto, A1 no puede volver a ingresar hasta que finalice el siguiente periodo de reloj de partido en marcha."
+  ],
+  "5-16": [
+    "Enunciado",
+    "Los jugadores designados por su entrenador principal para iniciar el partido pueden ser sustituidos en caso de lesión. Los jugadores que reciben tratamiento entre tiros libres deben ser sustituidos en caso de lesión. En ambos casos, los adversarios también tienen derecho a sustituir al mismo número de jugadores, si lo desean."
+  ],
+  "5-17": [
+    "Ejemplo",
+    "A1 recibe falta y se le conceden 2 tiros libres. Después del primer tiro libre, los árbitros advierten que:",
+    "(a) A1 está sangrando y es sustituido por A6. El equipo B solicita sustituir a 2 jugadores.",
+    "(b) B1 está sangrando y es sustituido por B6. El equipo A solicita sustituir a 1 jugador.",
+    "Interpretación: En (a), el equipo B solo tiene derecho a sustituir a 1 jugador; A6 lanzará el segundo tiro libre. En (b), el equipo A tiene derecho a sustituir a 1 jugador; A1 lanzará el segundo tiro libre."
+  ],
+  "7-1": [
+    "Enunciado",
+    "Al menos 40 minutos antes de la hora programada para el inicio del partido, el entrenador principal de cada equipo o su representante deberá entregar al anotador una lista del equipo con los nombres y números correspondientes de los miembros del equipo (indicando al capitán con CAP) elegibles para jugar el partido, así como el nombre del entrenador principal y del primer entrenador asistente. El entrenador principal es personalmente responsable de asegurarse de que los números en la lista del equipo correspondan a los números de las camisetas de los jugadores. Al menos 10 minutos antes de la hora programada para el inicio del partido, cada entrenador principal deberá firmar el acta confirmando que los nombres y números correspondientes de los miembros del equipo están inscritos correctamente en el acta, así como los nombres del entrenador principal y del primer entrenador asistente."
+  ],
+  "7-2": [
+    "Ejemplo",
+    "El equipo A presenta oportunamente la lista del equipo al anotador. Los números de camiseta de 2 jugadores son distintos a sus números reales o se omite el nombre de un jugador en el acta. Esto se advierte:",
+    "(a) antes del inicio del partido.",
+    "(b) después del inicio del partido.",
+    "Interpretación: (a) Se corregirán los números incorrectos o se añadirá el nombre del jugador en el acta sin penalización alguna. (b) El árbitro detendrá el partido en un momento oportuno para no perjudicar a ninguno de los equipos. Los números incorrectos se corregirán sin penalización alguna. Sin embargo, el nombre del jugador omitido no puede añadirse al acta."
+  ],
+  "7-3": [
+    "Ejemplo",
+    "El entrenador principal del equipo A desea que los jugadores lesionados o que no tienen previsto jugar puedan sentarse en el banco del equipo durante el partido.",
+    "Interpretación: Los equipos son libres de decidir quiénes, del máximo de 12 miembros del equipo elegibles para jugar, serán inscritos en el acta y tendrán derecho a sentarse en el banco del equipo durante el partido, además de un máximo de 8 miembros de la delegación acompañante del equipo."
+  ],
+  "7-4": [
+    "Enunciado",
+    "Al menos 10 minutos antes de la hora programada para el inicio del partido, el entrenador principal de cada equipo deberá confirmar a los 5 jugadores que iniciarán el partido. Antes de que comience el partido, el anotador comprobará si hay algún error respecto a estos 5 jugadores y, de ser así, lo notificará al árbitro más cercano tan pronto como sea posible. Si el error se advierte antes del inicio del partido, se corregirán los 5 jugadores iniciales. Si el error se advierte después del inicio del partido, se pasará por alto."
+  ],
+  "7-5": [
+    "Ejemplo",
+    "Se advierte que uno de los jugadores en el terreno de juego no es uno de los 5 jugadores iniciales confirmados. Esto ocurre:",
+    "(a) antes del inicio del partido.",
+    "(b) después del inicio del partido.",
+    "Interpretación: (a) El jugador será reemplazado por uno de los 5 jugadores que debían iniciar el partido sin penalización alguna. (b) Se pasará por alto el error y el partido continuará sin penalización alguna."
+  ],
+  "7-6": [
+    "Ejemplo",
+    "El entrenador principal solicita al anotador que coloque la pequeña \"x\" en el acta junto a los 5 jugadores que iniciarán el partido.",
+    "Interpretación: El entrenador principal deberá confirmar personalmente a los 5 jugadores que iniciarán el partido marcando una pequeña \"x\" al lado del número de cada jugador en la columna \"Player in\" (\"Jugador en cancha\") del acta."
+  ],
+  "7-7": [
+    "Ejemplo",
+    "El entrenador principal y el primer entrenador asistente del equipo A son descalificados.",
+    "Interpretación: El capitán del equipo A actuará como jugador entrenador principal del equipo A."
+  ],
+  "8-1": [
+    "Enunciado",
+    "Un intervalo de juego comienza:",
+    "20 minutos antes de la hora programada para el inicio del partido.",
+    "cuando suena la señal del reloj de partido para el final del cuarto o de cualquier prórroga, excepto la última.",
+    "Cuando el tablero está equipado con iluminación roja alrededor de su perímetro, la iluminación prevalece sobre el sonido de la señal del reloj de partido."
+  ],
+  "8-2": [
+    "Ejemplo",
+    "A B1 se le señala una falta personal cometida contra A1 en la acción de tiro:",
+    "(a) fallida",
+    "(b) convertida",
+    "antes de que suene la señal del reloj de partido para el final del cuarto.",
+    "Interpretación: Los árbitros se consultarán inmediatamente y determinarán si la falta de B1 ocurrió antes de que sonara la señal del reloj de partido para el final del cuarto. Si deciden que ocurrió antes de que sonara la señal, se le cargará una falta personal a B1: en (a) A1 lanzará 2 tiros libres; en (b) la canasta de A1 será válida y A1 lanzará 1 tiro libre. El reloj de partido se reajustará al tiempo restante cuando ocurrió la falta. El partido se reanudará como después de cualquier último tiro libre. Si los árbitros deciden que la falta de B1 ocurrió después de que sonara la señal del reloj de partido, la falta se ignorará y la canasta, de haberse anotado, no valdrá."
+  ],
+  "8-3": [
+    "Ejemplo",
+    "A1 realiza un intento de tiro de 3 puntos. El balón está en el aire cuando suena la señal del reloj de partido para el final del partido. Tras la señal, B1 comete falta contra A1, que todavía está en el aire. El balón entra en la canasta.",
+    "Interpretación: Se concederán 3 puntos a A1. La falta de B1 contra A1 se ignorará por haber ocurrido después del final del tiempo de juego, a menos que cumpla los criterios de falta flagrante o descalificante y quede un cuarto o una prórroga por jugar."
+  ],
+  "9-1": [
+    "Enunciado",
+    "Un partido no podrá comenzar a menos que cada equipo tenga un mínimo de 5 jugadores en el terreno de juego listos para jugar."
+  ],
+  "9-2": [
+    "Ejemplo",
+    "Al inicio de la segunda mitad, el equipo A no puede presentar 5 jugadores en el terreno de juego debido a lesiones, descalificaciones, etc.",
+    "Interpretación: La obligación de presentar un mínimo de 5 jugadores solo es válida al inicio del partido. El equipo A puede seguir jugando con menos de 5 jugadores."
+  ],
+  "9-3": [
+    "Ejemplo",
+    "Cerca del final del partido, a A1 se le señala su quinta falta y pasa a ser jugador excluido. El equipo A queda reducido a 4 jugadores porque no tiene más sustitutos disponibles. Como el equipo B gana por amplio margen, el entrenador principal del equipo B, en demostración de juego limpio, quiere retirar a uno de sus jugadores para jugar también con 4.",
+    "Interpretación: Se denegará la solicitud del entrenador principal del equipo B de jugar con menos de 5 jugadores. Si un equipo tiene suficientes jugadores disponibles, debe haber 5 jugadores en el terreno de juego."
+  ],
+  "9-4": [
+    "Enunciado",
+    "El Artículo 9 aclara qué canasta debe defender y cuál debe atacar un equipo. Si por confusión cualquier cuarto o prórroga comienza con ambos equipos atacando/defendiendo las canastas equivocadas, la situación se corregirá en cuanto se advierta, sin poner en desventaja a ninguno de los equipos. Cualquier punto anotado, tiempo consumido, faltas señaladas, etc. antes de la detención del partido siguen siendo válidos."
+  ],
+  "9-5": [
+    "Ejemplo",
+    "Tras el inicio del partido, los árbitros advierten que los equipos están jugando en la dirección equivocada.",
+    "Interpretación: Se detendrá el partido tan pronto como sea posible sin poner en desventaja a ninguno de los equipos. Los equipos corregirán el sentido de juego y el partido se reanudará desde el lugar opuesto en espejo (simétrico) al punto donde fue detenido."
+  ],
+  "9-6": [
+    "Enunciado",
+    "El partido comenzará con un salto entre dos en el círculo central."
+  ],
+  "9-7": [
+    "Ejemplo",
+    "Al inicio del partido, al saltador B1 se le señala una falta personal contra A1:",
+    "(a) antes",
+    "(b) después",
+    "de que el balón haya salido de las manos del árbitro principal en el lanzamiento del salto entre dos inicial.",
+    "Interpretación: (a) El primer cuarto aún no ha comenzado; por lo tanto, es una falta durante el intervalo de juego previo al inicio del partido y este comenzará con un salto entre dos. (b) El primer cuarto ha comenzado; por lo tanto, es una falta durante el primer cuarto. El partido se reanudará con un saque del equipo A desde detrás de la línea lateral en su pista delantera, lo más cerca posible de la línea central, con 14 segundos en el reloj de lanzamiento. En ambos casos, la falta se anotará en el acta y contará para las faltas de equipo del equipo B en el primer cuarto."
+  ],
+  "9-8": [
+    "Ejemplo",
+    "Durante el intervalo de juego antes del partido, a A1 se le señala una falta técnica de categoría 1. Antes del inicio del partido, el entrenador principal del equipo B designa a B6 para lanzar 1 tiro libre; sin embargo, B6 no es uno de los 5 jugadores iniciales del equipo B.",
+    "Interpretación: Solo uno de los 5 jugadores iniciales designados del equipo B podrá lanzar el tiro libre sin alineación en los espacios de rebote. No se puede conceder una sustitución antes de que comience el tiempo de juego. El partido comenzará con un salto entre dos."
+  ],
+  "9-9": [
+    "Ejemplo",
+    "Durante el intervalo de juego antes del partido, a A1 se le señala una falta flagrante cometida contra B1.",
+    "Interpretación: Antes del inicio del partido, B1 lanzará 2 tiros libres sin alineación en los espacios de rebote. Si B1 está confirmado como uno de los 5 jugadores iniciales, permanecerá en el terreno de juego. Si B1 no está confirmado como uno de los 5 jugadores iniciales, no permanecerá en el terreno de juego. El partido comenzará con un salto entre dos y con los 5 jugadores del equipo B confirmados para iniciar el partido."
+  ],
+  "9-10": [
+    "Enunciado",
+    "Si durante un intervalo de juego antes del partido un jugador designado como uno de los 5 jugadores iniciales ya no puede o no tiene derecho a iniciar el partido, deberá ser reemplazado por otro jugador. En este caso, los adversarios tienen derecho a reemplazar a un jugador de sus 5 iniciales, si lo desean."
+  ],
+  "9-11": [
+    "Ejemplo",
+    "A1 es uno de los 5 jugadores iniciales del equipo A. Durante el intervalo de juego, 7 minutos antes del partido:",
+    "(a) A1 se lesiona.",
+    "(b) A1 recibe una falta descalificante.",
+    "Interpretación: En ambos casos, A1 deberá ser reemplazado por otro jugador del equipo A. El equipo B tiene derecho a reemplazar a uno de sus 5 jugadores iniciales, si lo desea."
+  ],
+  "10-1": [
+    "Enunciado",
+    "El balón no queda muerto y la canasta, si se anota, será válida cuando un jugador está en acción de tiro y finaliza el tiro con un movimiento continuo mientras a cualquier jugador del equipo defensor se le señala una falta contra cualquier adversario una vez iniciada la acción de tiro. Este enunciado es igualmente válido si a cualquier persona autorizada a sentarse en el banco del equipo defensor se le señala una falta técnica de categoría 1."
+  ],
+  "10-2": [
+    "Ejemplo",
+    "A1 está en acción de tiro cuando B2 comete falta contra A2. A1 finaliza el tiro con un movimiento continuo.",
+    "(a) Esta es la tercera falta de equipo del equipo B en el cuarto.",
+    "(b) Esta es la quinta falta de equipo del equipo B en el cuarto.",
+    "Interpretación: En ambos casos, la canasta de A1, si se anota, será válida. En (a), el partido se reanudará con un saque del equipo A desde el lugar más cercano a donde ocurrió la falta de B2. En (b), A2 lanzará 2 tiros libres y el partido se reanudará como después de cualquier último tiro libre."
+  ],
+  "10-3": [
+    "Ejemplo",
+    "A1 está en acción de tiro cuando A2 comete falta contra B2. A1 finaliza el tiro con un movimiento continuo.",
+    "Interpretación: El balón queda muerto cuando a A2 se le señala una falta de control de equipo. Si el tiro de A1 entra, la canasta no valdrá. Independientemente del número de faltas de equipo del equipo A en el cuarto, el partido se reanudará con un saque del equipo B desde la prolongación de la línea de tiros libres. Si el tiro de A1 falla, el partido se reanudará con un saque del equipo B desde el lugar más cercano a donde ocurrió la falta, excepto directamente detrás del tablero."
+  ],
+  "12-1": [
+    "Enunciado",
+    "Al equipo que no obtenga el primer control de equipo de un balón vivo tras el salto entre dos inicial al comienzo del partido se le concederá el balón para un saque desde el lugar más cercano a donde ocurra la siguiente situación de salto entre dos, excepto directamente detrás del tablero."
+  ],
+  "12-2": [
+    "Ejemplo",
+    "Dos minutos antes del inicio del partido, a A1 se le señala una falta técnica de cualquier categoría.",
+    "Interpretación: Uno de los 5 jugadores iniciales del equipo B lanzará el tiro libre sin alineación. Como el partido aún no ha comenzado, todavía no se puede colocar la dirección de la flecha de posesión alterna a favor de ningún equipo. El partido comenzará con un salto entre dos."
+  ],
+  "12-3": [
+    "Ejemplo",
+    "El árbitro principal lanza el balón para el salto entre dos inicial. Antes de que el balón alcance su punto más alto, el saltador A1 toca el balón.",
+    "Interpretación: Esto es una violación de salto entre dos de A1. Se concederá al equipo B un saque desde su pista delantera, cerca de la línea central, con 14 segundos en el reloj de lanzamiento. Tan pronto como el balón se ponga a disposición del sacador del equipo B, el equipo A tendrá derecho al primer saque de posesión alterna."
+  ],
+  "12-4": [
+    "Ejemplo",
+    "El árbitro principal lanza el balón para el salto entre dos inicial. Antes de que el balón alcance su punto más alto, el no saltador A2 entra en el círculo central desde la:",
+    "(a) pista trasera. (b) pista delantera.",
+    "Interpretación: En ambos casos, es una violación de salto entre dos de A2. Se concederá al equipo B un saque cerca de la línea central: si es desde su (a) pista delantera, con 14 segundos en el reloj de lanzamiento; (b) pista trasera, con 24 segundos en el reloj de lanzamiento. Tan pronto como el balón se ponga a disposición del sacador del equipo B, el equipo A tendrá derecho al primer saque de posesión alterna."
+  ],
+  "12-5": [
+    "Ejemplo",
+    "El árbitro principal lanza el balón para el salto entre dos inicial. Inmediatamente después de que el balón es palmeado legalmente por el saltador A1:",
+    "(a) ocurre un balón retenido entre A2 y B2.",
+    "(b) ocurre una falta doble entre A2 y B2.",
+    "Interpretación: En ambos casos, como aún no se había establecido el control de un balón vivo, el árbitro no puede utilizar el procedimiento de posesión alterna. El árbitro principal administrará otro salto entre dos en el círculo central y saltarán A2 y B2. El tiempo consumido en el reloj de partido después de que el balón fue palmeado legalmente y antes de que ocurriera el balón retenido o la falta doble seguirá siendo válido."
+  ],
+  "12-6": [
+    "Ejemplo",
+    "El árbitro principal lanza el balón para el salto entre dos inicial. Inmediatamente después de que el balón es palmeado legalmente por el saltador A1, el balón:",
+    "(a) sale directamente fuera de los límites.",
+    "(b) es atrapado por A1 antes de que toque a uno de los no saltadores o el terreno de juego.",
+    "Interpretación: En ambos casos, se concederá un saque al equipo B como resultado de la violación de A1. Si el saque se administra desde su pista trasera, el equipo B tendrá 24 segundos en el reloj de lanzamiento; si es desde su pista delantera, 14 segundos. Tan pronto como el balón se ponga a disposición del sacador del equipo B, el equipo A tendrá derecho al primer saque de posesión alterna."
+  ],
+  "12-7": [
+    "Ejemplo",
+    "El árbitro principal lanza el balón para el salto entre dos inicial. Inmediatamente después de que el balón es palmeado legalmente por el saltador A1, a B1 se le señala una falta técnica de categoría 1.",
+    "Interpretación: Cualquier jugador del equipo A lanzará 1 tiro libre sin alineación. Tan pronto como un jugador del equipo A reciba el balón para el tiro libre, la flecha de posesión alterna se colocará a favor del equipo B. El partido se reanudará con un saque de posesión alterna del equipo B desde el lugar más cercano a donde se encontraba el balón cuando ocurrió la falta técnica. Si el saque se administra desde su pista trasera, el equipo B tendrá 24 segundos en el reloj de lanzamiento; si es desde su pista delantera, 14 segundos."
+  ],
+  "12-8": [
+    "Ejemplo",
+    "El árbitro principal lanza el balón para el salto entre dos inicial. Inmediatamente después de que el balón es palmeado legalmente por el saltador A1, a A2 se le señala una falta flagrante cometida contra B2.",
+    "Interpretación: B2 lanzará 2 tiros libres sin alineación. Tan pronto como B2 reciba el balón para el primer tiro libre, la dirección de la flecha de posesión alterna se colocará a favor del equipo A. El partido se reanudará con un saque del equipo B desde la línea de saque en su pista delantera opuesta a la mesa de anotadores (como parte de la penalización por falta flagrante). El equipo B tendrá 14 segundos en el reloj de lanzamiento."
+  ],
+  "12-9": [
+    "Ejemplo",
+    "El equipo B tiene derecho a un saque bajo el procedimiento de posesión alterna. Un árbitro y/o un anotador comete un error y el saque se concede erróneamente al equipo A.",
+    "Interpretación: Una vez que el balón toca o es tocado legalmente por un jugador en el terreno de juego, el error no se puede corregir. Como consecuencia del error, el equipo B no perderá su derecho al siguiente saque de posesión alterna en la próxima situación de salto entre dos."
+  ],
+  "12-10": [
+    "Ejemplo",
+    "Simultáneamente con la señal del reloj de partido para el final del primer cuarto, a B1 se le señala:",
+    "(a) una falta disruptiva",
+    "(b) una falta flagrante",
+    "contra A1. Los árbitros deciden que la señal del reloj de partido sonó antes de que ocurriera la falta de B1. El equipo A tiene derecho al saque de posesión alterna para iniciar el segundo cuarto.",
+    "Interpretación: (a) No puede ocurrir una falta disruptiva durante un intervalo de juego; la falta de B1 se ignorará y el segundo cuarto comenzará con un saque del equipo A desde la prolongación de la línea central, con 24 segundos en el reloj de lanzamiento. (b) La falta flagrante no se ignorará; antes del inicio del segundo cuarto, A1 lanzará 2 tiros libres sin alineación. El partido se reanudará con un saque del equipo A desde la línea de saque en su pista delantera opuesta a la mesa de anotadores, con 14 segundos en el reloj de lanzamiento. El equipo A no perderá su derecho al siguiente saque de posesión alterna en la próxima situación de salto entre dos."
+  ],
+  "12-11": [
+    "Ejemplo",
+    "Poco después de que suene la señal del reloj de partido para el final del tercer cuarto, a B1 se le señala una falta técnica de categoría 1. El equipo A tiene derecho al saque de posesión alterna para iniciar el cuarto cuarto.",
+    "Interpretación: Cualquier jugador del equipo A lanzará 1 tiro libre sin alineación antes del inicio del cuarto cuarto. El cuarto cuarto comenzará con un saque del equipo A desde la prolongación de la línea central, con 24 segundos en el reloj de lanzamiento."
+  ],
+  "12-12": [
+    "Ejemplo",
+    "A1 salta con el balón en las manos y es taponado legalmente por B1. Ambos jugadores regresan al terreno de juego teniendo ambos 1 o ambas manos firmemente sobre el balón.",
+    "Interpretación: Esto es una situación de salto entre dos."
+  ],
+  "12-13": [
+    "Ejemplo",
+    "A1 salta con el balón en las manos y es taponado legalmente por B1. A1 regresa al terreno de juego teniendo 1 o ambas manos aún firmemente sobre el balón, mientras que B1 ya no lo toca.",
+    "Interpretación: Esto es una violación de pasos de A1."
+  ],
+  "12-14": [
+    "Ejemplo",
+    "A1 y B1 tienen en el aire sus manos firmemente sobre el balón. Al regresar al terreno de juego, A1 cae con 1 pie sobre la línea limítrofe.",
+    "Interpretación: Esto es una situación de salto entre dos."
+  ],
+  "12-15": [
+    "Ejemplo",
+    "A1 salta con el balón en las manos desde la pista delantera y es taponado legalmente por B1. Ambos jugadores regresan al terreno de juego teniendo ambos 1 o ambas manos firmemente sobre el balón. A1 cae con 1 pie en la pista trasera.",
+    "Interpretación: Esto es una situación de salto entre dos."
+  ],
+  "12-16": [
+    "Enunciado",
+    "Es una situación de salto entre dos que da lugar a un saque de posesión alterna siempre que un balón vivo se encaje entre el aro y el tablero, salvo entre tiros libres y salvo después del último tiro libre seguido de una posesión del balón como parte de la penalización por falta. Bajo el procedimiento de posesión alterna, el equipo tendrá 14 segundos en el reloj de lanzamiento si tiene derecho al saque el equipo atacante, o 24 segundos si tiene derecho el equipo defensor."
+  ],
+  "12-17": [
+    "Ejemplo",
+    "Durante un tiro a canasta de A1, el balón se encaja entre el aro y el tablero. (a) El equipo A / (b) El equipo B tiene derecho a un saque bajo el procedimiento de posesión alterna.",
+    "Interpretación: Tras el saque desde detrás de la línea de fondo en la pista trasera del equipo B: (a) el equipo A tendrá 14 segundos; (b) el equipo B tendrá 24 segundos en el reloj de lanzamiento."
+  ],
+  "12-18": [
+    "Ejemplo",
+    "El tiro a canasta de A1 está en el aire cuando suena la señal del reloj de lanzamiento y, a continuación, el balón se encaja entre el aro y el tablero. La flecha de posesión alterna favorece al equipo A.",
+    "Interpretación: Esto es una situación de salto entre dos. Tras el saque desde detrás de la línea de fondo en su pista delantera, el equipo A tendrá 14 segundos en el reloj de lanzamiento."
+  ],
+  "12-19": [
+    "Ejemplo",
+    "A B2 se le señala una falta disruptiva o flagrante cometida contra A1. Durante el último tiro libre sin alineación:",
+    "(a) el balón se encaja entre el aro y el tablero.",
+    "(b) A1 pisa la línea de tiros libres mientras suelta el balón.",
+    "(c) el balón no toca el aro.",
+    "Interpretación: En todos los casos, el tiro libre es fallido. El partido se reanudará con un saque del equipo A desde la línea de saque en su pista delantera opuesta a la mesa de anotadores, con 14 segundos en el reloj de lanzamiento."
+  ],
+  "12-20": [
+    "Ejemplo",
+    "Tras el saque de A1 desde la prolongación de la línea central para iniciar un cuarto, el balón se encaja entre el aro y el tablero en la pista delantera del equipo A.",
+    "Interpretación: Esto es una situación de salto entre dos. La dirección de la flecha de posesión alterna se invertirá inmediatamente a favor del equipo B. El partido se reanudará con un saque del equipo B desde detrás de su línea de fondo, excepto directamente detrás del tablero, con 24 segundos en el reloj de lanzamiento."
+  ],
+  "12-21": [
+    "Ejemplo",
+    "La flecha de posesión alterna favorece al equipo A. Durante el intervalo de juego posterior al primer cuarto, a B1 se le señala una falta flagrante cometida contra A1. A1 lanzará 2 tiros libres sin alineación, seguidos de un saque del equipo A desde la línea de saque en su pista delantera opuesta a la mesa de anotadores para iniciar el segundo cuarto. La flecha de posesión alterna a favor del equipo A permanece sin cambios. Tras el saque, el balón se encaja entre el aro y el tablero en la pista delantera del equipo A.",
+    "Interpretación: Esto es una situación de salto entre dos. El partido se reanudará con un saque del equipo A desde detrás de la línea de fondo en su pista delantera, excepto directamente detrás del tablero, con 14 segundos en el reloj de lanzamiento. La dirección de la flecha de posesión alterna se invertirá inmediatamente después de que finalice el saque del equipo A."
+  ],
+  "12-22": [
+    "Enunciado",
+    "Ocurre un balón retenido cuando uno o más jugadores de equipos adversarios tienen una o ambas manos firmemente sobre el balón, de modo que ninguno puede obtener el control sin rudeza innecesaria."
+  ],
+  "12-23": [
+    "Ejemplo",
+    "A1, con el balón en las manos, está en acción de tiro en una penetración a canasta. En ese momento, B1 coloca las manos firmemente sobre el balón y A1 da entonces más pasos de los permitidos por la regla de pasos.",
+    "Interpretación: Esto es una situación de salto entre dos."
+  ],
+  "12-24": [
+    "Enunciado",
+    "Una violación de un equipo durante su saque de posesión alterna provoca que ese equipo pierda dicho saque de posesión alterna."
+  ],
+  "12-25": [
+    "Ejemplo",
+    "Con 4:17 en el reloj de partido en un cuarto, durante un saque de posesión alterna:",
+    "(a) el sacador A1 pisa el terreno de juego mientras tiene el balón en las manos.",
+    "(b) A2 mueve las manos sobre la línea limítrofe antes de que el balón sea sacado sobre la línea limítrofe.",
+    "(c) el sacador A1 tarda más de 5 segundos en soltar el balón.",
+    "Interpretación: En todos los casos, es una violación de saque de A1 o A2. El partido se reanudará con un saque del equipo B desde el lugar del saque original. La dirección de la flecha de posesión alterna se invertirá inmediatamente a favor del equipo B."
+  ],
+  "12-26": [
+    "Enunciado",
+    "Siempre que ocurra una situación de salto entre dos sin tiempo restante en el reloj de lanzamiento y la flecha de posesión alterna favorezca al equipo A, no se aplicará el procedimiento de posesión alterna. Es una violación del reloj de lanzamiento; por lo tanto, el balón se concederá al equipo B para un saque."
+  ],
+  "12-27": [
+    "Ejemplo",
+    "El tiro a canasta de A1 está en el aire cuando suena la señal del reloj de lanzamiento. Luego el balón:",
+    "(a) entra en la canasta.",
+    "(b) rebota en el aro pero no entra en la canasta.",
+    "(c) no toca el aro.",
+    "Inmediatamente después de (b) y (c), se señala un balón retenido.",
+    "Interpretación: En (a) no ha ocurrido violación del reloj de lanzamiento; la canasta de A1 será válida y el partido se reanudará con un saque del equipo B desde detrás de su línea de fondo. En (b), si la flecha favorece al equipo A, este tendrá un saque desde el lugar más cercano a donde ocurrió el balón retenido con 14 segundos en el reloj de lanzamiento; si favorece al equipo B, este tendrá un saque desde el lugar más cercano con 24 segundos. En (c), ocurrió una violación del reloj de lanzamiento; la dirección de la flecha no es relevante y el equipo B tendrá un saque desde el lugar más cercano a donde ocurrió el balón retenido con 24 segundos en el reloj de lanzamiento."
+  ],
+  "12-28": [
+    "Ejemplo",
+    "El tiro a canasta de A1 está en el aire cuando suena la señal del reloj de lanzamiento. El balón:",
+    "(a) entra en la canasta.",
+    "(b) rebota en el aro pero no entra en la canasta. (c) no toca el aro.",
+    "Inmediatamente después, a A2 o B2 se le señala una falta técnica de cualquier categoría.",
+    "Interpretación: En todos los casos, cualquier jugador del equipo A (por la falta técnica de B2) o cualquier jugador del equipo B (por la falta técnica de A2) lanzará 1 tiro libre sin alineación. Luego: en (a), no ha ocurrido violación del reloj de lanzamiento; la canasta de A1 será válida y el partido se reanudará con un saque del equipo B desde detrás de su línea de fondo. En (b), si la flecha favorece al equipo A, este tendrá un saque desde el lugar más cercano a donde se encontraba el balón cuando ocurrió la falta técnica con 14 segundos en el reloj de lanzamiento; si favorece al equipo B, este tendrá un saque desde el lugar más cercano con 24 segundos. En (c), ocurrió una violación del reloj de lanzamiento; la dirección de la flecha no es relevante y el equipo B tendrá un saque desde el lugar más cercano a donde se encontraba el balón cuando ocurrió la falta técnica con 24 segundos en el reloj de lanzamiento."
+  ],
+  "13-1": [
+    "Enunciado",
+    "Durante el partido, el balón solo se juega con las manos. Es una violación si un jugador:",
+    "coloca el balón entre las piernas para amagar un pase o un tiro.",
+    "utiliza deliberadamente la cabeza, el puño, las piernas o los pies para jugar el balón."
+  ],
+  "13-2": [
+    "Ejemplo",
+    "A1 termina un regate, coloca el balón entre las piernas y amaga un pase o un tiro.",
+    "Interpretación: Es una violación de A1 por tocar ilegalmente el balón con la pierna."
+  ],
+  "13-3": [
+    "Ejemplo",
+    "A1 pasa el balón a A2, que corre en contraataque hacia la canasta adversaria. Antes de atrapar el balón, A2 lo toca deliberadamente con la cabeza.",
+    "Interpretación: Es una violación de A2 por usar ilegalmente la cabeza para jugar el balón."
+  ],
+  "13-4": [
+    "Enunciado",
+    "No está permitido aumentar la altura o el alcance de un jugador. Es una violación levantar a un compañero de equipo para jugar el balón."
+  ],
+  "13-5": [
+    "Ejemplo",
+    "A1 levanta a su compañero A2 bajo la canasta adversaria. A3 pasa el balón a A2, que lo hunde (mate) en la canasta.",
+    "Interpretación: Es una violación del equipo A. La canasta de A2 no valdrá. El partido se reanudará con un saque del equipo B desde la prolongación de la línea de tiros libres en su pista trasera."
+  ],
+  "14-1": [
+    "Enunciado",
+    "El control de equipo comienza cuando un jugador de ese equipo controla un balón vivo sosteniéndolo o regateándolo, o tiene un balón vivo a su disposición para un saque o un tiro libre."
+  ],
+  "14-2": [
+    "Ejemplo",
+    "Independientemente de si el reloj de partido está detenido o no, un jugador retrasa deliberadamente el proceso de tomar el balón para un saque o para un tiro libre.",
+    "Interpretación: El balón queda vivo y el control de equipo comienza cuando el árbitro coloca el balón en el suelo lo más cerca posible del lugar del saque o en el terreno de juego en la línea de tiros libres."
+  ],
+  "14-3": [
+    "Ejemplo",
+    "El equipo A controla el balón durante 15 segundos. A1 pasa el balón a A2 y este, en el aire, cruza por encima de la línea limítrofe. B1 intenta atrapar el balón y salta desde el terreno de juego por encima de la línea limítrofe. B1, aún en el aire:",
+    "(a) palmea el balón con 1 o ambas manos,",
+    "(b) atrapa el balón con ambas manos o el balón queda reposando en una mano,",
+    "y el balón regresa al terreno de juego, donde es atrapado por A2.",
+    "Interpretación: (a) El equipo A mantiene el control del balón y tendrá el tiempo restante en el reloj de lanzamiento. (b) B1 obtuvo el control de equipo para el equipo B; luego A2 recuperó el control para el equipo A, por lo que el equipo A tendrá 24 nuevos segundos en el reloj de lanzamiento."
+  ],
+  "15-1": [
+    "Enunciado",
+    "La acción de tiro en tiros en suspensión u otros tiros en movimiento comienza cuando el jugador empieza a mover los hombros y el balón hacia arriba en dirección a la canasta adversaria."
+  ],
+  "15-2": [
+    "Ejemplo",
+    "A1 regatea entre la línea de 3 puntos y la zona restringida, y luego se detiene legalmente con ambos pies en el terreno de juego sin mover el balón hacia arriba. En ese momento, B1 comete falta contra A1.",
+    "Interpretación: La falta de B1 no ocurrió contra un jugador en acción de tiro, ya que A1 aún no había comenzado a mover los hombros y el balón hacia arriba en dirección a la canasta."
+  ],
+  "15-3": [
+    "Ejemplo",
+    "A1 atrapa el balón cerca de la línea de tiros libres, se orienta hacia la canasta, comienza a mover los hombros y el balón hacia arriba para un tiro en suspensión y recibe falta de B1 antes de que el balón salga de sus manos.",
+    "Interpretación: A1 estaba en acción de tiro. Si la canasta se convierte, valdrá y se concederá 1 tiro libre a A1. Si falla, se concederán 2 tiros libres a A1."
+  ],
+  "15-4": [
+    "Ejemplo",
+    "A1 atrapa el balón en la pista delantera mientras se desplaza lateralmente fuera de la línea de 3 puntos. Luego comienza a girarse hacia la canasta mientras mueve los hombros y el balón hacia arriba. B1 comete falta contra A1 antes de que suelte el balón.",
+    "Interpretación: A1 estaba en acción de tiro. En un tiro en movimiento, el punto decisivo es si el jugador inició el movimiento ascendente de los hombros y del balón hacia la canasta adversaria antes de que ocurriera la falta."
+  ],
+  "15-5": [
+    "Ejemplo",
+    "Con 6:25 en el reloj de partido y 20 segundos en el reloj de lanzamiento en el segundo cuarto, en un contraataque, A1 completa el regate y recoge el balón entre la línea central y la línea de 3 puntos en la pista delantera del equipo A. Antes del movimiento ascendente, B1 comete falta contra A1.",
+    "Interpretación: A1 no estaba en acción de tiro. Debido a su ubicación en el terreno de juego, no se considera que A1 estuviera en una penetración a canasta; por lo tanto, no se aplica el principio de la acción de tiro en un movimiento continuo en penetraciones a canasta."
+  ],
+  "15-6": [
+    "Ejemplo",
+    "A1 salta en el aire y suelta el balón en un intento de tiro de 3 puntos. B1 comete falta contra A1 antes de que A1 regrese con ambos pies al terreno de juego. El balón no entra en la canasta.",
+    "Interpretación: A1 permanece en acción de tiro hasta que regresa con ambos pies al terreno de juego. A1 lanzará 3 tiros libres y el partido se reanudará como después de cualquier último tiro libre."
+  ],
+  "15-7": [
+    "Enunciado",
+    "La acción de tiro en un movimiento continuo en penetraciones a canasta comienza cuando el jugador ha recogido el balón y este queda reposando en sus manos al completar un regate o una recepción en el aire, y el jugador continúa el movimiento de tiro que precede al lanzamiento del balón hacia la canasta."
+  ],
+  "15-8": [
+    "Ejemplo",
+    "A1, en una penetración a canasta entre la línea de 3 puntos y la canasta, finaliza un regate con el balón en las manos e inicia el movimiento de tiro. En ese momento, B1 comete falta contra A1. El balón no entra en la canasta.",
+    "Interpretación: La falta de B1 ocurrió contra un jugador en acción de tiro. A1 lanzará 2 tiros libres y el partido se reanudará como después de cualquier último tiro libre."
+  ],
+  "15-9": [
+    "Ejemplo",
+    "A1, en una penetración a canasta, aparta a B1 con una mano mientras sostiene el balón en la otra. En un movimiento continuo hacia adelante, A1 lanza el balón dentro de la canasta.",
+    "Interpretación: Esto es una falta de control de equipo. La canasta de A1 no valdrá. Se concederá al equipo B un saque desde la prolongación de la línea de tiros libres en su pista trasera."
+  ],
+  "15-10": [
+    "Ejemplo",
+    "B1 comete falta contra A1 en una penetración a canasta, estando el pie adelantado de A1 todavía sobre el terreno de juego. A1 continúa la acción de tiro y, debido a la falta de B1, el balón sale momentáneamente de sus manos. A1 atrapa el balón con ambas manos y anota la canasta.",
+    "Interpretación: La falta de B1 contra A1 ocurrió en acción de tiro. Cuando el balón sale momentáneamente de las manos de A1, este conserva el control del balón y, por lo tanto, la acción de tiro continúa. La canasta será válida y A1 lanzará 1 tiro libre. El partido continuará como después de cualquier último tiro libre."
+  ],
+  "15-11": [
+    "Enunciado",
+    "Un movimiento continuo en acción de tiro en penetraciones a canasta es una acción del jugador en la pista delantera del equipo, que normalmente comienza entre la línea de 3 puntos ofensiva y la canasta."
+  ],
+  "15-12": [
+    "Ejemplo",
+    "A1 penetra hacia la canasta desde fuera de la línea de 3 puntos, recoge el balón con un pie en el terreno de juego y recibe falta de B1 antes de soltar el balón.",
+    "Interpretación: A1 estaba en acción de tiro en una penetración a canasta. El número de pasos legales dados tras recoger el balón no es relevante para decidir si A1 estaba en acción de tiro."
+  ],
+  "15-13": [
+    "Ejemplo",
+    "A1 inicia la penetración a canasta desde 1 metro detrás de la línea de 3 puntos. Luego recoge el balón con el pie izquierdo sobre la línea de 3 puntos, continúa con dos pasos a lo largo de la zona restringida y sigue con el movimiento de tiro hacia la canasta. B1 comete falta contra A1 en el momento en que recoge el balón.",
+    "Interpretación: A1 estaba en acción de tiro en una penetración a canasta. La acción de tiro en penetraciones a canasta comienza cuando el jugador ha recogido el balón y este queda reposando en su(s) mano(s)."
+  ],
+  "15-14": [
+    "Enunciado",
+    "Para que un jugador esté en acción de tiro, debe encontrarse en la pista delantera."
+  ],
+  "15-15": [
+    "Ejemplo",
+    "A1 regatea en la pista trasera con 18 segundos restantes en el reloj de lanzamiento, recoge el balón y lo lanza hacia la canasta adversaria desde la pista trasera del equipo A. B1 comete falta contra A1 al recoger el balón, antes de soltarlo.",
+    "Interpretación: A1 no estaba en acción de tiro. Un jugador debe estar en la pista delantera —normalmente entre la línea de 3 puntos ofensiva y la canasta— para ser considerado en acción de tiro en una penetración a canasta, salvo en la última acción inmediatamente antes de la expiración del reloj de partido al final de un cuarto o prórroga, o antes de la expiración del reloj de lanzamiento en cualquier momento del partido."
+  ],
+  "15-16": [
+    "Ejemplo",
+    "Con 2 segundos restantes en el reloj de partido en el segundo cuarto, A1 atrapa el balón en la pista trasera e inicia inmediatamente un movimiento de tiro hacia la canasta adversaria. B1 comete falta contra A1.",
+    "Interpretación: Se considera que A1 estaba en acción de tiro. La excepción para considerar a un jugador en acción de tiro en cualquier lugar del terreno de juego se aplica en la última acción inmediatamente antes de la expiración del reloj de partido al final de un cuarto o prórroga. En tales casos, la acción de tiro comienza cuando el jugador recoge el balón y este queda reposando en su(s) mano(s)."
+  ],
+  "15-17": [
+    "Ejemplo",
+    "En el tercer cuarto, con 2:33 restantes en el reloj de partido y 0.9 segundos restantes en el reloj de lanzamiento, A1 atrapa el balón en la pista trasera. A1 inicia inmediatamente un movimiento de tiro y recibe falta de B1 antes de soltar el balón.",
+    "Interpretación: Independientemente de si la falta ocurre al recoger el balón o en el movimiento ascendente, se considera que A1 estaba en acción de tiro. La excepción para considerar a un jugador en acción de tiro en cualquier lugar del terreno de juego se aplica en la última acción antes de la expiración del reloj de partido al final de un cuarto o prórroga, o inmediatamente antes de la expiración del reloj de lanzamiento en cualquier momento del partido. En tales casos, la acción de tiro comienza cuando el jugador recoge el balón y este queda reposando en su(s) mano(s)."
+  ],
+  "15-18": [
+    "Enunciado",
+    "Cuando un jugador está en acción de tiro en tiros en suspensión u otros tiros en movimiento y, tras recibir falta, pasa el balón, ya no se considera que haya estado en acción de tiro."
+  ],
+  "15-19": [
+    "Ejemplo",
+    "B1 comete falta contra A1 en acción de tiro. Es la tercera falta de equipo del equipo B en el cuarto. Tras la falta, A1 pasa el balón a A2.",
+    "Interpretación: Cuando A1 pasó el balón a A2, finalizó la acción de tiro. El partido se reanudará con un saque del equipo A desde el lugar más cercano a donde ocurrió la falta."
+  ],
+  "15-20": [
+    "Enunciado",
+    "Si un jugador recibe falta en acción de tiro y después anota mientras comete una violación de pasos, la canasta no valdrá y se concederán 2 o 3 tiros libres."
+  ],
+  "15-21": [
+    "Ejemplo",
+    "A1, con el balón en las manos, penetra a canasta para un intento de 2 puntos. B1 comete falta contra A1, tras lo cual A1 comete una violación de pasos. El balón entra en la canasta.",
+    "Interpretación: La canasta de A1 no valdrá y se le concederán 2 tiros libres."
+  ],
+  "15-22": [
+    "Enunciado",
+    "Cuando un jugador está en acción de tiro en tiros en suspensión u otros tiros en movimiento y, tras recibir falta, no está mirando/orientado hacia la canasta cuando mueve el balón hacia arriba, ya no se considera que haya estado en acción de tiro."
+  ],
+  "15-23": [
+    "Ejemplo",
+    "A1 no está orientado hacia la canasta cuando mueve los hombros y el balón en movimiento ascendente. B1 comete falta contra A1 con el balón aún en sus manos. Es la tercera falta de equipo del equipo B en el cuarto. Tras recibir falta, A1 suelta el balón hacia la canasta y este entra.",
+    "Interpretación: No es una falta en acción de tiro, ya que A1 no estaba orientado hacia la canasta al mover los hombros y el balón hacia arriba. La canasta no valdrá y el partido se reanudará con un saque del equipo A desde el lugar más cercano a donde ocurrió la falta de B1."
+  ],
+  "15-24": [
+    "Ejemplo",
+    "A1 atrapa el balón en el poste bajo de espaldas a la canasta, comienza a mover el balón hacia arriba todavía orientado lejos de la canasta y recibe falta de B1 antes de girarse hacia la canasta.",
+    "Interpretación: A1 no estaba en acción de tiro. En un tiro en suspensión u otro tiro en movimiento, si el jugador no está orientado hacia la canasta cuando mueve los hombros y el balón hacia arriba, no se considera que haya estado en acción de tiro."
+  ],
+  "15-25": [
+    "Ejemplo",
+    "A1 recoge el rebote bajo la canasta. Luego, de espaldas a la canasta y mirando hacia arriba hacia el aro, realiza inmediatamente un tiro invertido moviendo los hombros y el balón hacia arriba. B1 comete falta contra A1 durante el movimiento ascendente.",
+    "Interpretación: Es una falta en acción de tiro. Al mirar hacia arriba hacia la canasta, se considera que A1 se orientó hacia la canasta."
+  ],
+  "15-26": [
+    "Ejemplo",
+    "A1 corre a lo largo de la línea de fondo, atrapa el balón, salta mirando hacia arriba hacia la canasta y realiza un tiro invertido bajo la canasta. Durante el movimiento ascendente, B1 empuja a A1.",
+    "Interpretación: Es una falta en acción de tiro. Al mirar hacia arriba hacia la canasta durante el movimiento ascendente, se considera que A1 se orientó hacia la canasta."
+  ],
+  "16-1": [
+    "Enunciado",
+    "El valor de una canasta se define por el lugar del terreno de juego desde donde se soltó el tiro. Una canasta soltada desde la zona de 2 puntos valdrá 2 puntos; una soltada desde la zona de 3 puntos valdrá 3 puntos. La canasta se acredita al equipo que ataca la canasta adversaria en la que entró el balón."
+  ],
+  "16-2": [
+    "Ejemplo",
+    "A1 suelta el balón en un tiro desde la zona de 3 puntos. En su trayectoria ascendente, el balón es tocado legalmente por cualquier jugador que está dentro de la zona de 2 puntos del equipo A. El balón entra en la canasta.",
+    "Interpretación: Se concederán 3 puntos a A1, ya que su tiro fue soltado desde la zona de 3 puntos."
+  ],
+  "16-3": [
+    "Ejemplo",
+    "A1 suelta el balón en un tiro desde la zona de 2 puntos. En su trayectoria ascendente, el balón es tocado legalmente por B1, que saltó desde la zona de 3 puntos del equipo A. El balón entra en la canasta.",
+    "Interpretación: Se concederán 2 puntos a A1, ya que su tiro fue soltado desde la zona de 2 puntos."
+  ],
+  "16-4": [
+    "Ejemplo",
+    "Al inicio de un cuarto, el equipo A defiende su propia canasta cuando B1 regatea erróneamente hacia su propia canasta y anota.",
+    "Interpretación: Se concederán 2 puntos al capitán del equipo A en el terreno de juego."
+  ],
+  "16-5": [
+    "Enunciado",
+    "Si el balón entra en la canasta adversaria, el valor de la canasta se define por el lugar del terreno de juego desde donde se soltó el balón. El balón puede entrar en la canasta directa o indirectamente cuando, durante un pase, toca a cualquier jugador o el terreno de juego antes de entrar en la canasta."
+  ],
+  "16-6": [
+    "Ejemplo",
+    "A1 pasa el balón desde la zona de 3 puntos:",
+    "(a) El balón entra en la canasta directamente.",
+    "(b) El balón toca a cualquier jugador o el terreno de juego en la zona de 2 o 3 puntos del equipo A y luego entra en la canasta.",
+    "Interpretación: En ambos casos, se concederán 3 puntos a A1, ya que el pase se soltó desde la zona de 3 puntos."
+  ],
+  "16-7": [
+    "Ejemplo",
+    "A1 realiza un intento de tiro de 3 puntos. Después de salir de las manos de A1, el balón toca el terreno de juego en la zona de 2 puntos del equipo A y luego entra en la canasta.",
+    "Interpretación: La canasta de A1 valdrá 3 puntos, ya que se soltó desde la zona de 3 puntos. El partido se reanudará como después de cualquier canasta válida."
+  ],
+  "16-8": [
+    "Ejemplo",
+    "B1 comete falta contra A1 en acción de tiro de 3 puntos. El balón toca el terreno de juego y luego entra en la canasta.",
+    "Interpretación: La canasta de A1 no valdrá. Un tiro a canasta termina cuando el balón toca el terreno de juego. Después de que un árbitro haga sonar el silbato y al dejar el balón de ser un tiro, queda muerto inmediatamente. A1 lanzará 3 tiros libres."
+  ],
+  "16-9": [
+    "Ejemplo",
+    "A1 realiza un intento de tiro de 3 puntos. Después de salir de las manos de A1, suena la señal del reloj de partido para el final del cuarto. El balón toca el terreno de juego y luego entra en la canasta.",
+    "Interpretación: La canasta de A1 no valdrá. Un tiro a canasta termina cuando el balón toca el terreno de juego. Al dejar de ser un tiro, el balón queda muerto cuando suena la señal del reloj de partido para el final del cuarto."
+  ],
+  "16-10": [
+    "Ejemplo",
+    "El sacador A1 en la pista delantera pasa el balón. Luego el balón es tocado legalmente por cualquier jugador en la pista delantera del equipo A dentro de la zona de 3 puntos y entra en la canasta.",
+    "Interpretación: La canasta valdrá 2 puntos, ya que el balón se soltó en un saque. El toque es legal. El valor de la canasta solo puede ser de 3 puntos cuando el balón se suelta desde el terreno de juego en un tiro o un pase desde detrás de la línea de 3 puntos."
+  ],
+  "16-11": [
+    "Enunciado",
+    "En una situación de saque o en un rebote tras el último tiro libre, siempre transcurre un lapso desde el momento en que el jugador dentro del terreno de juego toca el balón hasta que lo suelta en un tiro. Esto es especialmente importante cerca del final de un cuarto o prórroga. Debe haber un tiempo mínimo disponible para dicho tiro antes de que expire el tiempo. Si se muestra 0.3 de segundo o más en el reloj de partido o en el reloj de lanzamiento, es deber de los árbitros determinar si el tirador soltó el balón antes de que sonara la señal del reloj de partido o de lanzamiento para el final del cuarto o prórroga. Si se muestra 0.2 o 0.1 de segundo en el reloj de partido o de lanzamiento, el único tipo de canasta válida que puede anotar un jugador es palmeando o hundiendo directamente el balón (mate), siempre que las manos del jugador ya no estén tocando el balón cuando el reloj de partido o de lanzamiento muestre 0.0."
+  ],
+  "16-12": [
+    "Ejemplo",
+    "Al equipo A se le concede un saque con:",
+    "(a) 0.3",
+    "(b) 0.2 o 0.1",
+    "de segundo en el reloj de partido o en el reloj de lanzamiento.",
+    "Interpretación: Los árbitros deberán asegurarse de que los relojes muestren el tiempo de juego restante correcto. (a) Si durante un tiro a canasta suena la señal del reloj de partido o de lanzamiento para el final del cuarto o prórroga, es responsabilidad de los árbitros determinar si el balón se soltó antes de que sonara dicha señal. (b) Solo se puede anotar una canasta si el balón, estando en el aire en el pase de saque, es palmeado o hundido directamente dentro de la canasta."
+  ],
+  "16-13": [
+    "Ejemplo",
+    "Al final de un cuarto, A1 está hundiendo directamente el balón en la canasta. El balón sigue tocando las manos de A1 cuando el reloj de partido muestra 0.0 segundos.",
+    "Interpretación: La canasta de A1 no valdrá. El balón estaba tocando las manos de A1 cuando sonó la señal del reloj de partido para el final del cuarto."
+  ],
+  "16-14": [
+    "Enunciado",
+    "Se anota una canasta cuando un balón vivo entra en la canasta desde arriba y permanece dentro de ella o la atraviesa completamente. Cuando:",
+    "(a) un equipo defensor solicita un tiempo muerto en cualquier momento durante el partido y a continuación se anota una canasta, o",
+    "(b) el reloj de partido muestra 2:00 o menos en el cuarto cuarto o en una prórroga,",
+    "el reloj de partido deberá detenerse cuando el balón permanezca dentro de la canasta o la haya atravesado completamente, como se muestra en el Diagrama 2 (Diagrama 2: Se anota una canasta — Detener el reloj de partido)."
+  ],
+  "16-15": [
+    "Ejemplo",
+    "Con 2:02 en el reloj de partido en el cuarto cuarto, A1 anota una canasta cuando el balón atraviesa la canasta. Con 2:00 en el reloj de partido, B1 está listo para el saque desde la línea de fondo.",
+    "Interpretación: La canasta se anotó con más de 2:00 en el reloj de partido; por lo tanto, el reloj de partido no se detendrá."
+  ],
+  "17-1": [
+    "Enunciado",
+    "Durante el saque, los jugadores distintos al sacador no deberán tener ninguna parte de sus cuerpos sobre la línea limítrofe. Antes de que el sacador suelte el balón, es posible que el movimiento del saque haga que sus manos con el balón se desplacen sobre la línea limítrofe que separa el terreno de juego de la zona fuera de los límites. En tales situaciones, sigue siendo responsabilidad del jugador defensor evitar interferir en el saque tocando el balón mientras aún esté en las manos del sacador."
+  ],
+  "17-2": [
+    "Ejemplo",
+    "En el tercer cuarto, al equipo A se le concede un saque desde su pista trasera. Mientras sostiene el balón:",
+    "(a) el sacador A1 mueve las manos sobre la línea limítrofe de modo que el balón queda por encima del terreno de juego. B1 le arrebata el balón de las manos o se lo palmea sin ningún contacto físico contra A1.",
+    "(b) B1 mueve las manos sobre la línea limítrofe hacia el sacador A1 para impedir un pase a A2 en el terreno de juego.",
+    "Interpretación: En ambos casos, B1 interfirió en el saque y por lo tanto retrasó el partido. El árbitro señala una violación por retraso de juego mostrando la señal correspondiente. Además, se dará una advertencia verbal a B1 y también se comunicará al entrenador principal del equipo B. Esta advertencia se aplicará a todos los jugadores del equipo B durante el resto del partido. Cualquier repetición de una acción similar por cualquier jugador del equipo B resultará en una falta técnica de categoría 2. Se repetirá el saque del equipo A con 24 segundos en el reloj de lanzamiento."
+  ],
+  "17-3": [
+    "Ejemplo",
+    "En el tercer cuarto, al equipo A se le concede un saque desde su pista delantera. El sacador A1 sostiene el balón cuando B1 mueve las manos sobre la línea limítrofe, con:",
+    "(a) 7 segundos",
+    "(b) 17 segundos",
+    "en el reloj de lanzamiento.",
+    "Interpretación: Es una violación de saque de B1. Además, se dará una advertencia verbal de \"retraso de juego\" mostrando la señal correspondiente a B1 y se comunicará también al entrenador principal del equipo B. Esta advertencia se aplicará a todos los jugadores del equipo B durante el resto del partido. Cualquier repetición de una acción similar por cualquier jugador del equipo B resultará en una falta técnica de categoría 2. Se repetirá el saque del equipo A y tendrá: (a) 14 segundos; (b) 17 segundos en el reloj de lanzamiento."
+  ],
+  "17-4": [
+    "Enunciado",
+    "Cuando el reloj de partido muestra 2:00 o menos en el cuarto cuarto y en cada prórroga, el jugador del equipo defensor no deberá mover ninguna parte del cuerpo sobre la línea limítrofe para interferir en el saque."
+  ],
+  "17-5": [
+    "Ejemplo",
+    "Con 54 segundos en el reloj de partido en el cuarto cuarto, el equipo A tiene derecho a un saque. Antes de entregar el balón al sacador A1, el árbitro muestra a B1 la advertencia con la señal de \"cruce ilegal de la línea limítrofe\". A continuación, B1 mueve el cuerpo hacia A1 sobre la línea limítrofe antes de que el balón sea sacado sobre la línea limítrofe.",
+    "Interpretación: A B1 se le señalará una falta técnica de categoría 2."
+  ],
+  "17-6": [
+    "Ejemplo",
+    "Con 51 segundos en el reloj de partido en el cuarto cuarto, el equipo A tiene derecho a un saque. Antes de entregar el balón al sacador A1, el árbitro no muestra la señal de advertencia de \"cruce ilegal de la línea limítrofe\". A continuación, B1 mueve el cuerpo hacia A1 sobre la línea limítrofe antes de que el balón sea sacado sobre la línea limítrofe.",
+    "Interpretación: Como el árbitro no mostró la señal de advertencia de \"cruce ilegal de la línea limítrofe\" antes de entregar el balón a A1, el árbitro hará sonar el silbato y se dará ahora una advertencia a B1. Esta advertencia se comunicará también al entrenador principal del equipo B y se aplicará a todos los jugadores del equipo B durante el resto del partido. Cualquier repetición de una acción similar resultará en una falta técnica de categoría 2. Se repetirá el saque y el árbitro mostrará la señal de \"cruce ilegal de la línea limítrofe\"."
+  ],
+  "17-7": [
+    "Enunciado",
+    "El sacador debe pasar el balón (no entregarlo en mano) a un compañero en el terreno de juego."
+  ],
+  "17-8": [
+    "Ejemplo",
+    "El sacador A1 entrega el balón en mano a A2 en el terreno de juego.",
+    "Interpretación: Es una violación de saque de A1. El balón debe salir de las manos de A1 en el saque. Se concederá al equipo B un saque desde el lugar del saque original."
+  ],
+  "17-9": [
+    "Enunciado",
+    "Durante un saque, ningún otro jugador deberá tener parte alguna de su cuerpo sobre la línea limítrofe antes de que el balón sea pasado al terreno de juego."
+  ],
+  "17-10": [
+    "Ejemplo",
+    "Tras una infracción, el sacador A1 recibe el balón del árbitro y luego:",
+    "(a) coloca el balón en el suelo, tras lo cual lo toma A2.",
+    "(b) entrega el balón en mano a A2 en la zona fuera de los límites.",
+    "Interpretación: En ambos casos, es una violación de A2 por mover el cuerpo sobre la línea limítrofe antes de que A1 haya pasado el balón sobre la línea limítrofe."
+  ],
+  "17-11": [
+    "Ejemplo",
+    "Tras una canasta válida o un último tiro libre válido del equipo A, se concede un tiempo muerto al equipo B. Después del tiempo muerto, el sacador B1, detrás de la línea de fondo, recibe el balón del árbitro y luego:",
+    "(a) coloca el balón en el suelo, tras lo cual lo toma B2, que también está detrás de la línea de fondo.",
+    "(b) entrega el balón en mano a B2, que también está detrás de la línea de fondo.",
+    "Interpretación: En ambos casos, es una jugada legal de B2. Tras una canasta válida o un último tiro libre válido, la única restricción para el equipo B es que sus jugadores deben pasar el balón al terreno de juego dentro de 5 segundos."
+  ],
+  "17-12": [
+    "Enunciado",
+    "Si se concede un tiempo muerto a un equipo que tiene derecho a la posesión del balón desde su pista trasera cuando el reloj de partido muestra 2:00 o menos en el cuarto cuarto y en cada prórroga, el entrenador principal, tras el tiempo muerto, tiene derecho a decidir si el saque se administrará desde la línea de saque en su pista delantera o desde su pista trasera.",
+    "Tras una canasta válida o un último tiro libre válido, el entrenador principal, después del tiempo muerto, decidirá si el saque se realizará desde la línea de saque del lado de la mesa o del lado opuesto.",
+    "Tras una falta, violación (incluido fuera de los límites) o situación de salto entre dos, el saque se realizará desde la línea de saque en el mismo lado de la cancha (lado de la mesa u opuesto) que el saque original.",
+    "Tras un tiempo muerto posterior a una falta disruptiva, flagrante o descalificante o a una pelea, el partido se reanudará con un saque desde la línea de saque en la pista delantera del equipo, opuesta a la mesa de anotadores.",
+    "Una vez que el entrenador principal haya decidido, la decisión es definitiva e irreversible. Las solicitudes posteriores de ambos entrenadores principales para cambiar el lugar de saque, tras tiempos muertos adicionales durante el mismo periodo de reloj de partido detenido, no alterarán la decisión original."
+  ],
+  "17-13": [
+    "Ejemplo",
+    "Con 35 segundos en el reloj de partido en el cuarto cuarto, A1 regatea en la pista trasera cuando un jugador del equipo B palmea el balón fuera de los límites a la altura de la prolongación de la línea de tiros libres. Se concede un tiempo muerto al equipo A.",
+    "Interpretación: Tras el tiempo muerto, el árbitro principal solicitará la decisión del entrenador principal del equipo A sobre desde dónde se administrará el saque. El entrenador principal del equipo A deberá decir en voz alta en inglés \"frontcourt\" (pista delantera) o \"backcourt\" (pista trasera) y al mismo tiempo señalar con el brazo el lugar (pista delantera o pista trasera) donde se administrará el saque. La decisión del entrenador principal del equipo A será definitiva e irreversible. El árbitro principal informará al entrenador principal del equipo B de dicha decisión. Si el saque es desde la pista delantera, será desde la línea de saque de la pista delantera en el mismo lado del terreno de juego por donde salió el balón. El partido se reanudará con un saque del equipo A solo cuando la posición de los jugadores de ambos equipos en la cancha demuestre que comprenden desde dónde se reanudará."
+  ],
+  "17-14": [
+    "Ejemplo",
+    "Con 44 segundos en el reloj de partido en el cuarto cuarto y 17 segundos en el reloj de lanzamiento, A1 regatea en la pista trasera cuando un jugador del equipo B palmea el balón fuera de los límites en la pista trasera del equipo A a la altura de la línea de saque del lado de la mesa o del lado opuesto. A continuación se concede un tiempo muerto:",
+    "(a) al equipo B.",
+    "(b) al equipo A.",
+    "(c) primero al equipo B e inmediatamente después al equipo A (o viceversa).",
+    "Interpretación: (a) El partido se reanudará con un saque del equipo A desde la línea de saque en su pista trasera, por donde salió el balón, con 17 segundos en el reloj de lanzamiento. (b) y (c) Si el entrenador principal del equipo A decide sacar desde la pista delantera, el saque será desde la línea de saque en su pista delantera en el lado de la mesa o en el lado opuesto (coincidiendo con el lado por donde salió el balón), con 14 segundos en el reloj de lanzamiento; si decide desde la pista trasera, tendrá 17 segundos en el reloj de lanzamiento."
+  ],
+  "17-15": [
+    "Ejemplo",
+    "Con 57 segundos en el reloj de partido en el cuarto cuarto, A1 lanza 2 tiros libres. Durante el segundo tiro libre, A1 pisa la línea de tiros libres y se señala una violación. Se concede un tiempo muerto al equipo B.",
+    "Interpretación: Tras el tiempo muerto, si el entrenador principal del equipo B decide sacar desde: (a) la pista delantera, el saque se efectuará desde la línea de saque en el lado opuesto con 14 segundos en el reloj de lanzamiento. (b) la pista trasera, el saque se efectuará desde la prolongación de la línea de tiros libres en el lado opuesto con 24 segundos en el reloj de lanzamiento."
+  ],
+  "17-16": [
+    "Ejemplo",
+    "Con 26 segundos en el reloj de partido en el cuarto cuarto, A1 regatea durante 6 segundos en la pista trasera cuando:",
+    "(a) B1 palmea el balón fuera de los límites.",
+    "(b) B1 comete falta contra A1 (tercera falta de equipo del equipo B en el cuarto).",
+    "Se concede un tiempo muerto al equipo A.",
+    "Interpretación: Tras el tiempo muerto, en ambos casos, si el entrenador principal del equipo A decide sacar desde la línea de saque en la pista delantera, tendrá 14 segundos en el reloj de lanzamiento y se hará desde la línea de saque de la pista delantera del mismo lado en que estaba el balón cuando se detuvo el partido. Si decide desde la pista trasera, tendrá: (a) 18 segundos; (b) 24 segundos en el reloj de lanzamiento."
+  ],
+  "17-17": [
+    "Ejemplo",
+    "Con 1:24 en el reloj de partido en el cuarto cuarto, A1 regatea en la pista delantera cuando B1 palmea el balón hacia la pista trasera del equipo A, donde cualquier jugador del equipo A vuelve a regatear. B2 palmea entonces el balón fuera de los límites en el lado de la mesa en la pista trasera del equipo A con:",
+    "(a) 6 segundos",
+    "(b) 17 segundos",
+    "en el reloj de lanzamiento. Se concede un tiempo muerto al equipo A.",
+    "Interpretación: Tras el tiempo muerto, si el entrenador principal del equipo A decide sacar desde la línea de saque en la pista delantera, se efectuará en el lado de la mesa y tendrá: (a) 6 segundos; (b) 14 segundos en el reloj de lanzamiento. Si decide desde la pista trasera, se efectuará en el lugar original donde salió el balón y tendrá: (a) 6 segundos; (b) 17 segundos en el reloj de lanzamiento."
+  ],
+  "17-18": [
+    "Ejemplo",
+    "Con 48 segundos en el reloj de partido en el cuarto cuarto, A1 regatea en la pista delantera cuando B1 palmea el balón hacia la pista trasera del equipo A, donde A2 vuelve a regatear. B2 comete entonces falta contra A2 cerca del lado de la mesa (tercera falta de equipo del equipo B en el cuarto) con:",
+    "(a) 6 segundos",
+    "(b) 17 segundos",
+    "en el reloj de lanzamiento. Se concede un tiempo muerto al equipo A.",
+    "Interpretación: En ambos casos, si tras el tiempo muerto el entrenador principal del equipo A decide sacar desde la línea de saque en la pista delantera, se efectuará en el lado de la mesa con 14 segundos en el reloj de lanzamiento. Si decide desde la pista trasera, tendrá 24 segundos en el reloj de lanzamiento."
+  ],
+  "17-19": [
+    "Ejemplo",
+    "Con 1:32 en el reloj de partido en el cuarto cuarto, el equipo A controla el balón durante 5 segundos cuando A1 y B1 son descalificados por darse puñetazos en la pista trasera del equipo A. Se concede un tiempo muerto al equipo A.",
+    "Interpretación: Las penalizaciones por falta descalificante se compensarán entre sí. El partido se reanudará con un saque del equipo A desde su pista trasera. Sin embargo, si tras el tiempo muerto el entrenador principal del equipo A decide sacar desde la línea de saque en la pista delantera, tendrá 14 segundos en el reloj de lanzamiento; si decide desde la pista trasera, tendrá 19 segundos."
+  ],
+  "17-20": [
+    "Ejemplo",
+    "Con 1:29 en el reloj de partido en el cuarto cuarto y 19 segundos en el reloj de lanzamiento, el equipo A controla el balón en su pista delantera cuando A6 y B6 son descalificados por ingresar al terreno de juego durante una pelea. Se concede un tiempo muerto al equipo A.",
+    "Interpretación: Las penalizaciones por falta descalificante se compensarán entre sí. Tras el tiempo muerto, el partido se reanudará con un saque del equipo A en su pista delantera, desde el lugar más cercano a donde se encontraba el balón cuando comenzó la pelea, con 19 segundos en el reloj de lanzamiento."
+  ],
+  "17-21": [
+    "Ejemplo",
+    "Con 1:18 en el reloj de partido en el cuarto cuarto, al equipo A se le concede un saque desde su pista trasera. Se concede un tiempo muerto al equipo A. Tras el tiempo muerto, el entrenador principal del equipo A decide sacar desde la línea de saque en la pista delantera. Antes de que se administre el saque, el entrenador principal del equipo B solicita un tiempo muerto.",
+    "Interpretación: La decisión original del entrenador principal del equipo A de sacar desde la pista delantera es definitiva e irreversible y no puede cambiarse dentro del mismo periodo de reloj de partido detenido. Esto también es válido si el entrenador principal del equipo A pide un segundo tiempo muerto a continuación del primero."
+  ],
+  "17-22": [
+    "Enunciado",
+    "Al inicio de todos los cuartos salvo el primero y al inicio de cada prórroga, se administrará un saque desde la prolongación de la línea central, opuesta a la mesa de anotadores. El sacador tendrá un pie a cada lado de la prolongación de la línea central. Si el sacador comete una violación de saque, se concederá el balón a los adversarios para un saque desde la prolongación de la línea central. Sin embargo, si ocurre una infracción en el terreno de juego directamente sobre la línea central, el saque se administrará desde la pista delantera en el lugar más cercano a la línea central."
+  ],
+  "17-23": [
+    "Ejemplo",
+    "Al inicio de un cuarto, el sacador A1 comete una violación en la prolongación de la línea central.",
+    "Interpretación: El partido se reanudará con un saque del equipo B desde el lugar del saque original en la prolongación de la línea central, con 10:00 en el reloj de partido y 24 segundos en el reloj de lanzamiento. El sacador tendrá derecho a pasar el balón a cualquier lugar del terreno de juego. La dirección de la flecha de posesión alterna se invertirá a favor del equipo B."
+  ],
+  "17-24": [
+    "Ejemplo",
+    "Al inicio de un cuarto, el sacador A1 en la prolongación de la línea central pasa el balón a A2, que lo toca antes de que salga fuera de los límites en la:",
+    "(a) pista delantera del equipo A.",
+    "(b) pista trasera del equipo A.",
+    "Interpretación: El partido se reanudará con un saque del equipo B desde el lugar más cercano a donde el balón salió fuera de los límites en su: (a) pista trasera con 24 segundos; (b) pista delantera con 14 segundos en el reloj de lanzamiento. El saque del equipo A termina cuando A2 toca el balón. La dirección de la flecha de posesión alterna se invertirá a favor del equipo B."
+  ],
+  "17-25": [
+    "Ejemplo",
+    "Las siguientes infracciones pueden ocurrir en la línea central sobre el terreno de juego:",
+    "(a) A1 hace que el balón salga fuera de los límites.",
+    "(b) A1 recibe una falta de control de equipo.",
+    "(c) A1 comete una violación de pasos.",
+    "Interpretación: En todos los casos, el partido se reanudará con un saque del equipo B desde su pista delantera en el lugar más cercano a la línea central, con 14 segundos en el reloj de lanzamiento."
+  ],
+  "17-26": [
+    "Enunciado",
+    "Un saque resultante de una falta disruptiva, flagrante o descalificante siempre se administrará desde la línea de saque opuesta a la mesa de anotadores en la pista delantera del equipo."
+  ],
+  "17-27": [
+    "Ejemplo",
+    "A A1 se le señala una falta flagrante contra B1 durante el intervalo de juego entre el primer y el segundo cuarto.",
+    "Interpretación: Antes del inicio del segundo cuarto, B1 lanzará 2 tiros libres sin alineación. El partido se reanudará con un saque del equipo B desde la línea de saque opuesta a la mesa de anotadores en su pista delantera, con 14 segundos en el reloj de lanzamiento. La dirección de la flecha de posesión alterna permanecerá sin cambios."
+  ],
+  "17-28": [
+    "Enunciado",
+    "Durante un saque pueden ocurrir las siguientes situaciones: (a) El balón se pasa por encima de la canasta y un jugador de cualquiera de los equipos lo toca metiendo la mano por debajo a través de la canasta. Es una violación de interferencia.",
+    "(b) El balón se encaja entre el aro y el tablero. Es una situación de salto entre dos."
+  ],
+  "17-29": [
+    "Ejemplo",
+    "El sacador A1 pasa el balón por encima de la canasta cuando un jugador de cualquiera de los equipos lo toca metiendo la mano por debajo a través de la canasta.",
+    "Interpretación: Es una violación de interferencia. El partido se reanudará con un saque de los adversarios desde la prolongación de la línea de tiros libres. Si el equipo defensor comete la violación, no se acreditarán puntos al equipo atacante porque el balón fue soltado desde fuera de los límites."
+  ],
+  "17-30": [
+    "Ejemplo",
+    "El sacador A1 pasa el balón hacia la canasta del equipo B y este se encaja entre el aro y el tablero.",
+    "Interpretación: Es una situación de salto entre dos. El partido se reanudará según el procedimiento de posesión alterna:",
+    "Si el equipo A tiene derecho al saque, se reanudará con un saque del equipo A desde detrás de la línea de fondo en su pista delantera, lo más cerca posible pero no directamente detrás del tablero, con 14 segundos en el reloj de lanzamiento.",
+    "Si el equipo B tiene derecho al saque, se reanudará con un saque del equipo B desde detrás de la línea de fondo en su pista trasera, lo más cerca posible pero no directamente detrás del tablero, con 24 segundos en el reloj de lanzamiento."
+  ],
+  "17-31": [
+    "Enunciado",
+    "Una vez que el balón se pone a disposición del sacador, este no puede botarlo de modo que el balón toque el terreno de juego y el sacador vuelva a tocarlo antes de que haya tocado o sido tocado por otro jugador en el terreno de juego."
+  ],
+  "17-32": [
+    "Ejemplo",
+    "El sacador A1 bota el balón, que toca:",
+    "(a) el terreno de juego (dentro de los límites)",
+    "(b) la zona fuera de los límites",
+    "y A1 vuelve a atraparlo.",
+    "Interpretación: (a) Es una violación de saque de A1. Después de que el balón salga de sus manos y toque el terreno de juego, A1 no puede tocarlo antes de que toque o haya sido tocado por otro jugador en el terreno de juego. (b) Si A1 no se ha desplazado más de 1 metro en total entre botar el balón y volver a atraparlo, su acción es legal. La restricción de 5 segundos para soltar el balón continuará contando."
+  ],
+  "17-33": [
+    "Enunciado",
+    "El sacador no deberá hacer que el balón toque la zona fuera de los límites después de haberlo soltado en el saque."
+  ],
+  "17-34": [
+    "Ejemplo",
+    "El sacador A1 pasa el balón desde la:",
+    "(a) pista delantera",
+    "(b) pista trasera",
+    "a A2 en el terreno de juego. El balón sale fuera de los límites sin tocar a ningún jugador en el terreno de juego.",
+    "Interpretación: Es una violación de saque de A1. El partido se reanudará con un saque del equipo B desde el lugar del saque original: si es desde la (a) pista trasera, con 24 segundos; (b) pista delantera, con 14 segundos en el reloj de lanzamiento."
+  ],
+  "17-35": [
+    "Ejemplo",
+    "El sacador A1 pasa el balón a A2, quien lo atrapa con un pie tocando la línea limítrofe.",
+    "Interpretación: Es una violación de fuera de los límites de A2. El partido se reanudará con un saque del equipo B desde el lugar más cercano a donde A2 tocó la línea limítrofe."
+  ],
+  "17-36": [
+    "Ejemplo",
+    "El sacador A1 desde detrás de la línea lateral:",
+    "(a) en la pista trasera cerca de la línea central, tiene derecho a pasar el balón a cualquier lugar del terreno de juego. (b) en la pista delantera cerca de la línea central, solo tiene derecho a pasar el balón a un compañero en la pista delantera.",
+    "(c) en la prolongación de la línea central al inicio de un cuarto o de cada prórroga, tiene derecho a pasar el balón a cualquier lugar del terreno de juego.",
+    "Con el balón en las manos, A1 da un paso lateral normal, cambiando así su posición respecto a la pista delantera o trasera.",
+    "Interpretación: En todos los casos, es una jugada legal de A1. A1 conservará la posición de saque inicial con el derecho de pasar el balón a la pista delantera o a la pista trasera según el estado inicial."
+  ],
+  "17-37": [
+    "Enunciado",
+    "Tras una canasta válida o un último tiro libre válido, el sacador detrás de la línea de fondo puede moverse lateralmente y/o hacia atrás y el balón puede pasarse entre compañeros detrás de la línea de fondo, pero el periodo de saque no podrá exceder los 5 segundos. Esto también es válido tras un tiempo muerto solicitado por cualquiera de los equipos o cuando se señala una violación por interferencia ilegal en el saque cometida por el equipo defensor durante el saque y, por lo tanto, el saque debe repetirse."
+  ],
+  "17-38": [
+    "Ejemplo",
+    "Tras una canasta válida o último tiro libre de los adversarios en el segundo cuarto, A1 tiene el balón en las manos para un saque desde detrás de la línea de fondo:",
+    "(a) B2 mueve las manos sobre la línea limítrofe antes de que el balón sea sacado hacia el terreno de juego.",
+    "(b) A1 pasa el balón a A2, que también está detrás de la línea de fondo. B2 mueve las manos sobre la línea limítrofe y toca el balón en ese pase.",
+    "Interpretación: Se dará a B2 una advertencia de \"retraso de juego\" mostrando la señal correspondiente. Dicha advertencia se comunicará también al entrenador principal del equipo B y se aplicará a todos los miembros del equipo B durante el resto del partido. Cualquier repetición de una acción similar resultará en una falta técnica de categoría 2. Cualquier jugador del equipo A conservará el derecho de desplazarse a lo largo de la línea de fondo antes de soltar el balón o pasarlo a un compañero."
+  ],
+  "17-39": [
+    "Ejemplo",
+    "Tras una canasta válida de los adversarios, A1 tiene el balón en las manos para el saque desde detrás de la línea de fondo. Una vez que el balón ha sido sacado hacia el terreno de juego, B2 lo patea cerca de la línea de fondo.",
+    "Interpretación: Es una violación de pie de B2. El partido se reanudará con un saque del equipo A desde detrás de su línea de fondo, excepto directamente detrás del tablero. Como la violación de pie de B2 ocurrió después del saque, el sacador del equipo A no tendrá derecho a desplazarse a lo largo de la línea de fondo desde el lugar designado antes de soltar el balón hacia el terreno de juego."
+  ],
+  "17-40": [
+    "Ejemplo",
+    "Tras una canasta válida de los adversarios, A1 tiene el balón en las manos para un saque desde detrás de la línea de fondo. A2 salta desde fuera de los límites detrás de la línea de fondo y, estando en el aire, atrapa el balón del saque de A1. Acto seguido:",
+    "(a) A2 devuelve el pase a A1, que todavía está fuera de los límites detrás de la línea de fondo.",
+    "(b) A2 pasa el balón a A3, que está en el terreno de juego.",
+    "(c) A2 regresa a la zona fuera de los límites detrás de la línea de fondo.",
+    "(d) A2 cae en el terreno de juego.",
+    "(e) A2 cae en el terreno de juego y devuelve el pase a A1, que todavía está fuera de los límites detrás de la línea de fondo.",
+    "Interpretación: (a), (b) y (c): jugada legal del equipo A. (d) y (e): violación de saque de A2."
+  ],
+  "17-41": [
+    "Enunciado",
+    "Tras el tiro libre resultante de una falta técnica de cualquier categoría, el partido se reanudará con un saque desde el lugar más cercano a donde se encontraba el balón cuando ocurrió la falta técnica, a menos que haya una situación de salto entre dos o antes del inicio del primer cuarto.",
+    "Si se señala una falta técnica contra el equipo defensor y el saque debe administrarse desde su pista trasera, el equipo atacante tendrá 24 segundos en el reloj de lanzamiento. Si es desde su pista delantera, el reloj de lanzamiento se reajustará así: si muestra 14 segundos o más, continuará con el tiempo restante; si muestra 13 segundos o menos, se pondrá en 14 segundos. Si se señala una falta técnica contra el equipo atacante, dicho equipo tendrá el tiempo restante en el reloj de lanzamiento, independientemente de si el saque se administra desde su pista trasera o delantera.",
+    "Si se solicitan un tiempo muerto y se señala una falta técnica durante el mismo periodo de reloj de partido detenido, primero se administrará el tiempo muerto y luego la penalización por falta técnica.",
+    "Tras el/los tiro(s) libre(s) resultante(s) de una falta disruptiva, flagrante o descalificante, el partido se reanudará con un saque desde la línea de saque opuesta a la mesa de anotadores en la pista delantera del equipo, con 14 segundos en el reloj de lanzamiento."
+  ],
+  "17-42": [
+    "Ejemplo",
+    "A2 regatea en la: (a) pista trasera / (b) pista delantera cuando a A1 se le señala una falta técnica de cualquier categoría.",
+    "Interpretación: Cualquier jugador del equipo B lanzará 1 tiro libre sin alineación. En ambos casos, el partido se reanudará con un saque del equipo A desde el lugar más cercano a donde se encontraba el balón cuando ocurrió la falta técnica, con el tiempo restante en el reloj de lanzamiento."
+  ],
+  "17-43": [
+    "Ejemplo",
+    "A2 regatea en la: (a) pista trasera / (b) pista delantera cuando a B1 se le señala una falta técnica de cualquier categoría.",
+    "Interpretación: Cualquier jugador del equipo A lanzará 1 tiro libre sin alineación. El partido se reanudará con un saque del equipo A desde el lugar más cercano a donde se encontraba el balón cuando ocurrió la falta técnica: si está en su (a) pista trasera, con 24 segundos en el reloj de lanzamiento; (b) pista delantera, con el tiempo restante si muestra 14 segundos o más, y con 14 segundos si muestra 13 segundos o menos."
+  ],
+  "17-44": [
+    "Ejemplo",
+    "Con 1:47 en el reloj de partido en el cuarto cuarto, A1 regatea en la pista delantera y recibe una falta técnica de cualquier categoría. Se concede un tiempo muerto al equipo A.",
+    "Interpretación: Tras el tiempo muerto, cualquier jugador del equipo B lanzará 1 tiro libre sin alineación. El partido se reanudará con un saque del equipo A desde el lugar más cercano a donde se encontraba el balón cuando ocurrió la falta técnica, con el tiempo restante en el reloj de lanzamiento."
+  ],
+  "17-45": [
+    "Enunciado",
+    "Cuando el reloj de partido muestra 2:00 o menos en el cuarto cuarto y en cada prórroga, si se señala una falta técnica de cualquier categoría contra el equipo atacante y se concede un tiempo muerto a ese equipo, el equipo atacante tendrá el tiempo restante en el reloj de lanzamiento si el saque se administra desde su pista trasera. Si se administra desde la línea de saque en su pista delantera, el reloj de lanzamiento se reajustará así:",
+    "Si muestra 14 segundos o más en el reloj de lanzamiento, mostrará 14 segundos.",
+    "Si muestra 13 segundos o menos en el reloj de lanzamiento, continuará con el tiempo restante en el reloj de lanzamiento."
+  ],
+  "17-46": [
+    "Ejemplo",
+    "Con 1:45 en el reloj de partido en el cuarto cuarto, A1 regatea en la pista trasera y recibe una falta técnica de cualquier categoría. Se concede un tiempo muerto al equipo A.",
+    "Interpretación: Tras el tiempo muerto, el entrenador principal del equipo A informará al árbitro principal del lugar de saque (pista delantera o pista trasera). Después del tiempo muerto, cualquier jugador del equipo B lanzará 1 tiro libre sin alineación. El partido se reanudará con un saque del equipo A según la decisión del entrenador principal del equipo A. Si decide sacar desde la línea de saque en la pista delantera, el equipo A tendrá 14 segundos si el reloj mostraba 14 segundos o más, o el tiempo restante si mostraba 13 segundos o menos. Si decide desde la pista trasera, tendrá el tiempo restante en el reloj de lanzamiento."
+  ],
+  "17-47": [
+    "Ejemplo",
+    "Con 1:43 en el reloj de partido en el cuarto cuarto, A1 regatea en la pista trasera y recibe una falta técnica de cualquier categoría. Cualquier jugador del equipo B lanzará 1 tiro libre sin alineación. Se concede un tiempo muerto al equipo A.",
+    "Interpretación: Tras el tiempo muerto, el entrenador principal del equipo A informará al árbitro principal del lugar de saque (pista delantera o pista trasera). El partido se reanudará con un saque del equipo A según la decisión de su entrenador principal. Si decide desde la línea de saque en la pista delantera, tendrá 14 segundos si el reloj mostraba 14 segundos o más, o el tiempo restante si mostraba 13 segundos o menos. Si decide desde la pista trasera, tendrá el tiempo restante en el reloj de lanzamiento."
+  ],
+  "17-48": [
+    "Ejemplo",
+    "Con 1:41 en el reloj de partido en el cuarto cuarto, A1 regatea en la pista trasera cuando B1 palmea el balón fuera de los límites. Se concede un tiempo muerto al equipo A. Inmediatamente después, a A1 se le señala una falta técnica de cualquier categoría.",
+    "Interpretación: Tras el tiempo muerto, el entrenador principal del equipo A informará al árbitro principal del lugar de saque (pista delantera o pista trasera). Cualquier jugador del equipo B lanzará 1 tiro libre sin alineación. El partido se reanudará con un saque del equipo A según la decisión de su entrenador principal. Si decide desde la línea de saque en la pista delantera, tendrá 14 segundos si el reloj mostraba 14 segundos o más, o el tiempo restante si mostraba 13 segundos o menos. Si decide desde la pista trasera, tendrá el tiempo restante en el reloj de lanzamiento."
+  ],
+  "17-49": [
+    "Ejemplo",
+    "Con 58 segundos en el reloj de partido en el cuarto cuarto, en la pista trasera de A1:",
+    "(a) B1 patea deliberadamente el balón.",
+    "(b) B1 comete falta contra A1 (tercera falta de equipo del equipo B en el cuarto).",
+    "(c) B1 palmea el balón fuera de los límites.",
+    "Con 19 segundos en el reloj de lanzamiento, se concede un tiempo muerto al equipo A.",
+    "Interpretación: El entrenador principal del equipo A decidirá si el partido se reanuda con un saque desde la línea de saque en la pista delantera o desde la pista trasera. En todos los casos, si es desde la línea de saque en la pista delantera, el equipo A tendrá 14 segundos en el reloj de lanzamiento. Si es desde la pista trasera: (a) y (b) el equipo A tendrá 24 segundos; (c) tendrá 19 segundos en el reloj de lanzamiento."
+  ],
+  "17-50": [
+    "Enunciado",
+    "Siempre que el balón entre en la canasta pero la canasta o el último tiro libre no sean válidos, el partido se reanudará con un saque desde la prolongación de la línea de tiros libres. Tras un último tiro libre inválido por violación del lanzador, el saque será desde la prolongación de la línea de tiros libres en el lado opuesto a la mesa. Tras una canasta inválida, el saque será desde la prolongación de la línea de tiros libres en el mismo lado de la cancha donde ocurrió la acción que anuló la canasta."
+  ],
+  "17-51": [
+    "Ejemplo",
+    "A1, en acción de tiro, comete una violación de pasos y luego el balón entra en la canasta.",
+    "Interpretación: La canasta de A1 no valdrá. Se concederá al equipo B un saque desde la prolongación de la línea de tiros libres en su pista trasera, en el mismo lado de la cancha donde ocurrió la violación de pasos, con 24 segundos en el reloj de lanzamiento."
+  ],
+  "17-52": [
+    "Ejemplo",
+    "A1 realiza un intento de tiro a canasta. Mientras el balón está en su trayectoria descendente, A2 lo toca y el balón entra en la canasta.",
+    "Interpretación: A2 cometió una violación de interposición (goaltending). La canasta de A1 no valdrá. Se concederá al equipo B un saque desde la prolongación de la línea de tiros libres en su pista trasera, en el mismo lado de la cancha donde A2 tocó ilegalmente el balón, con 24 segundos en el reloj de lanzamiento."
+  ],
+  "18/19-1": [
+    "Enunciado",
+    "No se puede conceder un tiempo muerto antes de que haya comenzado el tiempo de juego de un cuarto o prórroga ni después de que haya finalizado. No se puede conceder una sustitución antes de que haya comenzado el tiempo de juego del primer cuarto ni después de que haya finalizado el tiempo de juego del partido. Sí se puede conceder una sustitución durante los intervalos de juego entre cuartos y prórrogas."
+  ],
+  "18/19-2": [
+    "Ejemplo",
+    "Después de que el balón haya salido de las manos del árbitro principal en el salto entre dos inicial, pero antes de ser palmeado legalmente, el saltador A2 comete una violación. Se concede un saque al equipo B. En ese momento, cualquiera de los equipos solicita un tiempo muerto o una sustitución.",
+    "Interpretación: Aunque el partido ha comenzado, no se concederá el tiempo muerto ni la sustitución porque el reloj de partido aún no se ha puesto en marcha."
+  ],
+  "18/19-3": [
+    "Enunciado",
+    "Si suena la señal del reloj de lanzamiento mientras el balón está en el aire durante un tiro a canasta, no es una violación y no se detendrá el reloj de partido. Si el tiro se convierte, entonces, bajo ciertas condiciones, constituye una oportunidad de tiempo muerto y de sustitución para ambos equipos."
+  ],
+  "18/19-4": [
+    "Ejemplo",
+    "El balón está en el aire en un tiro a canasta cuando suena la señal del reloj de lanzamiento y entra en la canasta. Uno o ambos equipos solicitan:",
+    "(a) un tiempo muerto.",
+    "(b) una sustitución.",
+    "Interpretación: (a) Es una oportunidad de tiempo muerto solo para el equipo que recibió la canasta. Si se le concede el tiempo muerto, los adversarios también pueden recibir un tiempo muerto y ambos equipos pueden realizar sustituciones si lo solicitan. (b) Es una oportunidad de sustitución solo para el equipo que recibió la canasta y únicamente cuando el reloj de partido muestra 2:00 o menos en el cuarto cuarto y en cada prórroga. Si se le concede la sustitución, los adversarios también pueden realizar sustituciones y ambos equipos pueden recibir un tiempo muerto si lo solicitan."
+  ],
+  "18/19-5": [
+    "Enunciado",
+    "Los Artículos 18 y 19 aclaran cuándo comienza y termina una oportunidad de tiempo muerto o sustitución. Si la solicitud de tiempo muerto o sustitución (para cualquier jugador, incluido el lanzador de tiros libres) se realiza después de que el balón está a disposición del lanzador para el primer tiro libre, el tiempo muerto o la sustitución solo se concederán para ambos equipos si:",
+    "(a) el último tiro libre es válido, o",
+    "(b) el último tiro libre es seguido de un saque, o",
+    "(c) por cualquier motivo válido, el balón permanece muerto después del último tiro libre.",
+    "Una vez que el balón está a disposición del lanzador para el primero de 2 o 3 tiros libres consecutivos por la misma penalización de falta, no se concederá ningún tiempo muerto ni sustitución antes de que el balón quede muerto tras el último tiro libre.",
+    "Cuando ocurre una falta técnica de cualquier categoría entre dichos tiros libres, el tiro libre sin alineación se administrará inmediatamente. No se concederá ningún tiempo muerto ni sustitución a ninguno de los equipos antes y/o después del tiro libre, a menos que el sustituto pase a ser el jugador que lance el tiro libre por la penalización de la falta técnica. En ese caso, los adversarios también tienen derecho a sustituir a 1 jugador si lo desean."
+  ],
+  "18/19-6": [
+    "Ejemplo",
+    "A A1 se le conceden 2 tiros libres. Cualquiera de los equipos solicita un tiempo muerto o una sustitución:",
+    "(a) antes de que el balón esté a disposición del lanzador A1.",
+    "(b) después del primer intento de tiro libre.",
+    "(c) después del segundo tiro libre convertido, pero antes de que el balón esté a disposición de cualquier sacador del equipo B.",
+    "(d) después del segundo tiro libre convertido y después de que el balón esté a disposición de cualquier sacador del equipo B.",
+    "Interpretación: (a) Se concederá inmediatamente, antes del primer intento de tiro libre. (b) No se concederá después del primer tiro libre, aunque sea convertido. (c) Se concederá inmediatamente, antes del saque. (d) No se concederá."
+  ],
+  "18/19-7": [
+    "Ejemplo",
+    "A A1 se le conceden 2 tiros libres. Después del primer intento de tiro libre, cualquiera de los equipos solicita un tiempo muerto o una sustitución. Durante el último intento de tiro libre:",
+    "(a) el balón rebota en el aro y el partido continúa.",
+    "(b) el tiro libre es convertido.",
+    "(c) el balón no toca el aro.",
+    "(d) A1 pisa la línea de tiros libres al lanzar y se señala la violación.",
+    "(e) B1 entra en la zona restringida antes de que el balón haya salido de las manos de A1; se señala la violación de B1 y el tiro libre de A1 falla.",
+    "Interpretación: (a) No se concederá. (b), (c) y (d) Se concederá inmediatamente. (e) A1 lanzará un tiro libre sustituto y, si lo convierte, se concederá inmediatamente el tiempo muerto o la sustitución."
+  ],
+  "18/19-8": [
+    "Ejemplo",
+    "Una oportunidad de sustitución acaba de terminar cuando el sustituto A6 corre hacia la mesa de anotadores pidiendo en voz alta una sustitución. El cronometrador reacciona y hace sonar erróneamente la señal. El árbitro hace sonar el silbato.",
+    "Interpretación: El balón está muerto y el reloj de partido está detenido, lo que normalmente sería una oportunidad de sustitución. Sin embargo, como la solicitud de A6 se hizo demasiado tarde, no se concederá la sustitución y el partido se reanudará inmediatamente."
+  ],
+  "18/19-9": [
+    "Ejemplo",
+    "Ocurre una violación de interposición o de interferencia durante el partido. Un entrenador principal ha solicitado un tiempo muerto o cualquiera de los equipos ha solicitado una sustitución.",
+    "Interpretación: La violación provoca que se detenga el reloj de partido y que el balón quede muerto; se concederán los tiempos muertos o sustituciones."
+  ],
+  "18/19-10": [
+    "Ejemplo",
+    "B1 comete falta contra A1 en un intento fallido de 2 puntos. Después del primero de los 2 tiros libres de A1, a A2 se le señala una falta técnica de cualquier categoría. Cualquiera de los equipos solicita entonces un tiempo muerto o una sustitución.",
+    "Interpretación: Cualquier jugador del equipo B podrá lanzar 1 tiro libre sin alineación. Si un sustituto del equipo B ha pasado a ser jugador para lanzar el tiro libre, el equipo A también tendrá derecho a sustituir a 1 jugador si lo desea. Si el tiro libre lo lanza un sustituto del equipo B que ha pasado a ser jugador o si el equipo A también sustituyó a 1 jugador, estos no podrán ser sustituidos hasta que finalice el siguiente periodo de reloj de partido en marcha. Tras el tiro libre del jugador del equipo B por la falta técnica de A2, A1 lanzará el segundo tiro libre y el partido se reanudará como después de cualquier último tiro libre. Si lo convierte y se había solicitado, se concederá el tiempo muerto o la sustitución para ambos equipos."
+  ],
+  "18/19-11": [
+    "Ejemplo",
+    "B1 comete falta contra A1 en un intento fallido de 2 puntos. Después del primero de los 2 tiros libres de A1, a A2 se le señala una falta técnica de cualquier categoría. Cualquier jugador del equipo B lanzará 1 tiro libre sin alineación. Cualquiera de los equipos solicita entonces un tiempo muerto o una sustitución.",
+    "Interpretación: En ese momento no se concederá ningún tiempo muerto ni sustitución. A1 lanzará el segundo tiro libre y el partido se reanudará como después de cualquier último tiro libre. Si lo convierte y se había solicitado, se concederá el tiempo muerto o la sustitución para ambos equipos."
+  ],
+  "18/19-12": [
+    "Ejemplo",
+    "B1 comete falta contra A1 en un intento fallido de 2 puntos. Después del primero de los 2 tiros libres de A1, a A2 se le señala una falta técnica de cualquier categoría (su quinta falta). Cualquiera de los equipos solicita entonces un tiempo muerto o una sustitución.",
+    "Interpretación: A2 deberá ser sustituido inmediatamente. Cualquier jugador del equipo B podrá lanzar 1 tiro libre sin alineación. Si un sustituto del equipo B ha pasado a ser jugador para lanzar el tiro libre, el equipo A también tiene derecho a sustituir a 1 jugador si lo desea. Si el tiro libre lo lanza un sustituto del equipo B que ha pasado a ser jugador o si el equipo A también sustituyó a 1 jugador, estos no podrán ser sustituidos hasta que finalice el siguiente periodo de reloj de partido en marcha. Tras el tiro libre del jugador del equipo B por la falta técnica de A2, A1 lanzará el segundo tiro libre y el partido se reanudará como después de cualquier último tiro libre. Si lo convierte y se había solicitado, se concederá el tiempo muerto o la sustitución para ambos equipos."
+  ],
+  "18/19-13": [
+    "Ejemplo",
+    "Al jugador A1, mientras regatea, se le señala una falta técnica de cualquier categoría. El sustituto B6 solicita pasar a ser jugador para lanzar el tiro libre.",
+    "Interpretación: Es una oportunidad de sustitución para ambos equipos. Tras convertirse en jugador, B6 puede lanzar 1 tiro libre sin alineación, pero no podrá ser sustituido hasta que finalice el siguiente periodo de reloj de partido en marcha."
+  ],
+  "18/19-14": [
+    "Enunciado",
+    "Un sustituto que ha pasado a ser jugador solo puede abandonar el partido una vez finalizado el siguiente periodo de reloj de partido en marcha."
+  ],
+  "18/19-15": [
+    "Ejemplo",
+    "B1 es sustituido por B6. Antes de que el reloj de partido se ponga en marcha, a B6 se le señala una falta personal. Es la:",
+    "(a) tercera",
+    "(b) quinta",
+    "falta de B6.",
+    "Interpretación: En (a), B6 no puede ser sustituido hasta que finalice el periodo de reloj de partido en marcha. En (b), B6 deberá ser sustituido."
+  ],
+  "18/19-16": [
+    "Enunciado",
+    "Si, tras una solicitud de tiempo muerto, se señala una falta contra cualquiera de los equipos, el tiempo muerto no comenzará hasta que el árbitro haya completado toda la comunicación relativa a esa falta con la mesa de anotadores. En el caso de la quinta falta de un jugador, esta comunicación incluye el procedimiento necesario de sustitución. Una vez completada toda la comunicación, el periodo de tiempo muerto comenzará cuando un árbitro haga sonar el silbato y muestre la señal de tiempo muerto."
+  ],
+  "18/19-17": [
+    "Ejemplo",
+    "Durante el partido, el entrenador principal del equipo A solicita un tiempo muerto, tras lo cual:",
+    "(a) a B1 se le señala su quinta falta.",
+    "(b) a un jugador de cualquiera de los equipos se le señala una falta.",
+    "Interpretación: En (a), el periodo de tiempo muerto no comenzará hasta que se complete toda la comunicación con la mesa de anotadores y un sustituto de B1 pase a ser jugador. En ambos casos, se permitirá a los jugadores ir a sus bancos aunque el periodo de tiempo muerto no haya comenzado formalmente."
+  ],
+  "18/19-18": [
+    "Enunciado",
+    "Cada tiempo muerto durará 1 minuto. Los equipos deben regresar puntualmente al terreno de juego después de que un árbitro haga sonar el silbato y los llame a la cancha. Si un equipo prolonga el tiempo muerto más allá de 1 minuto, está obteniendo una ventaja al extenderlo y provocando un retraso de juego. El árbitro dará una advertencia de \"retraso de juego\" al entrenador principal de ese equipo, mostrando la señal correspondiente. Si el entrenador principal no atiende la advertencia, se cargará un tiempo muerto adicional a ese equipo. Si al equipo no le quedan tiempos muertos, se cargará una falta técnica de categoría 1 por retraso de juego contra el entrenador principal, registrada en el acta como \"B₁\". Si un equipo no regresa puntualmente al terreno de juego tras el descanso del medio tiempo, se cargará un tiempo muerto a ese equipo. Dicho tiempo muerto cargado no durará 1 minuto y el partido se reanudará inmediatamente."
+  ],
+  "18/19-19": [
+    "Ejemplo",
+    "Finaliza el tiempo muerto y el árbitro llama al equipo A al terreno de juego. El entrenador principal del equipo A continúa dando instrucciones al equipo, que permanece en la zona del banco. El árbitro vuelve a llamar al equipo A al terreno de juego y:",
+    "(a) el equipo A finalmente regresa a la cancha.",
+    "(b) el equipo A continúa permaneciendo en la zona del banco.",
+    "Interpretación: (a) Después de que el equipo A comience a regresar al terreno de juego, el árbitro dará una advertencia de \"retraso de juego\" al entrenador principal del equipo A, mostrando la señal correspondiente, indicándole que si se repite el mismo comportamiento se cargará un tiempo muerto adicional al equipo A. (b) Se cargará un tiempo muerto, sin advertencia, al equipo A. Este tiempo muerto durará 1 minuto. Si al equipo A no le quedan tiempos muertos, se cargará una falta técnica de categoría 1 por retraso de juego contra su entrenador principal, registrada como \"B₁\"."
+  ],
+  "18/19-20": [
+    "Ejemplo",
+    "Tras el final del descanso del medio tiempo, el equipo A sigue en su vestuario y, por lo tanto, se retrasa el inicio del tercer cuarto.",
+    "Interpretación: Cuando el equipo A ingrese finalmente al terreno de juego, se le cargará un tiempo muerto sin advertencia. Este tiempo muerto no durará 1 minuto y el partido se reanudará inmediatamente."
+  ],
+  "18/19-21": [
+    "Enunciado",
+    "Si a un equipo no se le ha concedido ningún tiempo muerto en la segunda mitad antes de que el reloj de partido muestre 2:00 en el cuarto cuarto, el anotador trazará 2 líneas horizontales en el acta en el primer recuadro de los tiempos muertos de la segunda mitad de ese equipo. El marcador electrónico mostrará el primer tiempo muerto como tomado."
+  ],
+  "18/19-22": [
+    "Ejemplo",
+    "Con 2:00 en el reloj de partido en el cuarto cuarto, ninguno de los dos equipos ha tomado un tiempo muerto en la segunda mitad.",
+    "Interpretación: El anotador trazará 2 líneas horizontales en el primer recuadro de los tiempos muertos de ambos equipos para la segunda mitad. El marcador electrónico mostrará el primer tiempo muerto como tomado."
+  ],
+  "18/19-23": [
+    "Ejemplo",
+    "Con 2:09 en el reloj de partido en el cuarto cuarto, el entrenador principal del equipo A solicita el primer tiempo muerto en la segunda mitad mientras el reloj de partido está en marcha. Con 1:58 en el reloj de partido, el balón sale fuera de los límites y se detiene el reloj de partido. Se concede un tiempo muerto al equipo A.",
+    "Interpretación: El anotador trazará 2 líneas horizontales en el primer recuadro de tiempos muertos del equipo A, ya que no se concedió ningún tiempo muerto antes de que el reloj de partido mostrara 2:00 en el cuarto cuarto. El tiempo muerto concedido a las 1:58 se registrará en el segundo recuadro y al equipo A solo le quedará 1 tiempo muerto más. Tras el tiempo muerto, el marcador electrónico mostrará 2 tiempos muertos como tomados."
+  ],
+  "18/19-24": [
+    "Enunciado",
+    "Siempre que se solicite un tiempo muerto —independientemente de si es antes o después de que se señale una falta técnica, disruptiva, flagrante o descalificante—, el tiempo muerto se concederá antes del inicio de la administración del/los tiro(s) libre(s). Si durante un tiempo muerto se señala una falta técnica, flagrante o descalificante, el/los tiro(s) libre(s) se administrarán una vez finalizado el tiempo muerto."
+  ],
+  "18/19-25": [
+    "Ejemplo",
+    "El entrenador principal del equipo B solicita un tiempo muerto. A A1 se le señala una falta flagrante cometida contra B1, seguida de una falta técnica contra A2.",
+    "Interpretación: Se concederá el tiempo muerto al equipo B. Tras el tiempo muerto, cualquier jugador del equipo B lanzará 1 tiro libre sin alineación. A continuación, B1 lanzará 2 tiros libres sin alineación. El partido se reanudará con un saque del equipo B desde la línea de saque en su pista delantera opuesta a la mesa de anotadores, con 14 segundos en el reloj de lanzamiento."
+  ],
+  "18/19-26": [
+    "Ejemplo",
+    "El entrenador principal del equipo B solicita un tiempo muerto. A A1 se le señala una falta flagrante cometida contra B1. Se concede un tiempo muerto al equipo B. Durante el tiempo muerto, a A2 se le señala una falta técnica de categoría 1.",
+    "Interpretación: Tras el tiempo muerto, cualquier jugador del equipo B lanzará 1 tiro libre sin alineación. A continuación, B1 lanzará 2 tiros libres sin alineación. El partido se reanudará con un saque del equipo B desde la línea de saque en su pista delantera opuesta a la mesa de anotadores, con 14 segundos en el reloj de lanzamiento."
+  ]
+}

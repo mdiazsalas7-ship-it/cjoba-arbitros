@@ -1,3 +1,4 @@
+import textos from '../data/obri-es.json'
 import {Galeria,figuras} from './Diagramas.jsx'
 import {favorito} from './Articulo.jsx'
 import practice from '../data/practica.json'
@@ -12,6 +13,7 @@ import { Signals, norm } from './Senales.jsx'
 import './biblioteca.css'
 
 const groups = Object.keys(cases)
+const busqueda=Object.entries(textos).map(([codigo,parrafos])=>[codigo,norm(parrafos.slice(1).join(' '))])
 const changes = {1:5, 2:6, 4:7, 15:8, 24:10, 36:11, 37:13, 38:15, A:17, B:19, D:20, F:23}
 const aliases = { 12:'flecha', 15:'continuidad', 17:'reposición', 18:'minuto descuento', 19:'cambio', 24:'doble drible dobles bote', 25:'caminar caminar con balón paso cero pivote', 26:'3 segundos', 27:'5 segundos', 28:'8 segundos', 29:'24 segundos posesión', 30:'campo atrás zona atrás', 31:'tapón ilegal', 33:'cortina bloqueo carga', 37:'antideportiva táctica contraataque', 38:'antideportiva', 39:'expulsión', 42:'bonificación colectiva', B:'planilla', F:'reto del entrenador hcc' }
 const roles = { Todos:[], Jugadores:[15,24,25,26,28,29,30,31,33,34,36,37,38,41,44], Entrenadores:[4,5,7,17,18,19,36,41,42,43,45,'B','C','D','F'], Árbitros:[15,33,35,36,37,38,39,40,41,43,45,46,47,48,49,50,51,'A','B','F'] }
@@ -37,21 +39,21 @@ function Ejemplo({codigo}){
   return <aside><small>Guía · Caso {codigo}</small><b>{question}</b><p>{answer}</p></aside>
 }
 
-function Entry({r,group,obri}){
-  const refs=group?Object.entries(cases[group]).sort((a,b)=>a[1]-b[1]||a[0].localeCompare(b[0],'es',{numeric:true})):[]
+function Entry({r,group,obri,filtrar}){
+  const refs=group?Object.entries(cases[group]).filter(([key])=>!filtrar||filtrar.has(group+'-'+key)).sort((a,b)=>a[1]-b[1]||a[0].localeCompare(b[0],'es',{numeric:true})):[]
   const ids=obri?group.split('/'):[r.id]
   const title=ids.map(id=>byId(id).title).join(' y ')
   return <details className="entry">
     <summary>
       <span className="idx">{obri?group:r.id}</span>
-      <span className="body"><b>{title}</b><small>{obri?refs.length+' referencias':r.category}{changes[r.id]&&!obri&&<em> · Cambio 2026</em>}</small></span>
+      <span className="body"><b>{title}</b><small>{obri?refs.length+' referencias'+(textos[group+'-1']?' · En español sin conexión':''):r.category}{changes[r.id]&&!obri&&<em> · Cambio 2026</em>}</small></span>
     </summary>
     <div className="info">
       {ids.map(id=><p key={id}>{byId(id).guide}</p>)}
 
-      {obri&&refs.map(([key])=>group+'-'+key).filter(id=>examples[id]).map(code=><Ejemplo key={code} codigo={code}/>)}
+      {obri&&!textos[group+'-1']&&refs.map(([key])=>group+'-'+key).filter(id=>examples[id]).map(code=><Ejemplo key={code} codigo={code}/>)}
       <div className="actions">
-        {obri&&<Link to={pageLink('obri',refs[0][1])}>Leer interpretaciones</Link>}
+        {obri&&<Link to={pageLink('obri',refs[0][1],filtrar?group+'-'+refs[0][0]:null)}>Leer interpretaciones</Link>}
         {ids.map(id=><Link key={id} to={'/articulo/'+id}>{label(id)+' · Leer más'}</Link>)}
         {changes[r.id]&&<Link to={pageLink('cambios',changes[r.id])}>Cambio oficial</Link>}
 
@@ -100,7 +102,9 @@ export default function Estudios(){
   const group=query&&(groups.includes(code)?code:groupFor(code))
   const ref=group&&group+'-'+query[2]
   const page=group&&cases[group][query[2]]
-  const entries=obri?groups.filter(k=>k.split('/').some(i=>matches(byId(i),q))||k===q)
+  const coinciden=obri&&q.length>=3&&!query&&!/^\d/.test(q)?new Set(busqueda.filter(([,t])=>t.includes(q)).map(([k])=>k)):null
+  const porTema=k=>k.split('/').some(i=>matches(byId(i),q))||k===q
+  const entries=obri?groups.filter(k=>porTema(k)||(coinciden&&Object.keys(cases[k]).some(n=>coinciden.has(k+'-'+n))))
     :rules.filter(r=>(!fav||favorito(r.id))&&(q?matches(r,q):role==='Todos'||roles[role].includes(Number(r.id)||r.id)))
   const changeTab=id=>{set({tab:id});window.scrollTo(0,0)}
   return <div className="wrap library">
@@ -122,9 +126,9 @@ export default function Estudios(){
         <button className="guardados" aria-pressed={fav} onClick={()=>set(fav?{}:{fav:'1'},{replace:true})}>{fav?'★ Ver todos':'☆ Favoritos'}</button>
       </>}
       {q==='antideportiva'&&<p className="note">La antigua antideportiva se divide en disruptiva y flagrante. Compara los artículos 37 y 38.</p>}
-      {page?<>{examples[ref]&&<Ejemplo codigo={ref}/>}<Link className="notice" to={pageLink('obri',page,ref)}>Caso {ref}<span>Leer página {page} ›</span></Link></>:<>
+      {page?<>{!textos[ref]&&examples[ref]&&<Ejemplo codigo={ref}/>}<Link className="notice" to={pageLink('obri',page,ref)}>Caso {ref}<span>Leer página {page} ›</span></Link></>:<>
         <p className="note">{q||fav||role!=='Todos'?entries.length+' resultados':obri?numbers+' referencias · Selecciona el tema para ver los casos':'Índice de artículos y apéndices'}</p>
-        {entries.map(entry=>obri?<Entry key={'i'+entry} group={entry} r={byId(entry.split('/')[0])} obri/>:<Link key={entry.id} className="row" to={'/articulo/'+entry.id+(q?'?q='+encodeURIComponent(q):'')}>
+        {entries.map(entry=>obri?<Entry filtrar={porTema(entry)?null:coinciden} key={'i'+entry} group={entry} r={byId(entry.split('/')[0])} obri/>:<Link key={entry.id} className="row" to={'/articulo/'+entry.id+(q?'?q='+encodeURIComponent(q):'')}>
           <span className="idx">{entry.id}</span><span className="body"><b>{entry.title}</b>
           <small>{entry.category}{changes[entry.id]&&<em> · Cambio 2026</em>}</small></span>
           <span aria-hidden="true">{favorito(entry.id)?'★':'›'}</span></Link>)}
@@ -134,6 +138,6 @@ export default function Estudios(){
       </div>}
     </>}
     {tab==='obr'&&<Link className="notice" to="/leer/cambios?p=4">Cambios FIBA 2026<span>PDF en español ↗</span></Link>}
-    {tab!=='senales'&&<footer className="foot">Las guías de estudio son propias. Los artículos se abren sin descargas adicionales. La lectura ampliada de interpretaciones y algunos manuales usa traducción automática en tu dispositivo y puede contener errores. La primera vez descarga unos 26 MB adicionales. Los documentos marcados como PDF en español se muestran directamente.</footer>}
+    {tab!=='senales'&&<footer className="foot">Las guías de estudio son propias. Los artículos se abren sin descargas adicionales. Las interpretaciones del artículo 2 al bloque 18/19 están en español sin conexión. La lectura ampliada de los demás casos y algunos manuales usa traducción automática en tu dispositivo y puede contener errores. La primera vez descarga unos 26 MB adicionales. Los documentos marcados como PDF en español se muestran directamente.</footer>}
   </div>
 }

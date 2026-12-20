@@ -55,3 +55,9 @@
 .casosES h3{margin:5px 0 8px;font-size:17px;line-height:1.45}
 .casosES p{margin:0;color:#cad5e2;font-size:16px}
 .reader .paper>button{white-space:normal}
+.originales section p{margin:10px 0 0}
+.originales section .respuesta{border-top:1px solid #35445a;padding-top:13px;margin-top:16px}
+.originales .respuesta b{display:block;color:#ffb47c;margin-bottom:6px}
+.originales .esquema>small,.originales .esquema>h2,.originales .esquema>figcaption{display:none}
+.originales .esquema{margin:15px 0 0}
+.originales .foot{font-size:13px;color:var(--muted)}
